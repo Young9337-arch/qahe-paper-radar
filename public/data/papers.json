@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:49:57.135828+00:00",
+  "updated_at": "2026-11-30T09:55:40.837258+00:00",
   "papers": [
     {
       "id": "doi:10.1360/sspma-2026-0011",
@@ -26,6 +26,107 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2611.37958",
+      "title": "Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band",
+      "authors": [
+        "Boran Zhou",
+        "Ya-Hui Zhang"
+      ],
+      "abstract": "Fractional Chern insulators (FCIs) are topologically ordered states characterized by a fractionally quantized Hall conductivity and a finite bulk gap, conventionally realized in partially filled narrow Chern bands. In this work, we challenge this convention by considering a topologically trivial band at filling $ν=\\frac{1}{3}$. In the flat-band limit, we obtain an exact FCI ground state with $σ_{xy}=-\\frac{2e^2}{3h}$. By tuning the dispersion of the parent band, we identify a topological phase transition to another FCI with $σ_{xy}=\\frac{e^2}{3h}$ using exact diagonalization (ED) and density matrix renormalization group (DMRG). At the transition point, an emergent spinless Dirac fermion coexists with a topologically ordered background. Through spectral function calculations, we show that the Dirac fermion is formed by the physical electron $c$ and an emergent dark fermion $ψ$. Doping away from this critical point by either electron or hole gives rise to a fractionalized Fermi liquid (FL$^*$) phase with a small Fermi surface.",
+      "journal": "arXiv",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37958",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2611.37958-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2611.37958-fig01.png",
+        "/data/figures/arxiv-2611.37958-fig02.png",
+        "/data/figures/arxiv-2611.37958-fig03.png",
+        "/data/figures/arxiv-2611.37958-fig04.png",
+        "/data/figures/arxiv-2611.37958-fig05.png",
+        "/data/figures/arxiv-2611.37958-fig06.png",
+        "/data/figures/arxiv-2611.37958-fig07.png",
+        "/data/figures/arxiv-2611.37958-fig08.png",
+        "/data/figures/arxiv-2611.37958-fig09.png",
+        "/data/figures/arxiv-2611.37958-fig10.png",
+        "/data/figures/arxiv-2611.37958-fig11.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Band structure, Berry curvature and manybody spectrum at ∆= 0, γ = 1. (a) Band dispersion linecut. Red and blue indicate f and c2 components, respectively. (b) Berry curvature distribution for the indicated s2, shown on a common color scale. (c) Berry curvature integrated over the shaded Γ-centered hexagon and divided by 2π, versus rk. (d) Low energy spectrum of the projected V1 interaction for N = 12 on a 6 × 6 torus at s2 = 0.05. (e) arg(uk/vk) shows an p −ip structure of exciton c† 2;kfk pairing. structure. γ denotes a constant coupling between c1 and f orbitals. Vk is the hybirdization between c1 and c2, contains a node due to the Chern number difference, we choose the node to be at k = 0 and Vk →0 as k →0. We take |Vk|2 = √ 3γ2 6πs2 (3 −P i cos(k · ai)). ai represents the nearest neighbor bonds and s is an additional parameter to control the concentration of c2 orbital. We...",
+        "FIG. 2. Parameters s2 = 0.05, γ = 1 and filling ν = 1 3. (a) Manybody gap and average Chern number Cavg of the lowest three states versus ∆/V1. (b) Average overlaps of |Ψ1⟩and |Ψ2⟩with the three degenrate ground states. (c) The inser- tion of 2π flux for parameters ∆/V1 = 0.3, 0.5, corresponding to σxy = −2e2 3h , e2 3h respectively. (d) The neutral correlation length dependence on ∆/V1, which diverges at ∆= ∆c. The results are obtained by iDMRG on infinite cylinders for (c)(d). (θx, θy) [64]: Cavg = 1 6π Z 2π 0 dθx Z 2π 0 dθy Tr Fθxθy, (7) Fθxθy is the non-Abelian Berry curvature of the many- body state, the details are in the End Matter. As shown in Fig. 2(a), there is a transition point at ∆c ≈0.396, Cavg = −2 3 for ∆< ∆c and Cavg = 1 3 for ∆> ∆c. Al- though an exact solution is lack for the σxy = e2 3h FCI, we target a trial wavefunction: |Ψ2⟩= 1 N2 D|ϕ0⟩, (8) where N2 is the...",
+        "FIG. 3. (a) Single electron spectral function Ac. (b) Trion spectral function Aψ. (c) Entanglement entropy against the correlation length, undoped near the critical point at ∆/V1 = 0.40 (N2 = 4) and doped at ∆/V1 = 0.41 (N2 = 4) and 0.42 (N2 = 6). Fits to S = c 6 ln ξ give c = 0.98–1.09. The results indicate a Dirac cone at the critical point of ν = 1 3 and a small electron or hole pocket upon doping. (d) Electron–trion and electron–electron correlators at ν = 1 3 and the critical point ∆/V1 = 0.405. The dotted line shows 0.065/r. (e) Momentum distribution n0(k1) on the line k2 = 0 in the doped FL∗phase at filling ν = 1 3 + δν, for N2 = 4 and ∆/V1 = 0.41 (gray: undoped). The dotted lines mark k1 = ±πN2|δν|. DMRG results.— To further characterize the two FCIs and the transition between them, we perform infinite density matrix renormalization group (iDMRG) calcu- lations [65] on infinite...",
+        "FIG. 4. Phase diagram of the C = 2 band at ν = 1/3, with V1 interactions in both f and c2 orbitals. The calculations are performed on a 5 × 6 torus by ED. still be created by a trion operator in the active band: ψki = X kj,kl,km̸=ki Wijlmv∗ kjvklvkm (N −1)(Wijij −Wijji)c† kjcklckm, (9) where N is the number of particles. The details of the identification between trion operator and three bounded quasiholes are discussed in the End Matter. Since ψk is constructed from the Laughlin background of f electrons, while ck is dominated from the c2 orbital near k = 0, the two fermions become orthogonal as k →0. There- fore, ψk is a dark fermion that is invisible in the electron spectral function, as shown in Fig. 3(a). Separately, the trion spectral function in Fig. 3(b) confirms that ψk con- tributed to the Dirac cone structure. Near the transition point, we therefore can write down an effective...",
+        "Fig. 4. Discussion.— In conclusion, we have constructed a model with a single C = 0 band that realizes two FCIs, with σxy = −2e2 3h and e2 3h, separated by a Dirac transi- tion. The Dirac fermion at the transition is formed by the physical electron c and the dark fermion ψ, and dop- ing it yields an FL∗with a small Fermi pocket. These results are an FQH analog of the mixed-valence Mott in- sulators [37–39] and the quantum Mott semimetal [44] in topologically nontrivial bands, and they suggest a unified picture of mixed-valence bands. One orbital dominates the band over most of the Brillouin zone, where the in- teraction builds a correlated background, while another, free orbital near k = 0 hosts dilute charge fluctuations. The electron near k = 0 and an emergent dark fermion built from excitations of the background form a Dirac fermion, and the sign of its mass, rather than the topol-...",
+        "Fig. 2. The c2 orbitals sit on the sites r = na1 + ma2 of a triangular lattice, with primitive vectors a1 = a( √ 3 2 , 1 2) and a2 = a(0, 1), two of the nearest-neighbor vectors ai in Vk; the lattice constant a = (4π/ √ 3)1/2 makes each unit cell hold one flux quan- tum. The cylinder is periodic along a2 with N2 unit cells around it, so k2 = k · a2 takes the values (2πj + θ2)/N2, where θ2 is a twist of the boundary condition. Each value of k2 cuts the Brillouin zone along a line j on which k1 = k · a1 varies; at θ2 = 0 the line j = 0 has k2 = 0 and passes through Γ. We use hybrid Wannier orbitals dj,n [67, 68], the Fourier transforms over k1 of the band states |ck⟩at fixed k2, localized near the ring n formed by the N2 sites with the same n. For k2 ̸= 0 they are Landau-gauge orbitals of the LLL dressed by the nearest c2 ring; at k2 = 0 they are shared between two neighbor- ing Landau..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that fractional Chern insulators (FCIs) are topologically ordered states characterized by a fractionally quantized Hall conductivity and a finite bulk gap, conventionally realized in partially filled narrow Chern bands. By tuning the dispersion of the parent band, we identify a topological phase transition to another FCI with $σ_{xy}=\\frac{e^2}{3h}$ using exact diagonalization (ED) and density matrix renormalization group (DMRG).",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2611.37788",
+      "title": "Chern Insulators as Fixed Points of Entanglement Renormalization",
+      "authors": [
+        "Hing Nin Chan",
+        "Wenqing Xie",
+        "Sing Lam Wong",
+        "Hoi Chun Po"
+      ],
+      "abstract": "We develop a modified formulation of zipper entanglement renormalization for gapped free-fermion systems that enables exact state factorization. Unlike conventional entanglement renormalization, zipper entanglement renormalization employs disentangling unitaries, referred to as zipper unitaries, with exponentially decaying spatial tails. These unitaries disentangle exponentially localized occupied and empty modes into a product-state sector while preserving the nontrivial topology in the remaining courier sector. Applying zipper entanglement renormalization to Chern insulators, we find numerically that repeated renormalization iterations converge to nontrivial fixed points with finite, nonzero correlation lengths, while preserving the Chern number throughout the flow. We further show that once a representative fixed-point is obtained, other states within the same gapped phase can be realized as fixed points through suitably chosen zipper unitaries. This fixed-point structure enables scale-invariant state reconstruction, in which the same momentum-dependent unitary transformation is reused across RG scales through Brillouin-zone downsampling. We demonstrate this construction for the Qi--Wu--Zhang model on the square lattice and the Haldane model on the honeycomb lattice. In both cases, the target Chern-insulator ground states are reconstructed with errors approaching machine precision, faithfully reproducing their exponentially decaying real-space correlations. However, this exponential decay of correlations is highly sensitive to small perturbations in the reconstruction and is not faithfully reproduced by the approximate tensor-network representations considered here, even with the layered structure of zipper entanglement renormalization.",
+      "journal": "arXiv",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37788",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2611.37788-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2611.37788-fig01.png",
+        "/data/figures/arxiv-2611.37788-fig02.png"
+      ],
+      "figure_captions": [
+        "Fig. 1. Specifically, the trial orbitals for Haldane model preserve its C3 rotational symmetry about the honey- comb sites, while those for the QWZ model preserve its C4 rotational symmetry. These localized trial orbitals are then Fourier transformed into momentum space. We project the occupied and empty trial orbitals onto their respective target subspaces: |ϕoccupied mk ⟩= P block τ (k)|goccupied mk ⟩, |ϕempty mk ⟩= \u0000I −P block τ (k) \u0001 |gempty mk ⟩. (9) The projected orbitals are then orthonormalized indepen- dently within the occupied and empty subspaces using L¨ owdin orthonormalization [39], yielding |˜ ϕoccupied mk ⟩and |˜ ϕempty mk ⟩. A brief review of L¨ owdin orthonormalization is pro- vided in Appendix B. The remaining n-dimensional subspace, which we refer to as the courier subspace, is defined as the orthogonal comple- ment of these n(bd −1) occupied and empty modes: P...",
+        "FIG. 1. Symmetry-compatible choices of trial orbitals for the Haldane and QWZ models. We have plotted one of the courier and frozen Wannier functions from the perspective from the origin (indicated by the cross). (Left) For the Haldane model, the dashed orange circle indicates the local distilling region from which six finite-range trial orbitals for the frozen modes are selected, comprising three nearly occupied and three nearly empty modes. The two coarse-grained trial orbitals are centered at the two lattice sites of the honeycomb lattice at the next RG scale. This choice preserves the C3 rotational symmetry and, for ∆= 0, is also compatible with the C6 symmetry of the Haldane model. (Right) For the QWZ model, the trial orbitals are constructed as linear combinations of the modes within each block and are therefore centered at the block center. This choice preserves the C4 rotational..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that we develop a modified formulation of zipper entanglement renormalization for gapped free-fermion systems that enables exact state factorization. Applying zipper entanglement renormalization to Chern insulators, we find numerically that repeated renormalization iterations converge to nontrivial fixed points with finite, nonzero correlation lengths, while preserving the Chern number throughout the flow.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2611.36029",
+      "title": "Topological metamaterial platform for bosonic qubits",
+      "authors": [
+        "D. O. Oriekhov",
+        "Mykola Luhanko",
+        "Genya Crossman",
+        "Guliuxin Jin",
+        "Radoica Draskic",
+        "Eliska Greplova"
+      ],
+      "abstract": "Topologically protected qubits promise easier scaling of quantum devices through lower error rates and resilience to specific types of disorder. At the same time, they are currently harder to engineer in comparison to unprotected qubits. Here, we propose a quantum chip design solution that builds the topological protection bottom up from building blocks that are more accessible to engineer. Specifically, we encode the qubit into the chiral edge modes of a Chern insulator. We propose a quantum-spin-Hall analog built from two complex-conjugate copies of the Hofstadter model in an array of superconducting resonators, encode the logical states in counter-circulating wave packets in the two arrays, and construct a universal gate set -- $X$, $T$, $Z$, Hadamard and a controlled phase -- by optimizing the couplings at the scale of the lattice. The single-qubit gates reach process fidelities of $98.8\\%$ to $99.99\\%$ and the two-qubit controlled-phase gate $82.0\\%$. In each case the error is dominated by leakage out of the computational subspace: conditioned on the excitation remaining in the computational subspace, the gates are accurate to better than $99.99\\%$ for single-qubit gates and to $98.6\\%$ for the two-qubit gate, respectively. We analyze behavior of these gates under disorder and outline pathways for mitigating it in an experimental setting.",
+      "journal": "arXiv",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36029",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+      "figure_urls": [
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. The platform and the structure of a gate coupler. (a) Oblique view of the two resonator arrays. Array A (red, lower) and array B (blue, upper) each carry a single chiral edge mode; the arrows give the direction of propagation. The logical states are |0⟩, a wave packet circulating in A, and |1⟩, a packet circulating in B. The star marks the resonator where the packet is injected and read out. Shading of the sites indi- cates the weight of the edge mode, and the dashed box marks the region drawn in (b). (b) The coupler region at lattice res- olution. The X-gate coupler consists of a straight rung and a long diagonal, spanning 2d along the edge and repeated over D rows inward from the edge. The T-gate coupler consists instead of two modified bonds lying within array B. however, removes the difficulty that motivates us here. In graphene the topological gap is not intrinsic but...",
+        "Fig. 2. Finally, we note that the particle-hole symmetry of a single Hof- stadter model about the band center ω0 ensures that the chiral modes in the upper and the lower gap have equal group velocities. The protection of an idle qubit relies on the following: First, within one array the mode is chiral and the bulk is gapped with Chern numbers 1, −2, 1, so intra-array disorder has no counter-propagating state to back-scatter into and cannot mix the two logical states. Second, the arrays are physically disconnected, so no perturbation local to either array can transfer weight between them at all. The residual error channel is therefore not a logical bit flip but leakage out of the computational subspace: weight that remains in the edge mode but is no longer in the wave packet that encodes the qubit, which is what we quantify throughout this work. This bears on how that error should be...",
+        "FIG. 2. Band structure, spectrum of the injected signal and leakage of an idle qubit. (a), (b) Band structure of the model (1) for ribbons of width 56 l that are translation in- variant along x and along y, respectively. The dash-dotted line marks the working frequency ω+. In the shaded band, (ω −ω0)/f ∈[0.38, 1.62], the edge-mode group velocity stays within 10% of its value at ω+. (c) Normalized power spectrum |W(ω)|2 of the injected signal at Tdrive = 50/f for a rectan- gular (red) and a Hann (green) envelope. Heavy lines are the upper envelope of the spectrum and faint lines the spectrum itself. (d) Leakage of the identity operation against Tdrive: the fraction of the injected weight lying outside the in-gap edge branch (filled circles) and outside the shaded window (open squares). The dotted gray line marks one lap of the perime- ter, Tdrive = 143.6/f. with the tight-binding...",
+        "Fig. 1. The X gate re- quires the mixing of modes from the two arrays, whereas the Z and T gates modify the phase of a mode within a single array only, and the Hadamard gate is composed of an X-type coupler and T-type bonds. For the two- qubit controlled-phase gate we instead propose to use a density–density nonlinearity. Each gate acts as an edge- located scatterer that transforms one or several modes coherently. Key technical novelty of this scheme lies in where the optimization takes place. In a conventional su- perconducting processor the device is fixed and the gate is shaped by a time-dependent control pulse. Here the reverse holds: the couplings are static, and the gate is de- signed by choosing which lattice bonds to modify and by how much. A coupler is specified by a handful of discrete choices, namely which bonds are altered, how many rows D from the edge they extend over, and..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that topologically protected qubits promise easier scaling of quantum devices through lower error rates and resilience to specific types of disorder. Here, we propose a quantum chip design solution that builds the topological protection bottom up from building blocks that are more accessible to engineer.",
+      "abstract_status": "original"
     },
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
