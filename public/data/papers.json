@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:55:40.837258+00:00",
+  "updated_at": "2026-12-01T17:27:17.760157+00:00",
   "papers": [
     {
       "id": "doi:10.1360/sspma-2026-0011",
@@ -26,6 +26,141 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2611.41352",
+      "title": "Partition-Resolved Self-Diagnosing Quantum Hall Arrays using Star-Mesh Topologies",
+      "authors": [
+        "DaVonne Henry",
+        "Dominick S. Scaletta",
+        "Tamar M. Padwa",
+        "Gretchen B. Ferguson",
+        "Evelyn E. Hopkins",
+        "Heather M. Hill",
+        "Dean G. Jarrett",
+        "David B. Newell",
+        "Albert F. Rigosi"
+      ],
+      "abstract": "The use of quantized Hall array resistance standards requires verifying that element quantization has not broken down without exhaustive per-element testing. Here, a Sequential Precision Quantization Reliability criterion is extended to arbitrarily partitioned, subarray-resolved topologies. By mapping resistance deviations to non-uniform observation windows, two-terminal boundary verification is enabled. Epitaxial graphene devices are measured to provide practical knowledge for intuiting acceptable levels of confidence derived from the SPQR criterion. Furthermore, these analyses demonstrate that star-mesh configurations suppress the probability of undetected breakdown by several orders of magnitude, comfortably approaching or surpassing a proposed $5σ$ metrological threshold.",
+      "journal": "arXiv",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41352",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2611.41352-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2611.41352-fig01.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. (Color online) Subarray-resolved QHARS device topologies and defect partitions. (a) Fabricated three-partition (n = 3) symmetric Y-Δ QHARS topology consisting of two series arms with 39 elements per arm and a single-element central shunt. (b) Proposed four-partition (n = 4) array comprising three arms and a single-element central shunt, yielding near-decadic outputs across five orders of magnitude. (c) Proposed five-partition (n = 5) two-stage decadic ladder with series segments and two single-element shunts, spanning six orders of magnitude. (d) An alternative proposed five-partition (n = 5) multi-tier star-mesh circuit resolving two 3-element lower-tier arms, two 31-element upper-tier arms, and an 8-element parallel shunt. 8 A. SPQR Criterion via Subarray Measurements For subarray-resolved SPQR criteria, 𝛿𝛿𝑛𝑛 are defects present in each of the smallest measurable partitions...."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that the use of quantized Hall array resistance standards requires verifying that element quantization has not broken down without exhaustive per-element testing. Furthermore, these analyses demonstrate that star-mesh configurations suppress the probability of undetected breakdown by several orders of magnitude, comfortably approaching or surpassing a proposed $5σ$ metrological threshold. Epitaxial graphene devices are measured to provide practical knowledge for intuiting acceptable levels of confidence derived from the SPQR criterion.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2611.41036",
+      "title": "Dissipation fingerprints of chiral topological superconductors",
+      "authors": [
+        "Hailong Li",
+        "Qing Yan",
+        "Hua Jiang",
+        "X. C. Xie"
+      ],
+      "abstract": "Chiral topological superconductors (TSCs) in two dimensions are predicted to host chiral Majorana edge modes, yet their unambiguous experimental identification remains a major challenge. The half-quantized electrical conductance plateau was long considered a potential signature, but recent findings that trivial phases can mimic this behavior have cast doubt on its validity. Here, we show that spatially resolved energy dissipation serves as a robust fingerprint to resolve this ambiguity. Contrary to conventional superconductors where dissipation arises from vortex motion, we demonstrate that even static vortices in chiral TSCs induce measurable edge-state dissipation via inelastic scattering with vortex core states. By analyzing hybrid quantum anomalous Hall--TSC junctions, we find that while phases with Chern numbers $N=0, 1, 2$ all exhibit identical half-quantized electrical conductance, they present distinct spatial dissipation profiles that can help identify the chiral Majorana modes. As a complementary consistency check, we show that the intrinsic transverse thermal Hall response remains quantized in an ideal chiral-edge geometry. Together, our results establish dissipation imaging as a conceptually distinct approach to probing chiral topological superconductivity.",
+      "journal": "arXiv",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41036",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2611.41036-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2611.41036-fig01.png",
+        "/data/figures/arxiv-2611.41036-fig02.png",
+        "/data/figures/arxiv-2611.41036-fig03.png",
+        "/data/figures/arxiv-2611.41036-fig04.png"
+      ],
+      "figure_captions": [
+        "Figure 1: (a) A two-dimensional chiral topological superconductor (TSC) with Chern number N = 1 hosts a single gapless chiral Majorana fermion along its edge. The blue shaded region marks a normal vortex core where metallic states reside. (b) Schematic illustration of the scattering processes between chiral edge modes and a normal vortex core under a small voltage bias V with eV ≪∆(the superconducting gap). Single-particle tunneling, electron-type Andreev reflection, and hole-type Andreev reflection induce a nonequilibrium state, which subsequently relaxes via inelastic scattering to phonons, thereby generating local energy dissipation. Vortices play a pivotal role in superconductors. In conventional superconductors, energy dissipation arises from the motion of vortices: an electric field induced by a moving vortex drives normal currents through its core, producing resistance and...",
+        "Figure 2: (a) Schematic of a quantum anomalous Hall (QAH) insulator proximitized by an s-wave superconductor, forming a chiral topological superconductor (TSC) with Chern number N =1 in the central region. Two static vortices are placed near the bottom and top edges of the TSC, respectively. A small bias voltage V is applied between the source and drain, while the TSC is grounded. Red and blue arrows indicate the configuration of chiral edge states. (b) Quasiparticle flow in the device under bias V . Only the lower-edge vortex lies on the trajectory of the net quasiparticle flow. (c) Spatial distribution of the local energy dissipation power ˙ Q(X, Y ) in units of σ0V 2 for a two-vortex configuration, with one vortex near the bottom edge and the other near the top edge. Dissipation occurs only at the bottom-edge vortex, while no visible signal appears at the top-edge vortex. (d) Control...",
+        "Figure 3: Spatial dissipation pattern in a realistic chiral TSC with N = 1 in a voltage-biased electrical-transport setup. (a) Schematic of a device containing vortices with normal cores randomly distributed in the device. (b) Spatial pattern of the local energy dissipation power ˙ Q(X, Y ), expressed in units of σ0V 2 (with σ0 = e2/h), averaged over 560 random vortex configurations. (c) Local occupation function F along the dashed red line in panel (b). (d) Total dissipation power ˙ Qbulk (red) and two-terminal conductance σLR (blue) as functions of the relaxation strength Γ. Energy dissipation is observed along both CMEMs that emerge at the N =1 TSC boundary in Fig. 3(b). It agrees with the quasiparticle current trajectories in Fig. 2(b). This behavior is further manifested in the local occupation function plotted in Fig. 3(c), which captures the nonequilibrium evolution along the...",
+        "Figure 4: (a)(b) Spatial maps of the local energy dissipation power ˙ Q(X, Y ) for QAH–TSC–QAH junctions with central regions at Chern numbers N = 2 and N = 0, respectively. (c) Optional experimental control for the nanothermometry measurement. In a type-II superconducting film, a perpendicular field H tunes the mean density of pinned Abrikosov vortices in the mixed state. (d) Parametric plot of the total dissipation power ˙ Qbulk versus the two-terminal conductance σLR, constructed from the Γ-dependent numerical data. The solid line denotes the semiclassical prediction and the colored points denote the numerical results. The dashed gray arrows indicate increasing Γ toward the point (0.5, 0.5). (e) Schematic of the thermal Hall measurement, driven by a temperature bias under open-circuit electrical conditions. (f) Numerical results for the intrinsic electronic thermal Hall conductance..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that chiral topological superconductors (TSCs) in two dimensions are predicted to host chiral Majorana edge modes, yet their unambiguous experimental identification remains a major challenge. Here, we show that spatially resolved energy dissipation serves as a robust fingerprint to resolve this ambiguity. The half-quantized electrical conductance plateau was long considered a potential signature, but recent findings that trivial phases can mimic this behavior have cast doubt on its validity.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/9zlr-lx9v",
+      "title": "Transition between one- and two-dimensional topology in a Chern insulator of finite width",
+      "authors": [
+        "Frode Balling-Ansø",
+        "Adipta Pal",
+        "Ashley M. Cook",
+        "Anne E. B. Nielsen"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Transition between one- and two-dimensional topology in a Chern insulator of finite width in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-11-30",
+      "url": "https://doi.org/10.1103/9zlr-lx9v",
+      "doi": "10.1103/9zlr-lx9v",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "doi:10.1103/gkrr-drnn",
+      "title": "Metallic quantum anomalous Hall effect in a topological crystalline insulator",
+      "authors": [
+        "Yanmiao Han",
+        "Rundong Zhao",
+        "Yu-Hao Wan"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Metallic quantum anomalous Hall effect in a topological crystalline insulator in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-11-30",
+      "url": "https://doi.org/10.1103/gkrr-drnn",
+      "doi": "10.1103/gkrr-drnn",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2611.38432",
+      "title": "A graph-theoretic Chern rule for gapped twin singular flat bands",
+      "authors": [
+        "Xiaoting Zhou",
+        "Arun Bansil"
+      ],
+      "abstract": "Nearly flat Chern bands, which can host fractional Chern insulators, may be obtained by gapping the band touchings of singular flat bands, but their Chern numbers are usually determined numerically. Line graphs of subdivided bipartite lattices host twin singular flat bands. On the star lattice and its square analog we prove that the Chern number of a gapped twin is the clique chirality it selects, which follows directly from three real-space features defined for any regular root graph. Tuning a hopping ratio through a triple point reverses the Chern number of one twin only, at fixed time-reversal breaking, and switches one-way edge channels on and off. Our study thus turns band topology into a design strategy for molecular frameworks and synthetic lattices.",
+      "journal": "arXiv",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38432",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+      "figure_urls": [
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Real-space origin of the Chern rule. (a) Star lattice L(S(G)) of the honeycomb root G (dashed), with cliques K3 (indigo) joined by dimers (orange). (b) CLSs of the even (left) and odd (right) twins on one dodecagon, with amplitudes +1 (red) and −1 (blue), symmetric (η = +1) or antisymmetric (η = −1) across every dimer, which defines the dimer parity η. (c) Triangle orbitals, the nonchiral A1 and the chiral χ = ±1 circulating in opposite senses (arrows). (d) The Γ doublet |χ = ±1, η⟩, with the same chirality χ on both triangles and dimer partners differing by η. (e) A chiral term splits the doublet, shifting the chirality sη up and −sη down. The twin selects the member on its own side, sη if it lies above its partner (top) and −sη if below (bottom), and this chirality is its Chern number. (f)–(h) The three signs of Cη = ηκηsη, each read in real space. (f) Chiral sign: a loop...",
+        "FIG. 2. Twin bands and Chern numbers. (a), (e), (i) The pristine SL, the loop current teiϕ1 with ϕ1 = 7π/90, and the NNN term t2eiϕ2 with t2 = 0.1t and ϕ2 = π/2. Arrows point along the phase e+iϕ. (b)–(d) Pristine bands at t′ = t (star-lattice type), 3t/2 (triple point), and 2t (double-kagome type), with Eq. (3) as circles. Near Γ the even twin (purple) lies below its partner at t′ = t and above it at 2t, as given by Eq. (5) [31, S3]. (f)–(h), (j)–(l) Bands with the loop current (|mη| = 0.42t) and the NNN term (|mη| = 0.35t), labeled by their Chern numbers, with (Ceven, Codd) in the titles. Dashed lines mark the twins of the pristine SL. ing orbitals. A state with zero sum on every clique and on every dimer (uj = −ui across each dimer) satisfies B|u⟩= 0. It is invisible to the hoppings and is an eigen- state at t + t′ for every momentum, so these states form the odd twin. For a...",
+        "FIG. 3. Flatness and geometry of the gapped twins. (a) Flat- ness ratio f = ∆iso/W of both twins versus |m| for the loop current (circles) and the NNN term (squares) at t′ = t (filled) and 2t (open), with the trivial even twin at the triple point (gray diamonds) and a trivial loop band (star, ϕ1 = 7π/36). (b) Loop-current bands versus ϕ1 at t′ = t, with exact flat bands as stars [31, S6B]. (c) Berry curvature of the twins (NNN term, t′ = t, |m| = 0.017t), with the ring k = k∗ dashed. (d) G and T versus ln(t/|m|). polarized light [38, 39], whereas a band that stays ex- actly flat while isolated is trivial [Fig. 3(b)] [31, S6B]. In the same two-band picture the Berry curvature is confined to a ring of radius k∗∝|m|1/2 that carries the full unit of flux, and outside it tr g →1/k2 [31, S7]. The integrated metric G = R tr g d2k/2π therefore grows as 1 2 ln(t/|m|) and the trace-condition..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that nearly flat Chern bands, which can host fractional Chern insulators, may be obtained by gapping the band touchings of singular flat bands, but their Chern numbers are usually determined numerically.",
+      "abstract_status": "original"
     },
     {
       "id": "arxiv:2611.37958",
@@ -92,6 +227,32 @@
         "FIG. 1. Symmetry-compatible choices of trial orbitals for the Haldane and QWZ models. We have plotted one of the courier and frozen Wannier functions from the perspective from the origin (indicated by the cross). (Left) For the Haldane model, the dashed orange circle indicates the local distilling region from which six finite-range trial orbitals for the frozen modes are selected, comprising three nearly occupied and three nearly empty modes. The two coarse-grained trial orbitals are centered at the two lattice sites of the honeycomb lattice at the next RG scale. This choice preserves the C3 rotational symmetry and, for ∆= 0, is also compatible with the C6 symmetry of the Haldane model. (Right) For the QWZ model, the trial orbitals are constructed as linear combinations of the modes within each block and are therefore centered at the block center. This choice preserves the C4 rotational..."
       ],
       "ai_summary": "In Other New Materials, this paper argues that we develop a modified formulation of zipper entanglement renormalization for gapped free-fermion systems that enables exact state factorization. Applying zipper entanglement renormalization to Chern insulators, we find numerically that repeated renormalization iterations converge to nontrivial fixed points with finite, nonzero correlation lengths, while preserving the Chern number throughout the flow.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2611.38156",
+      "title": "Nonperturbative ground-state energy from propagators for any interaction",
+      "authors": [
+        "Alexander Kruchkov",
+        "F. Duncan M. Haldane"
+      ],
+      "abstract": "Fractional Chern insulators motivate the search for exact energy relations in strongly correlated flat bands with many-body interactions. Haussmann, Mori, and MacDonald obtained such a relation for pairwise interactions. However, additional three-body and higher-body terms invalidate that energy expression. Nevertheless, three-body and higher-body interaction terms enter the physics of greatest interest in fractional Chern insulators and other competing quantum phases. We obtain a nonperturbative relation between the interacting ground-state energy and the exact propagators for arbitrary many-body couplings beyond the pairwise case.",
+      "journal": "arXiv",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.38156",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://arxiv.org/icons/licenses/by-4.0.png",
+      "figure_urls": [
+        "https://arxiv.org/icons/licenses/by-4.0.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that fractional Chern insulators motivate the search for exact energy relations in strongly correlated flat bands with many-body interactions.",
       "abstract_status": "original"
     },
     {
