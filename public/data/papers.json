@@ -1,6 +1,49 @@
 {
-  "updated_at": "2026-12-01T17:27:17.760157+00:00",
+  "updated_at": "2026-12-02T22:47:15.036750+00:00",
   "papers": [
+    {
+      "id": "doi:10.1103/63ng-lf5t",
+      "title": "Fractional Chern Insulators and Competing States in a Twisted MoTe 2 Lattice Model",
+      "authors": [
+        "Yuchi He",
+        "S. H. Simon",
+        "S. A. Parameswaran"
+      ],
+      "abstract": "We construct an interacting lattice model for twisted MoTe 2 bilayers at a twist angle of approximately 3.7°. We use the infinite density matrix renormalization group (iDMRG) in a cylinder geometry to identify a variety of competing integer and fractional Chern insulators (CIs/FCIs) and charge-density-wave (CDW) states that emerge upon the spontaneous breaking of time-reversal symmetry by valley polarization. We use finite-size analysis to establish the robustness of Chern insulating states even in geometries that admit competing CDWs, and explore the phase transitions between these states driven by increasing sublattice potential or interaction strength. Our Letter highlights the crucial role played by direct spin exchange in stabilizing the parent valley-polarized Chern ferromagnet band, and by mixing with higher bands in destabilizing CIs/FCIs in favor of CDW orders.",
+      "journal": "Physical Review Letters",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.1103/63ng-lf5t",
+      "doi": "10.1103/63ng-lf5t",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that we construct an interacting lattice model for twisted MoTe 2 bilayers at a twist angle of approximately 3.7°.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "doi:10.1103/fwh5-9cm1",
+      "title": "Electrical switching between quantum anomalous Hall states in Janus Fe 2 I X monolayers",
+      "authors": [
+        "Changjun Li",
+        "Heng Gao",
+        "Ming Yan",
+        "Wei Ren"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Electrical switching between quantum anomalous Hall states in Janus Fe 2 I X monolayers in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.1103/fwh5-9cm1",
+      "doi": "10.1103/fwh5-9cm1",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
     {
       "id": "doi:10.1360/sspma-2026-0011",
       "title": "Light-induced tunable high-Chern-number quantum anomalous Hall effect in two-dimensional bmk³-Rashba systems",
@@ -26,6 +69,127 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.01581",
+      "title": "Frustration-driven spontaneous Chern insulator on a honeycomb magnet",
+      "authors": [
+        "Kaushal Kumar Kesharpu",
+        "Alvaro Ferraz",
+        "Evgenii A. Kochetov"
+      ],
+      "abstract": "We show that strong electron correlations and magnetic frustration can spontaneously stabilize a Chern insulator on a honeycomb lattice. Next-nearest-neighbor antiferromagnetic exchange ($J'$) frustrates the nearest-neighbor ($J$) collinear Néel order and favors spiral spin order, while strong on-site repulsion in the large-$U$ limit can fractionalize the electrons into charge and spin degrees of freedom. When these fractionalized quasiparticles hop through the coplanar, counter-rotating spiral spin textures, they acquire a valley-contrasting Berry phase that opens a bulk topological gap with quantized Chern number $|C| = 1$ and chiral edge states. Minimizing the ground-state energy shows that magnetic frustration locks the spiral ordering wavevector $\\vec{Q}_{\\text{min}}$ into these topological regimes, providing an interaction-driven route to Chern insulators in frustrated honeycomb magnets.",
+      "journal": "arXiv",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01581",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.01581-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.01581-fig01.png",
+        "/data/figures/arxiv-2612.01581-fig02.png",
+        "/data/figures/arxiv-2612.01581-fig03.png",
+        "/data/figures/arxiv-2612.01581-fig04.png",
+        "/data/figures/arxiv-2612.01581-fig05.png",
+        "/data/figures/arxiv-2612.01581-fig06.png",
+        "/data/figures/arxiv-2612.01581-fig07.png",
+        "/data/figures/arxiv-2612.01581-fig08.png",
+        "/data/figures/arxiv-2612.01581-fig09.png",
+        "/data/figures/arxiv-2612.01581-fig10.png",
+        "/data/figures/arxiv-2612.01581-fig11.png",
+        "/data/figures/arxiv-2612.01581-fig12.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Honeycomb 𝑡–𝑡′–𝐽–𝐽′ model and representative counter-rotating spiral spin textures [Color online]: (a) Schematic of the bipartite honeycomb lattice composed of sublattice 𝐴(red sites) and sublattice 𝐵(blue sites), illustrating nearest-neighbor (NN, 𝑡) and next-nearest-neighbour (NNN, 𝑡′) electron hopping channels alongside NN (𝐽) and NNN (𝐽′) AFM magnetic interactions. In the counter-rotating spiral case, the in-plane spin angles wind with opposite chiralities on the two sublattices: anti-clockwise on sublattice 𝐴( ® 𝑄𝐴= ® 𝑄) and clockwise on sublattice 𝐵( ® 𝑄𝐵= −® 𝑄). (b) Real-space bond geometry showing the three nearest-neighbor intersublattice vectors ® 𝑒1,2,3 (magenta arrows) and three NNN intrasublattice vectors ® 𝑓1,2,3 (green arrows). (c) First BZ in spiral wavevector space (𝑄𝑥, 𝑄𝑦) with high-symmetry points Γ, ±𝐾, 𝐾′, and 𝑀1,2,3, surrounded by the real-space coplanar...",
+        "FIG. 2. Gapless Dirac semimetal baseline in the unmodulated, inversion-symmetric limit ( ® 𝑄= 0, 𝑀= 0, and 𝜇= 0) [Color online]: Quasiparticle energy dispersion E±(® 𝑘; ® 𝑄= 0) (in units of 𝑡) plotted along the high-symmetry contour −𝐾–Γ–𝐾–𝑀2–Γ for vanishing (𝑡′ = 0.0, dashed blue curves) and finite (𝑡′ = 0.2, solid orange curves) NNN hopping. In the absence of spiral spin modulation and staggered sublattice potential, the valence and conduction bands touch linearly at the BZ corners ±𝐾(green shaded circles), leaving the spectrum gapless and topologically trivial. Introducing a finite 𝑡′ breaks particle-hole symmetry and shifts the Dirac crossing energy from 0 to −3𝑡′ without opening a bulk gap. Inset: First BZ of the honeycomb lattice showing the high-symmetry points Γ, ±𝐾= (0, ±4𝜋/(3 √ 3)), and 𝑀1,2,3, with red arrows tracing the momentum path used in the main plot. ® 𝑒2,3 · ® 𝐾0 =...",
+        "FIG. 3. Transition from a trivial insulator to a self-organized topological Chern phase [Color online]: Comparison of bulk band structure, nanoribbon edge states, and momentum-space Berry curvature across the topological phase transition on a honeycomb lattice for NNN hopping 𝑡′ = 0.2𝑡, spiral wavevector ® 𝑄= (𝜋/3, 0), and chemical potential 𝜇= 0. (a)–(c) Trivial insulating phase (𝑀= −0.1𝑡). (a) Bulk quasiparticle dispersion along the high-symmetry path −𝐾–Γ–𝐾–𝑀2–Γ (inset), showing an inverted-symmetry-broken band gap near −𝐾(green highlight) where the staggered sublattice potential 𝑀dominates over the spiral-induced Dirac mass. (b) Energy spectrum of a zigzag nanoribbon finite along the 𝑦direction (𝑁𝑦= 40 unit cells) and periodic along 𝑥, colored by real-space wave-function localization along 𝑦(red and blue denote opposite edges). The bulk gap (green shaded region) remains completely...",
+        "FIG. 4. Evolution of topological phases across spiral wavevectors ® 𝑄and (𝑡′/𝑡, 𝑀/𝑡) parameter space [Color online]: (a)–(e) Real-space counter-rotating spiral spin textures on the 𝐴(red arrows) and 𝐵(blue arrows) sublattices (top subpanels) and corresponding electronic phase diagrams in the (𝑡′/𝑡, 𝑀/𝑡) plane (bottom subpanels) for wavevectors sampled along the Γ–𝐾high-symmetry path in (f): (a) ® 𝑄= ® 𝐾/6, (b) ® 𝑄= ® 𝐾/3, (c) ® 𝑄= ® 𝐾/2, (d) ® 𝑄= 2 ® 𝐾/3, and (e) ® 𝑄= ® 𝑀1/2 + (0.0, 0.2). As | ® 𝑄| increases from Γ toward 𝐾, the topological insulator wedges with quantized Chern numbers 𝐶= −1 (blue) and 𝐶= +1 (orange) progressively expand out of the trivial band-insulator region (light gray), bounded by the direct gap-closing lines before entering the metallic (dark gray) and topological-metal (magenta, indirect gap closed) regimes at larger |𝑡′/𝑡|. The red star marks the representative...",
+        "FIG. 5. Energetic selection of the spiral ordering wavevector ® 𝑄min and self-consistent topological phase diagrams [Color online]: (a) Total ground-state energy per unit cell 𝐸tot( ® 𝑄)/𝑡along the high-symmetry contour Γ–𝐾–𝑀2–Γ at (𝑡′/𝑡= 0.2, 𝑀/𝑡= 0.1) for (𝐽/𝑡, 𝐽′/𝑡) = (0.0, 0.0) (blue), (0.2, 0.0) (orange), and (0.2, 0.4) (green). Arrows mark the global energy minima: while 𝐽′ = 0 pins the ground state to the uniform collinear state at Γ ( ® 𝑄min = 0), introducing AFM NNN exchange (𝐽′/𝑡= 0.4) shifts the global minimum into the interior of the Brillouin zone along Γ–𝐾. (b) Ground-state wavevector magnitude | ® 𝑄min|/| ® 𝐾| in the (𝐽′/𝑡, 𝐽/𝑡) exchange plane across 𝑡′/𝑡∈{0.1, 0.2, 0.3} (columns) and 𝑀/𝑡∈{0.1, 0.2} (rows), obtained by minimizing 𝐸tot( ® 𝑄) over the 𝜋/6 irreducible Brillouin-zone wedge in (d). Solid black curves bound the quantized Chern insulator phase (|𝐶| = 1)..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that we show that strong electron correlations and magnetic frustration can spontaneously stabilize a Chern insulator on a honeycomb lattice. Minimizing the ground-state energy shows that magnetic frustration locks the spiral ordering wavevector $\\vec{Q}_{\\text{min}}$ into these topological regimes, providing an interaction-driven route to Chern insulators in frustrated honeycomb magnets.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.01510",
+      "title": "Symmetry-enforced uniqueness of the ideal Chern band in the kagome lattice",
+      "authors": [
+        "Manato Fujimoto"
+      ],
+      "abstract": "Ideal Chern bands share the quantum geometry of the lowest Landau level and favor fractional Chern insulators (FCIs), but a lattice generally admits a continuous family of them. We show that threefold rotation and inversion select a unique ideal band with Chern number one in the kagome lattice. It is the exact top band of tight-binding Hamiltonians of a spin-1 form, whose nearest-neighbor spin-orbit coupling is $1/\\sqrt{3}$ times the spin-independent hopping. From these Hamiltonians, we find short-range hopping models with an isolated, nearly ideal, and nearly flat band that hosts FCIs.",
+      "journal": "arXiv",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01510",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Kagome_Lattice",
+      "image_url": "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+      "figure_urls": [
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Kagome lattice and ideal band. (a) Sublattices 1, 2, and 3, the unit cell spanned by a1 and a2 (shaded), and the hops j →j + 1 with amplitudes ζ1 (NN, solid arrows) and ζ2 (NNN, dashed arrows). The dotted lines show the two kinds of third-neighbor bonds of a site, through a NN site (t3) and across a hexagon (t′ 3). (b) Berry curvature of the ideal band divided by its BZ average. kagome lattice comes close to this geometry. Here we show that threefold rotation and inversion leave the kagome lattice with one orbital per site only one ideal band with Chern number |C| = 1, up to time reversal and sublattice gauge transformations, for hop- ping of any range. It is the exact top band of tight- binding Hamiltonians of the spin-1 form n(k) · L, whose nearest-neighbor spin-orbit coupling is 1/ √ 3 times the spin-independent hopping. The simplest of these Hamil- tonians has rapidly...",
+        "FIG. 2. Ideality and flatness in the (Φ△, ρ12) plane of the model with ζ1, ζ2, and the same-sublattice hopping t3. (a) Distance D from the ideal band and (b) W/∆for t3 = 0. (c) W/∆minimized over t3 and (d) the minimizing t3 in units of |ζ1|. In (b,c), orange marks negative W/∆, where the top and middle bands overlap. The dash-dotted line follows the minimum of D over ρ12 at each Φ△where this minimum is below 0.03, and the star marks the flat-band model truncated after NNN. (e,f) Bands at the valley point (Φ△, ρ12) = (130◦, 0.085) marked by the circle, in units of |ζ1|, for t3 = 0 and for the minimizing t3. 0 45 90 135 180 Φ (deg) 0.8 0.4 0.0 0.4 ρ12 (a) 0 0.05 0.1 ∆MB/V 0 0.5 1 φ/2π 0 0.1 (E −E1)/V (b)",
+        "FIG. 3. The projected problem at ν = 2/3 solved by ED on the N = 36 torus. (a) Many-body gap ∆MB on the plane of Fig. 2, with the same lines and symbols. Gray cells are not FCIs. (b) Spectral flow at the circle under a boundary phase ϕ along one side of the torus, with the three lowest states in red. zeros of more components must then be pinned by the same symmetry."
+      ],
+      "ai_summary": "In Kagome Lattice, this paper argues that ideal Chern bands share the quantum geometry of the lowest Landau level and favor fractional Chern insulators (FCIs), but a lattice generally admits a continuous family of them. We show that threefold rotation and inversion select a unique ideal band with Chern number one in the kagome lattice.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.00705",
+      "title": "Interatomic Spin-Orbit Coupling Controls Floquet Spin Splitting and Multiple Topological Transitions",
+      "authors": [
+        "Runhan Li",
+        "Ying Dai",
+        "Chengwang Niu",
+        "Maia G. Vergniory"
+      ],
+      "abstract": "The microscopic form of spin-orbit coupling (SOC) can play a qualitatively different role in equilibrium and periodically driven systems. Using an extended Slater-Koster formalism, we construct a multiorbital tight-binding model for buckled honeycomb monolayers incorporating both onsite and interatomic SOC. Under circularly polarized light, we find two distinct topological transition pathways depending on the initial equilibrium topology: a higher-order topological insulator undergoes successive transitions into Chern insulating phases with Chern numbers $|C|=1$ and $|C|=2$, whereas a quantum spin Hall insulator undergoes a direct transition into a $|C|=2$ phase. While onsite SOC primarily governs the equilibrium topology, interatomic SOC can substantially enhance light-induced spin splitting and alter the topological transition pathway. A minimal symmetry-constrained Floquet $k\\cdot p$ model reveals that, to leading order in $1/Ω$ and for weak SOC, the spin splitting induced by onsite SOC alone emerges at quadratic order, whereas interatomic SOC contributes already at linear order. First-principles calculations for Bi and SbBi monolayers reproduce the distinct transition pathways. Our findings demonstrate how microscopic SOC terms that play a secondary role in equilibrium can qualitatively reshape the Floquet response, highlighting the importance of the microscopic form of SOC in light-induced control of electronic topology and spin splitting.",
+      "journal": "arXiv",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00705",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.00705-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.00705-fig01.png",
+        "/data/figures/arxiv-2612.00705-fig02.png",
+        "/data/figures/arxiv-2612.00705-fig03.png",
+        "/data/figures/arxiv-2612.00705-fig04.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. (a) Schematic of the TB model on a buckled hon- eycomb lattice. The red and blue spheres denote the two sublattices located at different heights, and d1, d2, d3 rep- resent nearest-neighbor bond vectors, respectively. (b) First Brillouin zone with the high-symmetry points. (c) Phase di- agram of the TB model as functions of the buckling angle and the onsite SOC strength, where the color scale denotes the global band gap. (d, g) Band structures for λsoc = 0.4 and 1.2, respectively. (e, h) Corresponding ribbon spectra for λsoc = 0.4 and 1.2, showing floating edge states and helical edge states, respectively. (f) Charge distributions of hexago- nal nanoflake of the TB model at λsoc = 0.4. (i) Evolution of the Wannier charge centers (WCCs) for λsoc = 1.2, yielding Z2 = 1. Vppπ, the onsite SOC strength λsoc, two interatomic SOC parameters Kppσ and K′ ppπ, and the buckling angle θ. To...",
+        "FIG. 2. (a) Schematic illustration of light-induced spin splitting and topological transitions with tunable Chern numbers. (b) Contour distributions of the light-induced spin-splitting energy of the lowest conduction band at the Γ point in the HOTI phase as functions of the onsite SOC λsoc and the interatomic SOC tsoc, under right-circularly polarized light (RCPL) with fixed ℏω = 6 eV and eA/ℏ= 0.2 ˚ A −1. (c) Topological phase diagram for an initial HOTI phase as a function of light amplitude and frequency; the color scale denotes the global bulk gap, and the dashed lines mark the phase boundaries between regions with different Chern numbers. (d) Global gap and Chern number versus light amplitude at fixed frequency for an initial HOTI phase. (e, f) Edge spectra of the driven model for an initial HOTI phase in the |C| = 1 and |C| = 2 regions, respectively. Ec,↓. At leading order in 1/Ω,...",
+        "FIG. 3. (a) Topological phase diagram of the TB model for an initial QSH phase as a function of light amplitude and frequency, with the color scale denoting the global bulk gap. (b) Edge spectrum of the TB model for an initial QSH phase under RCPL in the C = 2 region.",
+        "FIG. 4. (a) Orbital-resolved band structure of the buckled Bi monolayer including SOC. (b) Edge spectrum of the Bi monolayer. (c) Evolution of the global bulk gap and the Chern number versus light amplitude for the Bi monolayer under RCPL at fixed frequency. (d) Edge spectrum of the driven Bi monolayer at a representative light amplitude in the C = 2 region. We next examine these light-induced phase transitions in realistic materials using first-principles calculations for representative buckled group-V monolayers. We take a buckled bismuthene monolayer as a representative exam- ple [14, 52, 55]. Figure 4(a) shows the band structure with SOC. The bands near the Fermi level contain contri- butions from all three Bi p orbitals, motivating a spinful multiorbital description. Owing to the strong intrinsic SOC of Bi, a band inversion occurs at the Γ point, mak- ing the bismuthene monolayer a..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that the microscopic form of spin-orbit coupling (SOC) can play a qualitatively different role in equilibrium and periodically driven systems. Using an extended Slater-Koster formalism, we construct a multiorbital tight-binding model for buckled honeycomb monolayers incorporating both onsite and interatomic SOC.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/y35w-4wd2",
+      "title": "Hall conductance in a weakly time-reversal invariant open system",
+      "authors": [
+        "Alexander Fagerlund",
+        "Christopher Ekman",
+        "Rodrigo Arouca"
+      ],
+      "abstract": "The quantum Hall effect and the quantum anomalous Hall effect both require time-reversal invariance (TRI) to be broken. We show that nonequilibrium effects can cause Hall physics to arise even when the system is weakly time-reversal symmetric and no magnetic field is applied. In our model, this occurs due to a fermionic subsystem breaking time-reversal invariance even if the system as a whole does not. The fermions receive a TRI-breaking self-energy, caused by interactions with bosonic degrees of freedom in the system and with an external reservoir. As a result, the fermions develop a nonquantized Hall conductance. We demonstrate that, unlike in the equilibrium case, the presence of a mass term is insufficient for the Hall conductance to appear, and wavefunction renormalization effects have to be included.",
+      "journal": "Physical Review Research",
+      "published": "2026-12-01",
+      "url": "https://doi.org/10.1103/y35w-4wd2",
+      "doi": "10.1103/y35w-4wd2",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that the quantum Hall effect and the quantum anomalous Hall effect both require time-reversal invariance (TRI) to be broken. We show that nonequilibrium effects can cause Hall physics to arise even when the system is weakly time-reversal symmetric and no magnetic field is applied.",
+      "abstract_status": "original"
     },
     {
       "id": "arxiv:2611.41352",
@@ -1680,7 +1844,7 @@
         "Tiago V. C. Antão",
         "Anouar Moustaj"
       ],
-      "abstract": "Tensor network methods have been instrumental in addressing exponentially large many-body problems. Most recently, these techniques have also been applied to single-particle tight-binding Hamiltonians, allowing observables to be evaluated on exponentially large lattices. Here, we show that the scale-separated nature of these methods allows for a natural encoding of self-similar structures, such as the Sierpiński gasket, a scale-invariant fractal with Hausdorff dimension $\\log 3/\\log 2 \\approx 1.58$, yielding an exact and compact representation of Hamiltonians on such lattices. Using this encoding, we study a Chern insulator, the flux kagome model, confined to this fractal geometry, and develop methods to investigate its topological states within a tensor network framework. This allows us to reach much higher fractal generations than would otherwise be possible with dense-matrix methods, resolving the density of states of a deep fractal with over 100 million sites. Furthermore, the larger structures allow us to resolve topology in smaller gaps, suggesting that these methods could be instrumental in understanding the interplay between topology and non-integer dimensionality.",
+      "abstract": "Tensor network methods have been instrumental in addressing exponentially large many-body problems. Most recently, these techniques have also been applied to single-particle tight-binding Hamiltonians, allowing observables to be evaluated on exponentially large lattices. Here, we show that the scale-separated nature of these methods allows for a natural encoding of self-similar structures, such as the Sierpiński gasket, a scale-invariant fractal with Hausdorff dimension $\\log 3/\\log 2\\approx1.58$, yielding an exact and compact representation of Hamiltonians on such lattices. Because the gasket looks the same at every scale, the same tensor encodes each of its length scales, so the size of the representation grows only linearly with the fractal generation. Using this encoding, we study a Chern insulator, the flux kagome model, confined to this fractal geometry, and develop methods to investigate its topological states within a tensor network framework. This allows us to reach much higher fractal generations than would otherwise be possible with dense-matrix methods, resolving the density of states of a deep fractal with over 100 million sites. Furthermore, the larger structures allow us to resolve topology in smaller gaps, suggesting that these methods could be pivotal in understanding the interplay between topology and non-integer dimensionality.",
       "journal": "arXiv",
       "published": "2026-11-09",
       "url": "https://arxiv.org/abs/2611.12546",
@@ -1694,11 +1858,11 @@
         "/data/figures/arxiv-2611.12546-fig03.png"
       ],
       "figure_captions": [
-        "FIG. 1. Using scale-invariance to separate the Hamiltonian into different length scales. (a) The flux kagome model of Eq. (1) on the g = 3 SG, with its 27 sites and nearest-neighbor bonds. A hop along an arrow carries the amplitude t eiϕ, so every smallest triangle encloses the flux 3ϕ (pink) and every hole the flux −6ϕ (blue), both counted clockwise. (b) The scale-separated encoding of a site. A site is selected by a sequence of choices, one per length scale, represented by an index sequence. (c) In this scale-separated formalism, the Hamiltonian of the gth generation SG is exactly representable as an MPO, with g−1 repeated geometry (green) tensor cores and one final model-specific (brown) tensor core. (d) All geometry tensor cores are identical and can be represented as an automaton. Here, each circle represents a virtual state, and the arrows indicate what transition occurs for a...",
-        "FIG. 2. The real-space Chern number (RSCN) adapted to MPOs. (a) The subsets A (red), B (green) and C (blue) and the construction of the corresponding subset projectors. (b) The MPO contraction resulting in the RSCN of Eq. (3). product over the cores: a projector onto the fixed index on each of the first p + 1 cores and the identity on the remaining l cores, drawn as the Kronecker-delta tensors and lines in Fig. 2(a). The contraction above is therefore Eq. (3) written with MPOs. While the RSCN provides a global measure of topology, the local Chern marker resolves the spatial distribution of the topological response. It has been studied in aperiodic systems [15, 80] and applied to fractal geometries [81, 82]. Ref. [15] demonstrates how a quenched local Chern marker represented as an MPO can be used to spatially resolve topological phases in two-dimensional systems. It is defined as Ci =...",
-        "FIG. 3. Density of states (DOS) of the Sierpi´ nski kagome model, computed for a 17th-generation gasket. (a) Zero flux, ϕ = 0. (b) Finite flux, ϕ = π/6. (c) The momentum-resolved spectral function A(k, E) of the Sierpi´ nski kagome model on a 10th- generation gasket, obtained by projecting the spectral function, computed with the kernel polynomial method (KPM), onto plane-wave states along the high-symmetry path Γ −K −M −Γ of the periodic kagome lattice. The spectral weight reveals band-like features despite the absence of translational invariance. (d) RSCN of the same 10th-generation gasket, evaluated for the Fermi projector ˆ P(E) as a function of the Fermi energy E. The inset shows a zoom of the RSCN obtained using a hybrid method combining MPO-based purification with sparse exact diagonalization on a larger region. in Fig. 3(b) correspond to true gaps with no spectral weight along..."
+        "FIG. 1. Using scale-invariance to separate the Hamiltonian into different length scales. (a) The flux kagome model of Eq. (1) on the g = 3 SG, with its 27 sites and nearest-neighbor bonds. A hop along an arrow carries the amplitude t eiϕ, so every smallest triangle encloses the flux 3ϕ (pink) and every hole the flux −6ϕ (blue), both counted clockwise. (b) The scale-separated encoding of a site. A site is selected by a sequence of choices, one per length scale, represented by an index sequence. (c) In this scale-separated formalism, the Hamiltonian of the gth generation SG is exactly representable as an MPO, with g −1 repeated geometry tensor cores (green) and one final model-specific (brown) tensor core. (d) Because the SG is self-similar, all geometry tensor cores are identical and can be represented as an automaton. Here, each circle represents a virtual state, and the arrows indicate...",
+        "FIG. 2. The real-space Chern number (RSCN) adapted to MPOs. (a) The subsets A (red), B (green) and C (blue) and the construction of the corresponding subset projectors. (b) The MPO contraction resulting in the RSCN of Eq. (3). Here, we introduce a tensor network approach to calculating the RSCN, in which each subset is represented with scale-separated indices. Specifically, selecting appropriate subsets reduces to fixing the first tensor cores to a common prefix of p indices, followed by an α, β or γ index for the A, B and C subsets, respectively. The remaining l indices are left free, so that each subset forms an lth-generation Sierpi´ nski gasket, as shown in Fig. 2(a). The corresponding subset projectors are constructed by contracting ˆ P with the appropriate Kronecker-delta tensors (circles) and identity tensors (straight lines). In a regime where the RSCN is quantized, its value...",
+        "FIG. 3. Density of states (DOS) of the Sierpi´ nski kagome model, computed for a 17th-generation gasket. (a) Zero flux, ϕ = 0. (b) Finite flux, ϕ = π/6. (c) The momentum-resolved spectral function A(k, E) of the Sierpi´ nski kagome model on a 10th- generation gasket, obtained by projecting the spectral function, computed with the kernel polynomial method (KPM), onto plane-wave states along the high-symmetry path Γ −K −M −Γ of the periodic kagome lattice. The spectral weight reveals band-like features despite the absence of translational invariance. (d) RSCN of the same 10th-generation gasket, evaluated for the Fermi projector ˆ P(E) as a function of the Fermi energy E. The inset shows a zoom of the RSCN obtained using a hybrid method combining MPO-based purification with sparse exact diagonalization on a larger region. use plane waves as a projection basis. A similar approach was shown..."
       ],
-      "ai_summary": "In Kagome Lattice, this paper argues that tensor network methods have been instrumental in addressing exponentially large many-body problems. Here, we show that the scale-separated nature of these methods allows for a natural encoding of self-similar structures, such as the Sierpiński gasket, a scale-invariant fractal with Hausdorff dimension $\\log 3/\\log 2 \\approx 1.58$, yielding an exact and compact representation of Hamiltonians on such lattices.",
+      "ai_summary": "In Kagome Lattice, this paper argues that tensor network methods have been instrumental in addressing exponentially large many-body problems. Here, we show that the scale-separated nature of these methods allows for a natural encoding of self-similar structures, such as the Sierpiński gasket, a scale-invariant fractal with Hausdorff dimension $\\log 3/\\log 2\\approx1.58$, yielding an exact and compact representation of Hamiltonians on such lattices.",
       "abstract_status": "original"
     },
     {
@@ -3383,27 +3547,6 @@
       ],
       "ai_summary": "In Oxide Heterostructure, this paper argues that chern insulators have optical properties that are strikingly different than ordinary chiral media. For bulk Chern insulators, we derive the normal-incidence transmission and reflection coefficients of multilayer structures, identify the associated Faraday and Kerr angles, and show that these optical rotations provide a direct optical signature of topology at low frequencies.",
       "abstract_status": "original"
-    },
-    {
-      "id": "doi:10.1103/63ng-lf5t",
-      "title": "Fractional Chern insulators and competing states in a twisted MoTe 2 lattice model",
-      "authors": [
-        "Yuchi He",
-        "S. H. Simon",
-        "S. A. Parameswaran"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Fractional Chern insulators and competing states in a twisted MoTe 2 lattice model in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review Letters",
-      "published": "2026-10-13",
-      "url": "https://doi.org/10.1103/63ng-lf5t",
-      "doi": "10.1103/63ng-lf5t",
-      "source": "Crossref",
-      "material_system": "Other_New_Materials",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
-      "abstract_status": "ai_assisted"
     },
     {
       "id": "arxiv:2610.16659",
