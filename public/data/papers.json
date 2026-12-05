@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:02:20.494832+00:00",
+  "updated_at": "2026-12-05T09:09:44.773081+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010709",
@@ -22,6 +22,38 @@
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that abstract Integrating spin, valley, and orbital degrees of freedom in a single material platform is desirable for multi-functional topological electronics. Using first-principles and tight-binding calculations, we show that nested double-honeycomb MX 12 ( M = Nb, Ta; X = C, Si) monolayers host a d -derived spin-up valley at Γ and a p z -derived spin-down valley at K, producing intrinsic spin-valley-orbital locking.",
       "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/n961-7qx3",
+      "title": "Quantum Anomalous Hall Metals with Interface-Governed Plateau Hierarchy",
+      "authors": [
+        "Binbin Wang",
+        "Jiayuan Hu",
+        "Humian Zhou",
+        "Tongtong Jia",
+        "Zheng Sun",
+        "Chang Liu",
+        "Bo Zhang",
+        "Jiaqi Li",
+        "Dong Qian",
+        "Tingxin Li",
+        "X. C. Xie",
+        "Yunchuan Kong",
+        "Chui-Zhen Chen",
+        "Di Xiao"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Quantum anomalous Hall metals with interface-governed plateau hierarchy in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review Letters",
+      "published": "2026-12-04",
+      "url": "https://doi.org/10.1103/n961-7qx3",
+      "doi": "10.1103/n961-7qx3",
+      "source": "Crossref",
+      "material_system": "Oxide_Heterostructure",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
     },
     {
       "id": "doi:10.1103/63ng-lf5t",
@@ -1744,7 +1776,7 @@
         "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
       ],
       "figure_captions": [
-        "Fig. 1H. Unlike many of the reported Chern insulating states in mRG(21, 23-27), the Chern insulators here show no commensurability with the underlying moiré lattice and span a continuous filling range. From now on, we will mainly focus on the most pronounced state with 𝐶= 2 near 𝜈= −2.5 and 𝐷= 50mV/nm (the default values for 𝜈 and 𝐷 unless otherwise specified). Fig. 1I shows a robust QAH effect for this state (measured with the bias-annealed protocol). A coercive field around 70mT is observed. See Fig. S6 for the 𝐶= −1 QAH effect. Electrical noise for the 𝑪= 𝟐 Chern insulator Next, we investigate the 𝐼−𝑉 characteristic of the 𝐶= 2 Chern state. Fig. 2A shows the bias current dependence of the differential longitudinal ( ௗ௏ ೣೣ ௗூ, top panel) and transverse ( ௗ௏ ೣ೤ ௗூ, bottom panel) resistance measured at 𝐵= −50mT (the default magnetic field from now on unless 5 otherwise specified; it is...",
+        "Fig. 1H. Unlike many of the reported Chern insulating states in mRG(19, 21-25), the Chern insulators here show no commensurability with the underlying moiré lattice and span a continuous filling range. From now on, we will mainly focus on the most pronounced state with 𝐶= 2 near 𝜈= −2.5 and 𝐷= 50mV/nm (the default values for 𝜈 and 𝐷 unless otherwise specified). Fig. 1I shows a robust QAH effect for this state (measured with the bias-annealed protocol). A coercive field around 70mT is observed. See Fig. S6 for the 𝐶= −1 QAH effect. Electrical noise for the 𝑪= 𝟐 Chern insulator Next, we investigate the 𝐼−𝑉 characteristic of the 𝐶= 2 Chern state. Fig. 2A shows the bias current dependence of the differential longitudinal ( ௗ௏ ೣೣ ௗூ, top panel) and transverse ( ௗ௏ ೣ೤ ௗூ, bottom panel) resistance measured at 𝐵= −50mT (the default magnetic field from now on unless 5 otherwise specified; it is...",
         "Fig. 2B. Each curve is vertically displaced for clarity. Random telegraph noise is observed for 𝐼≳16nA. The characteristic time scale of the noise decreases with increasing bias and eventually becomes too short to be resolved directly in the time domain plot. We quantify the fluctuation dynamics by Fourier transforming the time domain signals and plot the noise power spectral density (PSD) of 𝑉 ௫௫ (𝑆௩) as a function of frequency 𝑓 and 𝐼 in Fig. 2C (The narrow vertical features originate from instrumental noise). Broadband noise appears above the threshold current 𝐼≈16nA. The PSD progressively extends towards higher frequencies with increasing bias. Its zero-frequency amplitude reaches a maximum near 𝐼= 21nA. Representative PSD spectra (with scaled amplitude for clarity) are shown in Fig. 2D in log-scale. The spectra are well described by a Lorentzian function on top of a white noise...",
         "Fig. 2E. The monotonic increase in the corner frequency corresponds to the progressively faster fluctuation dynamics with increasing bias current shown in",
         "Fig. 2B. Origin of electrical noise and memory effects The observed electrical noise implies current-induced random fluctuations in the charge flow; the slow dynamics (in the Hz range) suggests that the fluctuations are likely caused by current- induced de-pinning of some forms of mesoscopic domains. (Note that current-induced heating is unlikely to produce the observed telegraph noise, see more discussions later.) In this section, we investigate the dependence of the low-frequency noise on various experimental tuning knobs to shed light on its origin. We first study the magnetic field dependence of the integrated noise PSD (between 3Hz and 30Hz) for the 𝐶= 2 Chern insulator in"
@@ -3511,38 +3543,6 @@
       ],
       "ai_summary": "In Other New Materials, this paper argues that recent photoluminescence experiments in twisted MoTe$_2$ have reported signatures of anyons binding to trapped trions. Surprisingly, we find that the anyon-impurity binding energy ratio between $ν=-2/3$ and $-3/5$ is close to $5/3$ for either short- or long-ranged impurity-electron interactions.",
       "abstract_status": "original"
-    },
-    {
-      "id": "doi:10.1103/n961-7qx3",
-      "title": "Quantum anomalous Hall metals with interface-governed plateau hierarchy",
-      "authors": [
-        "Binbin Wang",
-        "Jiayuan Hu",
-        "Humian Zhou",
-        "Tongtong Jia",
-        "Zheng Sun",
-        "Chang Liu",
-        "Bo Zhang",
-        "Jiaqi Li",
-        "Dong Qian",
-        "Tingxin Li",
-        "X. C. Xie",
-        "Yunchuan Kong",
-        "Chui-Zhen Chen",
-        "Di Xiao"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Quantum anomalous Hall metals with interface-governed plateau hierarchy in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review Letters",
-      "published": "2026-10-14",
-      "url": "https://doi.org/10.1103/n961-7qx3",
-      "doi": "10.1103/n961-7qx3",
-      "source": "Crossref",
-      "material_system": "Oxide_Heterostructure",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
-      "abstract_status": "ai_assisted"
     },
     {
       "id": "arxiv:2610.19284",
