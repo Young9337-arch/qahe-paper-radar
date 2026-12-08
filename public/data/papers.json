@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-07T09:54:09.487458+00:00",
+  "updated_at": "2026-12-08T11:54:58.685191+00:00",
   "papers": [
+    {
+      "id": "doi:10.1103/pvpy-fv2w",
+      "title": "Half-integer quantum anomalous Hall effect in MnBi 2 Te 4 via nonmagnetic extension",
+      "authors": [
+        "Igor P. Rusinov",
+        "Tatiana V. Menshchikova",
+        "Evgueni V. Chulkov"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Half-integer quantum anomalous Hall effect in MnBi 2 Te 4 via nonmagnetic extension in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-07",
+      "url": "https://doi.org/10.1103/pvpy-fv2w",
+      "doi": "10.1103/pvpy-fv2w",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://doi.org/images/aps-logo.svg?1794353053",
+      "figure_urls": [
+        "https://doi.org/images/aps-logo.svg?1794353053",
+        "https://doi.org/images/tailwind/icons/rss.svg",
+        "https://cdn.journals.aps.org/development/journals/images/tailwind/plp-logo.png",
+        "https://cdn.journals.aps.org/development/journals/images/tailwind/footer-logo.png"
+      ],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
     {
       "id": "doi:10.1088/0256-307x/44/1/010709",
       "title": "Coexisting Quantum Anomalous, Quantum Spin, and Orbital Hall Effects in a Nested Double-Honeycomb Lattice",
@@ -81,6 +107,33 @@
         "FIG. 3. Adiabatic preparation of the right ground state. Blue lines: response during ramps λ(t)=λ0 sin2(πt/2T) of duration T = 5, 10, 20, from Eq. (15). Dots: result from exact non- Hermitian time evolution for a duration T =10. Dashed: the value of the variance 2 Var( ˆ Nw). Gray: response after a sud- den switch-on, ˙ λ(t) = λ0δ(t). Inset: root-mean-square devi- ation from 2 Var( ˆ Nw) after the ramp, versus T; dashed line: sudden switch-on. Calculations were performed on a 24 × 24 lattice, using a Gaussian window of width σ = 3. Hopping time defines our time units. The first term is the adiabatic response, Eq. (13), at the instantaneous value λ(t), while the second term describes the excitations created by the switch-on. Figure 3 illus- trates this preparation and resulting response. For a sud- den switch-on, the response oscillates at the excitation energies, and reproduces 2 Var( ˆ..."
       ],
       "ai_summary": "In Other New Materials, this paper argues that the Středa formula reveals the Chern number of a two-dimensional insulator through the static response of its density to a magnetic field.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.08193",
+      "title": "Topologically protected bulk-boundary entanglement: Monitored edge of a Chern insulator",
+      "authors": [
+        "Haoyu Guo",
+        "Chao-Ming Jian",
+        "Matthew S. Foster"
+      ],
+      "abstract": "We consider the effects of density monitoring at the boundary of a 2D free-fermion lattice Chern insulator. We show that arbitrarily weak monitoring induces a jump in the bulk-boundary entanglement relative to the ground state in the topological phase, due to measurement-induced scrambling of the edge-state distribution function. Rapid monitoring instead freezes the outer layer of the crystal, while the physical edge mode reconstitutes in the next layer. Stronger monitoring of the outer layer produces a more weakly monitored effective edge mode, leading to the same bulk-boundary entanglement jump in the high-measurement limit when the boundary layer includes the first two rows. Our calculations employ the exact boundary Green's function and an effective nonlinear sigma model, as well as microscopic numerics for monitored fermions.",
+      "journal": "arXiv",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.08193",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.08193-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.08193-fig01.png",
+        "/data/figures/arxiv-2612.08193-fig02.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. (a,b) Schematic of weak and strong boundary moni- toring on a semi-infinite cylinder. The main effect of weak monitoring (a) is “heating” of the edge state, which pro- duces a jump in the bulk-boundary entanglement relative to the ground state. Strong monitoring (b) Zeno freezes [1] the boundary, pushing the now weakly monitored chiral edge mode to the second layer. (c) Bulk (gray) and edge (black) spectra of the Chern insulator model versus kx for the indi- cated values of r. arXiv:2612.08193v1 [cond-mat.mes-hall] 4 Dec 2026 2 fermion hopping), the trivial boundary retains proper- ties resembling those of its ground state, whereas the topological case exhibits a “jump” in the bulk-boundary entanglement relative to the ground state, attributable to the measurement-induced heating of the edge state. As the monitoring strength increases, we find a topo- logical reconstruction: the...",
+        "Fig. 1. The x- direction is periodic and the y-direction is semi-infinite y = 0, 1, 2, . . . . The edge states of Eq. (1) are shown in Fig. 1(c) for a few values of r. To characterize this boundary spectrum, we integrate out the unmonitored semi-infinite bulk. Define mk ≡ r −cos kx, z ≡(ω + i0+)/t0, and the orbital projectors P± ≡(I ± σx)/2. As shown in the Supplementary Ma- terial (SM) [41], the retarded Green’s function (without monitoring) projected onto row 0 is GR 0 (ω, kx) = 1 t0 \u0002 z −σx sin kx −σzmk −ΣR(z, kx)P− \u0003−1 , (2) where the bulk embedding self-energy is ΣR(z, kx) = N(z, kx) 2(z −sin kx), N(z, kx) ≡z2 + 2r cos kx −r2 − q z2 −E2 +(kx) q z2 −E2 −(kx), E2 ±(k) ≡sin2 kx + (mk ± 1)2. (3) The square-root branches obey retarded boundary con- ditions; their branch cuts describe the bulk continuum. The surface spectral function A0 = −2 Im GR 0 contains this continuum and a..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that we consider the effects of density monitoring at the boundary of a 2D free-fermion lattice Chern insulator. We show that arbitrarily weak monitoring induces a jump in the bulk-boundary entanglement relative to the ground state in the topological phase, due to measurement-induced scrambling of the edge-state distribution function.",
       "abstract_status": "original"
     },
     {
@@ -1378,32 +1431,6 @@
       ],
       "figure_captions": [],
       "ai_summary": "In Moire Superlattice, this paper argues that moiré semiconductors built on angle-aligned transition metal dichalcogenide (TMD) heterobilayers provide a physical realization of the Kondo lattice model, in which one TMD layer is prepared in a Mott insulating state supporting a lattice of local magnetic moments and the other layer in a metallic state supporting itinerant carriers. We further demonstrate that the magnetic field required to induce the Kondo breakdown and to stabilize the symmetry-broken Chern insulator is twist angle dependent.",
-      "abstract_status": "ai_assisted"
-    },
-    {
-      "id": "doi:10.1103/pvpy-fv2w",
-      "title": "Half-integer quantum anomalous Hall effect in MnBi 2 Te 4 via nonmagnetic extension",
-      "authors": [
-        "Igor P. Rusinov",
-        "Tatiana V. Menshchikova",
-        "Evgueni V. Chulkov"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Half-integer quantum anomalous Hall effect in MnBi 2 Te 4 via nonmagnetic extension in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review B",
-      "published": "2026-11-13",
-      "url": "https://doi.org/10.1103/pvpy-fv2w",
-      "doi": "10.1103/pvpy-fv2w",
-      "source": "Crossref",
-      "material_system": "Other_New_Materials",
-      "image_url": "https://doi.org/images/aps-logo.svg?1794353053",
-      "figure_urls": [
-        "https://doi.org/images/aps-logo.svg?1794353053",
-        "https://doi.org/images/tailwind/icons/rss.svg",
-        "https://cdn.journals.aps.org/development/journals/images/tailwind/plp-logo.png",
-        "https://cdn.journals.aps.org/development/journals/images/tailwind/footer-logo.png"
-      ],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
     },
     {
