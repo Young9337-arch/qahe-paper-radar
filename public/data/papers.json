@@ -1,6 +1,231 @@
 {
-  "updated_at": "2026-12-08T11:54:58.685191+00:00",
+  "updated_at": "2026-12-09T12:52:35.832604+00:00",
   "papers": [
+    {
+      "id": "doi:10.1103/w4jq-ncsl",
+      "title": "Valley-polarized quantum anomalous Hall effect in alkali metal–doped V I 3 monolayers",
+      "authors": [
+        "Wenlu Zhang",
+        "Xiaoxiao Man",
+        "Yajie Zheng",
+        "Yaling Zhang",
+        "Jie Xu",
+        "Liang Gu",
+        "Yongli Xie",
+        "Xiaoqing Gao",
+        "Xiaoyu Cheng",
+        "Junhua Hou",
+        "Meize Li",
+        "Huisheng Zhang",
+        "Xiaohong Xu"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Valley-polarized quantum anomalous hall effect in alkali metal-doped VI 3 monolayers in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-08",
+      "url": "https://doi.org/10.1103/w4jq-ncsl",
+      "doi": "10.1103/w4jq-ncsl",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.13508",
+      "title": "Mesoscopic Dynamics under Broken Symmetries: From Quantum Chaos to Topological Whispering-Gallery Modes",
+      "authors": [
+        "Tim Rudolph",
+        "Jung-Wan Ryu",
+        "Martina Hentschel"
+      ],
+      "abstract": "Symmetry breaking can profoundly alter the dynamical properties of mesoscopic systems, giving rise to phenomena ranging from quantum chaos to topologically nontrivial modes. Here, we explore these consequences using whispering-gallery modes (WGMs) and their trajectory counterparts as paradigmatic examples of regular dynamics associated with rotational symmetry and the conservation of angular momentum. We first follow their fate under broken rotational symmetry in real and momentum space, as encountered in non-circular billiards and circular bilayer graphene cavities with trigonal warping, where the loss of angular-momentum conservation can give rise to chaotic dynamics. We complement these settings by constructing a time-reversal-symmetry-broken system that nevertheless retains the key ingredients underlying WGM formation. A circular-disk Chern insulator (CI) combines intrinsically dissipation-free charge transport, provided by the quantum anomalous Hall (QAH) response and chiral edge states, with a rotationally symmetric geometry that preserves angular momentum, such that the emergence of WG-type modes can be expected. Indeed, solving the self-consistent Maxwell problem, we identify topological whispering-gallery modes (TWGMs) characterized by unidirectional propagation, strong edge localization, and exceptionally weak intrinsic radiative damping.",
+      "journal": "arXiv",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13508",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.13508-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.13508-fig01.png",
+        "/data/figures/arxiv-2612.13508-fig02.png",
+        "/data/figures/arxiv-2612.13508-fig03.png",
+        "/data/figures/arxiv-2612.13508-fig04.png",
+        "/data/figures/arxiv-2612.13508-fig05.png",
+        "/data/figures/arxiv-2612.13508-fig06.png",
+        "/data/figures/arxiv-2612.13508-fig07.png",
+        "/data/figures/arxiv-2612.13508-fig08.png",
+        "/data/figures/arxiv-2612.13508-fig09.png",
+        "/data/figures/arxiv-2612.13508-fig10.png",
+        "/data/figures/arxiv-2612.13508-fig11.png",
+        "/data/figures/arxiv-2612.13508-fig12.png"
+      ],
+      "figure_captions": [
+        "Figure 1. Whispering gallery modes (WGMs) subject to different kinds of symmetry breaking in various systems. (a) Pristine WGM in a circular optical microcavity with conservation of angular momentum (here, the angular momentum quantum number m = 9). (b) Whispering-gallery-like mode (WGM-like) in a deformed microcavity of Limaçon geometry. Angular momentum is not conserved, but total internal reflection “guides” the mode along the cavity boundary and ensures a high Q factor (associated with a long lifetime of the mode). (c) and (d) show modes in closed circular cavities with anisotropies in momentum space. (c) is a WGM-like mode in a birefringent optical cavity, where the preferred direction of propagation is along the vertical axis. (d) shows a bilayer graphene (BLG) cavity with trigonal warping, i.e. a triangular deformation of the Fermi line away from the circle. The associated three...",
+        "Figure 2. Comparison of deformations in real space (cavity geometry) and momentum space (Fermi line), with a non-circular dispersion relation corresponding to anisotropic dynamics. The left panels show the geometries in real and momentum space for a circle and a Limaçon deformation r(φ) = R0(1 + ε1 cos φ) with ε1 = 0.2. The right panels show the resulting Poincaré surface of section (PSOS) and a sample trajectory, marked with red symbols in the PSOS. We compare three geometry combinations, with deformations in (a) real space, (b) momentum space, and (c) both. For each combination, 250 random initial conditions are propagated for 250 reflections in a hard-wall billiard. The circle–circle combination, whose PSOS consists of horizontal lines due to conservation of angular momentum, is not shown here. an unstable periodic orbit of triangular shape hosted by the unstable fixed point in...",
+        "Figure 3. Regular electromagnetic field components of the m = +3 TWGM in the source plane at t = 0. Panels (a)–(c) show the physical real parts of Er, Eφ, and Bz, respectively, using symmetric-logarithmic color scales. Panels (d)–(f) show the corresponding amplitude magnitudes resolved in detail near the disk edge. The map colors saturate at a threshold encompassing 99.5% of the sampled absolute field values, whereas the amplitude profiles retain the resolved peaks. Black circles and dashed lines mark the disk boundary. tude profiles in Fig. 3(d)–(f) resolve sharp near-boundary peaks and interior minima of |Er| and |Bz|, whereas |Eφ| varies more broadly across the edge region. Within the quasistatic approximation, the azimuthal electric-field am- plitude is proportional to the scalar-potential amplitude divided by radius, whereas the radial electric-field ampli- tude is proportional to...",
+        "Figure 4. Sheet-current density K = 4πR b K/(c ξ) of the m = +3 TWGM in Fig. 3 at t = 0. In panel (a), color shows the magnitude of the physical real part on a logarithmic scale, while equal-length arrows indicate its local direction. Panel (b) compares the amplitude magnitudes of the sheet current and charge densities, |K(ρ)| (left axis) and |σ(ρ)| (right axis), on linear scales, where σ = 4πR b σ/(ϵbξ). −3.2 −2.8 −2.4 ℜ(Ω) ×10−3 (a) TWGM simulation Linear regression 4.5 6.0 7.5 9.0 ln(1/α) −2.4 −1.6 −0.8 ℑ(Ω) ×10−10 (b)",
+        "Figure 5. Dependence of the m = +1 TWGM eigenfre- quency on the relative edge-state width α. The real part in panel (a) exhibits a highly linear dependence on ln(1/α) and is shown together with the corresponding least-squares regression. Panel (b) gives the imaginary part, indicating weak intrinsic radiative damping. Table I. Logarithmic real-frequency magnitude u = log10 |ℜ(Ω)| and relative damping v = log10(−ℑ(Ω)/|ℜ(Ω)|) of the dimensionless TWGM eigenfrequencies Ω. The dash marks an unresolved linewidth. Setting it to zero at the fitted real frequency gives the same residual to two significant figures. m u v +1 −2.56 −7.24 +2 −2.28 −11.38 +3 −2.12 — The fitted slope of ℜ(Ω) versus ln(1/α), −2.28×10−4, dif- fers by only 1.7% from the EMP prediction of −2.32×10−4 when the transverse width of the charge wave scales as w ∝αR. Appendix C 4 gives the dispersion and fit. Throughout the same...",
+        "Figure 6. Electric intensity of three m = +3 modes at t = 0. (a,d) Air-filled disk with a perfectly conducting boundary. (b,e) Open dielectric disk (nd = 1.5) in air at its first internal transverse electric (TE) resonance [40]. The optical modes have radial index p = 1 and dimensionless wavenumbers κ = kbR = 4.20119 and 3.04157 −1.04147 i, respectively, with Er(1−) chosen real. (c,f) TWGM in the sheet plane of a C = 1 disk with ϵb = 10 and ℜ(κ) = √ϵb ℜ(Ω) = −0.02373. Panels (a)–(c) show I = P j=r,φ[ℜ(Ej(ρ)eimφ)]2 on a common logarithmic color scale. Panels (d)–(f) give the azimuthal mean ⟨I⟩φ = 1 2(|Er|2+|Eφ|2) versus ρ = r/R. Its largest value inside each disk is normalized to unity. Circles and dashed lines mark ρ = 1. Table II. Confinement and propagation of whispering-gallery and related modes. System Physical mechanism Characteristic behavior Conducting-walled disk Perfect..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that symmetry breaking can profoundly alter the dynamical properties of mesoscopic systems, giving rise to phenomena ranging from quantum chaos to topologically nontrivial modes. Indeed, solving the self-consistent Maxwell problem, we identify topological whispering-gallery modes (TWGMs) characterized by unidirectional propagation, strong edge localization, and exceptionally weak intrinsic radiative damping.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.13135",
+      "title": "Metallic quantum anomalous Hall effect in a topological crystalline insulator",
+      "authors": [
+        "Yanmiao Han",
+        "Rundong Zhao",
+        "Yu-Hao Wan"
+      ],
+      "abstract": "The quantum anomalous Hall (QAH) effect is conventionally associated with globally gapped Chern insulators, in which an integer bulk Chern number guarantees chiral boundary transport. Recent developments have extended quantized anomalous Hall responses to gapless and metallic systems, motivating the search for topological mechanisms that can support integer chiral transport without a global insulating gap. Here we demonstrate such a mechanism in a three-dimensional topological crystalline insulator (TCI). The (001) facets host C4-protected quadratic band touchings (QBTs) with winding number two. Breaking time-reversal symmetry only on the top facet gaps its QBT and generates an integer surface Chern response, Ctop = 1, whereas the opposite (001) facet remains gapless, time-reversal symmetric, and Hall neutral. The resulting Chern mismatch between the Hall-active top facet and the trivially gapped side facets enforces chiral hinge channels with unit net chirality, while the gapless bottom surface keeps the full slab metallic. Layer-resolved Chern markers, local current distributions, and multiterminal transport consistently establish this picture. In the presence of dephasing, the Hall conductivity approaches e^2/h while the longitudinal conductivity remains finite. Our results show that an integer QAH response can arise from a surface-Chern mismatch even when the Chern number of the full slab is undefined, establishing a surface-topological mechanism for quantized Hall transport in a metallic three-dimensional system.",
+      "journal": "arXiv",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13135",
+      "doi": "10.1103/gkrr-drnn",
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.13135-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.13135-fig01.png",
+        "/data/figures/arxiv-2612.13135-fig02.png",
+        "/data/figures/arxiv-2612.13135-fig03.png",
+        "/data/figures/arxiv-2612.13135-fig04.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. (a) Facet-selective TCI configuration. The blue top region denotes the (001) facet on which the time-reversal-breaking term is applied, opening a gap at its QBT. The bottom (001) QBT remains gapless, the side facets retain topologically trivial gaps, and red ar- rows mark the chiral hinge channel. (b) Unperturbed (001)-slab spectrum for Nz = 21. (c) Unperturbed (010)-slab spectrum. (d) (001)-slab spectrum for Vtop = −Vbottom ≈−1 and m = 0.5 on the top surface. Red and blue denote localization on the bottom and top surfaces, respectively. (e) Pristine-surface QBT dispersion along ¯ M + δk ˆ x and quadratic fit for |δk| ≤0.15. (f) Surface pseudospin ˆ d(q) on the loop |q| = 0.12 around ¯ M for meff = 0, showing wind- ing number W = 2. Having established the facet-dependent parent spectrum, we now implement the single-surface time-reversal-breaking configuration introduced above....",
+        "FIG. 2. (a) Layer-resolved Chern marker C(l) (blue) and cumulative sum (red) for the (001) slab at EF = 0, evaluated on a 31 × 31 momentum grid. Layers are counted from the time-reversal-breaking top surface. (b) Local density of states (LDOS) in the (x, z) cross section. (c) Energy-resolved current density jy(x, z) in the same cross section. (d) Top- and bottom-surface profiles of jy along x. (e) Strip-integrated current Iy(¯ x) around one top hinge. (f) Side-facet current |jy(z)| and exponential fit with ξ = 7.3; the inset uses a logarithmic scale. Panels (b)–(f) use E = 0.05, η = 0.02, Lx = 40, and Lz = 30; jy and Iy are reported in units of e/h. Here, however, the integer response Ctop = 1 resides on a facet of a three-dimensional, globally gapless system rather than in an isolated two-dimensional Chern insulator. We therefore ask whether it is accompanied by a chiral hinge channel...",
+        "FIG. 3. (a) Four-terminal TCI slab (Lx × Ly × Lz = 40 × 40 × 11) with wide-band leads I–IV. The adjacent-lead transmission asymme- try is ∆T = TI→II −TII→I. (b) ∆T(E) for four surface-mass con- figurations (mtop, mbottom). The plateaus at 2, 1, 0, and −1 give the corresponding net chiral-channel counts. The surface-mass configurations (+m, +m), (+m, 0), (+m, −m), and (−m, 0) yield ∆T = 2, 1, 0, −1, respec- tively. These values match the net surface-Chern contribu- tion of the gapped facets. The Hall-neutral bottom metal in (±m, 0) contributes only reciprocal transmission. Having established the chiral-channel count from the four- terminal transmission asymmetry ∆T, we now use a six- terminal Hall bar to examine the metallic Hall response in the presence of dephasing. Figure 4(a) shows this device, which contains Lx × Ly × Lz = 240 × 80 × 11 cells, with the time- reversal-breaking term...",
+        "FIG. 4. (a) Six-terminal Hall bar (Lx × Ly × Lz = 240 × 80 × 11), with the time-reversal-breaking term confined to the top facet. Leads I and IV are the source and drain; II, III, V, and VI are voltage probes, with longitudinal spacing L. Red dots denote virtual B¨ uttiker probes of strength Γϕ on the bottom and side surfaces. (b) Hall conductivity σxy and (c) longitudinal conductivity σxx, in units of e2/h, versus Γϕ for the six Fermi energies shown within the top-surface gap. With increasing dephasing, σxy approaches unity while σxx remains finite. Figure 4(b) shows σxy for six Fermi energies within the top-surface gap. At weak dephasing, the curves depend strongly on energy and deviate substantially from e2/h, es- pecially at higher energies. As Γϕ increases, all six curves approach e2/h. Figure 4(c) shows that σxx remains finite: the higher-energy curves decrease with Γϕ, whereas..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that the quantum anomalous Hall (QAH) effect is conventionally associated with globally gapped Chern insulators, in which an integer bulk Chern number guarantees chiral boundary transport. Here we demonstrate such a mechanism in a three-dimensional topological crystalline insulator (TCI). Recent developments have extended quantized anomalous Hall responses to gapless and metallic systems, motivating the search for topological mechanisms that can support integer chiral transport without a global insulating gap.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.12659",
+      "title": "Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects",
+      "authors": [
+        "Bokai Liang",
+        "Hong Yao"
+      ],
+      "abstract": "Theories of fractional quantum Hall (FQH) liquids and fractional Chern insulators (FCIs) have largely progressed from two distant vantage points: a single-band heuristic that judges stability from local quantum geometry (trace condition and Berry-curvature uniformity), and long-wavelength effective field theories or composite-fermion models that assume an incompressible phase. Bridging these two scales requires explaining how short-range pseudopotentials, finite-momentum Bloch form factors, and few-body quantum compatibility generate a macroscopic bulk compression cost---and what separate correlation structure governs equilibrium screening, fractional defects, and collective modes. Via exact theorems and an operator-resolved reduced-density-matrix (RDM) bootstrap, we build a constructive microscopic theory of FQH and inhomogeneous Chern-band fluids. At the magnetic-length scale $\\ell$, finite-momentum overlaps govern neutral gaps even at fixed local geometry: a phase-retaining pair gap $Δ_{\\mathrm{pair}}$ captures finite-scale scattering to track FCI gaps across flat bands, while holomorphic structure protects zero-mode rank. Turning these zeros into exact bounds, we prove extensive bulk compression $e_p(ν)>0$ above $ν_0=(p-1)/(p+1)$ for all minimal $p$-body short-range parents ($p\\ge 2$) and bounded periodic Aharonov--Casher weights---showing that bulk compression endures even where dielectric screening fails and the neutral gap collapses. At fixed filling and around pinned defects, two-body cones explain dispersion self-shielding in twisted $\\mathrm{MoTe}_2$, while higher-body consistency $\\mathcal{C}_{k,K}^{\\mathcal{O}}$ reveals that certifying even one-body fractional charges and dipole spectra demands multi-particle coherence. Together, these results provide a rigorous microscopic foundation for understanding, certifying, and designing fractional quantum matter.",
+      "journal": "arXiv",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12659",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+      "figure_urls": [
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Physical picture and separation of length scales (Sec. I). (a) Schematic roadmap: (1) short-range repulsion (Secs. II, V) carves correlation holes of spacing ∼ℓ(g(r) ∼r6 at ν = 1/3, Wp = J† pJp), consuming wave-function zeros; (2) each flux quantum supplies only a finite zero budget, fixing a maximum zero-energy filling ν0 = (p −1)/(p + 1) that holds in periodic bands (Secs. II–III). Two independent regimes branch from this budget: (3a) compressing above ν0 forces local collisions and guarantees ep(ν) > 0 across all minimal p-body short-range parents (Theorem 1, Sec. III) and periodic Berry curvature (Theorem 2, Sec. IV); (3b) pinning a defect at ν = ν0 probes long-range screening, which can fail even where ep(ν) > 0, separating a compact collision core from a broader charge and dipole cloud (Secs. IV, VII). (4) Few-body quantum consistency CO k,K (Secs. VI–VII) enforces 3- and...",
+        "FIG. 2. Microscopic collision channels and finite-chord geometric control at fixed local QGT (Secs. II A–II B). (a) Radial pair probability densities 2πr|ψm(r)|2 for the odd relative angular momentum channels m = 1, 3, 5 in the lowest Landau level [Eq. (1)]: emptying m = 1 shifts pairs outward across the magnetic-length collision scale r∗∼ℓ. (b) Illustrative short-distance pair correlation g(r) contrasting a spin-polarized Pauli hole (g(r) ∼r2, curve 1 −e−r2/(2ℓ2)) against a ν = 1/3 Laughlin correlation hole (g(r) ∼r6, curve [1 −e−r2/(2ℓ2)]3). (c) Geometric construction of Proposition 1: an internal spinor vnw(θ) looping around a circle of radius 1/nw at frequency nw keeps its local tangent speed |∂θvnw| = |∂θα| fixed (identical pointwise gab, Ω, T > 0) while collapsing finite-chord distortion ∆chord(nw) ≤4/n2 w at q∗∼ℓ−1. (d) Exact-diagonalization neutral isolation ∆n = E4 −E3 on a...",
+        "FIG. 3. Phase-retaining pair spectrum W(P) as an empirical ultraviolet predictor of neutral isolation (Sec. II C). (a) Finite- triangle Bargmann invariant B(k; q, q′) [Eq. (13)] retaining nonlocal finite-momentum geometric phase Φ△discarded by scalar chord averages. (b) Two-particle pair spectra W(P) for uniform spectator bands wms(θ) (r = 0.6, N = 6, M = 18) sharing identical pointwise QGT: ∆pair splits ms = 1 (0.1578 EC) from ms = 2 (0.1071 EC), tracking the many-body ED neutral-gap ratio (1.473 vs. 1.382). (c) Pooled benchmark of 45 flat-band Coulomb models (N = 6, M = 18, common units Eℓ) spanning four band families: local mean trace excess ¯ T/ℓ2 (left) fails to rank neutral isolation across families (signed rs = +0.155; +0.004 on the 32 confirmed |C| = 1 bands), whereas ∆pair/Eℓ(right) gathers all four families onto one monotonic trend (rs = +0.936, Pearson r = 0.97; 32 |C| = 1...",
+        "FIG. 4. Collision-subspace orientation beyond pair eigenvalues on nine-flux isospectral tori (Proposition 2, Sec. II C). (a) Equal- area square (τA = i) and sheared (τB = 1/2 + iy∗) tori at M = 9. (b) Matched nonzero pair eigenvalues 1 ± √ D across all nine orbital-sum momentum sectors (D = 1 2Tr(W 2 0 ) −1 ≈1.0009 × 10−3). (c) Interval-certified four-electron compression energies (N = 4, M = 9, Tr W = 18): both native contacts ((1.154, 1.155] vs. (1.252, 1.253]) and support-flattened projectors Pc ((1.155, 1.156] vs. (1.246, 1.247]) split cleanly by ∼8%–9% despite identical pair spectra. (d) Exact three-electron exchange- loop invariant [Eq. (16)]: Tr3(H3) (126) and Tr3(H2 3) (234) are locked identically by the pair spectrum, whereas Tr3(H3 3) registers closed three-pair loops −Tr(X3) and immediately separates the two tori. leading relative derivative defines the linear coincidence-..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that theories of fractional quantum Hall (FQH) liquids and fractional Chern insulators (FCIs) have largely progressed from two distant vantage points: a single-band heuristic that judges stability from local quantum geometry (trace condition and Berry-curvature uniformity), and long-wavelength effective field theories or composite-fermion models that assume an incompressible phase. At fixed filling and around pinned defects, two-body cones explain dispersion self-shielding in twisted $\\mathrm{MoTe}_2$, while higher-body consistency $\\mathcal{C}_{k,K}^{\\mathcal{O}}$ reveals that certifying even one-body fractional...",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.12302",
+      "title": "Quantum anomalous Hall and fractional quantum anomalous Hall effects in rhombohedral graphene",
+      "authors": [
+        "Sankar Das Sarma",
+        "Jacob R. Taylor"
+      ],
+      "abstract": "Rhombohedral graphene aligned with hexagonal boron nitride (hBN) exhibits the quantum anomalous Hall effect and the fractional quantum anomalous Hall effect at zero magnetic field. Systems exhibiting these effects are also called Chern insulators and fractional Chern insulators. A recent theory attributes these effects to a moire potential that the filled valence bands imprint on the conduction electrons and demonstrates this mechanism for one of the two possible orientations of the hBN. We calculate this potential for both orientations and solve the resulting model in Hartree-Fock theory, in time-dependent Hartree-Fock theory, and by exact diagonalization. With the rigid-lattice graphene-hBN coupling used in that theory, the potentials for the two orientations have the same amplitude but different shapes. For the orientation treated there we find both the integer and the fractional Chern insulators. For the other orientation we find a topologically trivial insulator at unit filling and a charge-density wave at two-thirds filling. Experimentally, the integer and fractional Chern insulators are observed for both orientations.",
+      "journal": "arXiv",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12302",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Moire_Superlattice",
+      "image_url": "/data/figures/arxiv-2612.12302-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.12302-fig01.png",
+        "/data/figures/arxiv-2612.12302-fig02.png",
+        "/data/figures/arxiv-2612.12302-fig03.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Geometry of the model. The horizontal lines are the graphene layers l = 0, . . . , L −1 and the green bar is the hBN. The interlayer potential V (thick arrow) confines the filled valence bands to the layer l = 0 next to the hBN and the conduction electrons (blue) to the far layer l = L − 1. The moir´ e coupling to the hBN modulates the valence charge density ρ(r) (orange) with the moir´ e period LM, and the electrostatic potential U(r) of this charge (thin arrows) acts on the conduction electrons. fractional Chern insulator at ν = 2/3, as in Ref. [34]. For ξ = 0 the same calculation yields the trivial insu- lator at ν = 1 and a charge-density wave at ν = 2/3. At ν = 1 exact diagonalization agrees with Hartree-Fock theory for both orientations. We do not repeat the cal- culation of Ref. [26], in which the valence bands are kept as variational orbitals. II. IMPRINTED POTENTIAL A....",
+        "FIG. 2. Potential at the three C3-symmetric sites, Eq. (10), in units of Vval, as a function of the phase offset δ: the highest (orange), middle (green), and lowest (blue) site. The shaded band marks |δ| < 30◦. The dashed lines and dots mark the two orientations for the pentalayer at θ = 0.77◦and V = 30 meV: ξ = 1 at δ = +1◦and ξ = 0 at δ = −32◦, where the splitting of Eq. (11) is ∆= 5.6Vval. D. Numerical values We evaluate the integral in Eq. (4) with the ab initio hopping parameters of Refs. [34, 37] and Vtb = 30 meV, on grids of spacing 0.02 to 0.04 nm−1 inside disks of ra- dius qc between 2 and 6 nm−1, and extrapolate the re- sult linearly in 1/qc to qc →∞. For the pentalayer at θ = 0.77◦and ξ = 1 this gives Vval = 9.96 meV and ψval = 240.7◦at V = 30 meV, and Vval = 10.8 meV at V = 20 meV. Reference [34] obtained Vval = 9.5 meV and ψval = 4.268 rad (244.5◦) at V = 30 meV, and Vval =...",
+        "FIG. 3. Imprinted potential U(r) for the pentalayer at θ = 0.77◦(moir´ e period 11.6 nm) and V = 30 meV, with Vval = 10 meV, for (a) ξ = 1 and (b) ξ = 0. The rhombus is one moir´ e cell. The circles on its long diagonal are the C3 sites of Eq. (9); the two end circles represent the same site. (c) U along this diagonal, starting from the right-hand circle, for ξ = 1 (blue) and ξ = 0 (orange). In the order in which the sites are met along the diagonal, the potential is −29.3, +60, and −30.5 meV for ξ = 1, and +3, −53, and +50 meV for ξ = 0. The lowest site for ξ = 0 is the one at which the potential for ξ = 1 has its maximum. 0.0 0.3 0.6 0.9 1.2 twist angle (degrees) 0 5 10 15 Vval (meV) L=4 L=5 L=6 (a) both orientations 0.0 0.3 0.6 0.9 1.2 twist angle (degrees) −45 −30 −15 0 15 phase offset δ (degrees) L=4 L=4 L=5 L=5 L=6 L=6 ξ = 1 (solid) ξ = 0 (dashed) (b)"
+      ],
+      "ai_summary": "In Moire Superlattice, this paper argues that rhombohedral graphene aligned with hexagonal boron nitride (hBN) exhibits the quantum anomalous Hall effect and the fractional quantum anomalous Hall effect at zero magnetic field. A recent theory attributes these effects to a moire potential that the filled valence bands imprint on the conduction electrons and demonstrates this mechanism for one of the two possible orientations of the hBN.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1088/1361-6633/aecb9a",
+      "title": "Superlattice-engineered quantum layer Hall effect",
+      "authors": [
+        "Jin-Xin Hu",
+        "Wenbo Dai",
+        "X C Xie"
+      ],
+      "abstract": "Abstract Even-layer topological antiferromagnetic thin films such as MnBi$_2$Te$_4$ exhibit an unconventional layer Hall effect (LHE) arising from a layer-locked Berry curvature. This effect manifests as a layer-polarized anomalous Hall effect that can be controlled by a vertical displacement field. However, achieving a quantized version of the LHE remains experimentally challenging. In this work, we propose that superlattice engineering, using an electrostatic periodic potential from control layers, can realize the quantum layer Hall effect (QLHE). Specifically, by placing control layers in close proximity to the surfaces of a MnBi$_2$Te$_4$ thin film without breaking $PT$ symmetry, the resulting system exhibits a vanishing net Hall conductance but a quantized layer Hall conductance of $e^2/h$. A weak gate electric field then breaks $PT$ symmetry and drives the system into a layer-polarized quantum anomalous Hall (QAH) phase. Furthermore, when a single control layer is introduced on only one surface, the layer-polarized QAH emerges even in the absence of an external electric field. We identify the microscopic origin of the QLHE as an emergent layer-$U(1)$ gauge field generated by the scalar superlattice potential, which in turn produces opposite periodic pseudomagnetic fields on the top and bottom layers. Our work provides a feasible pathway toward realizing the QLHE in antiferromagnetic thin films.",
+      "journal": "Reports on Progress in Physics",
+      "published": "2026-12-08",
+      "url": "https://doi.org/10.1088/1361-6633/aecb9a",
+      "doi": "10.1088/1361-6633/aecb9a",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that abstract Even-layer topological antiferromagnetic thin films such as MnBi$_2$Te$_4$ exhibit an unconventional layer Hall effect (LHE) arising from a layer-locked Berry curvature. In this work, we propose that superlattice engineering, using an electrostatic periodic potential from control layers, can realize the quantum layer Hall effect (QLHE). Our work provides a feasible pathway toward realizing the QLHE in antiferromagnetic thin films.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/52n1-gzqp",
+      "title": "Thermal Hall transport in the Kitaev model and its extensions",
+      "authors": [
+        "Tsuyoshi Okubo",
+        "Joji Nasu",
+        "Takahiro Misawa",
+        "Yukitoshi Motome"
+      ],
+      "abstract": "The thermal Hall conductivity—a thermal current analog of the Hall conductivity for electric current—is a useful detector for exotic quasiparticles emerging from quantum many-body effects, such as Majorana fermions. In particular, the half-integer quantization of the thermal Hall conductivity in the zero-temperature limit has been regarded as direct evidence of Majorana fermions in their topological Chern insulating state. However, it remains unclear how the thermal Hall conductivity behaves at finite temperatures, even in the celebrated Kitaev model on a honeycomb lattice under an external magnetic field, which is one of the fundamental models for realizing a Majorana Chern insulator in quantum magnets, despite its crucial importance in reconciling conflicting experimental observations. Here, we investigate the thermal Hall conductivity in the Kitaev model with additional interactions under a magnetic field, employing a finite-temperature tensor network method benchmarked by a thermal pure quantum state technique. We find that the thermal Hall conductivity divided by temperature, κ x y / T , significantly overshoots the value of the half-integer quantization and exhibits a pronounced hump while decreasing temperature. Moreover, we show that the sign of κ x y / T for different field directions is compatible with the weak-field perturbative prediction of the Kitaev model over a wide range of magnetic fields. We also demonstrate that the additional off-diagonal interactions, known as the Γ and Γ ′ terms, considerably affect κ x y / T . In particular, we show that positive Γ and negative Γ ′ lead to a remarkable enhancement in the intermediate temperature region. From the comparison with the classical counterpart, we reveal that the effects of the Γ term go beyond the classical picture, indicating significant quantum fluctuation effects, while those of the Γ ′ term are well captured at the classical level. Without assuming a specific quasiparticle picture, our approach enables a unified description of the thermal Hall response under nonperturbative magnetic fields and in the presence of additional interactions, beyond the regime directly accessible from the weak-field Majorana-based theory. This approach offers a robust framework for studying finite-temperature thermal Hall transport in Kitaev materials such as α − RuCl 3 and provides a promising pathway toward clarifying the nature of the heat-carrying excitations in correlated spin systems.",
+      "journal": "Physical Review Research",
+      "published": "2026-12-08",
+      "url": "https://doi.org/10.1103/52n1-gzqp",
+      "doi": "10.1103/52n1-gzqp",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that the thermal Hall conductivity—a thermal current analog of the Hall conductivity for electric current—is a useful detector for exotic quasiparticles emerging from quantum many-body effects, such as Majorana fermions. We find that the thermal Hall conductivity divided by temperature, κ x y / T , significantly overshoots the value of the half-integer quantization and exhibits a pronounced hump while decreasing temperature. Without assuming a specific quasiparticle picture, our approach enables a unified description of the thermal Hall response under nonperturbative magnetic fields and in the presence of additional...",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/72lt-zcwb",
+      "title": "Moiré-driven edge equilibration in fractional quantum anomalous Hall states",
+      "authors": [
+        "Feng Liu",
+        "Hoi Chun Po",
+        "Xue-Yang Song"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Moiré-driven edge equilibration in fractional quantum anomalous Hall states in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-08",
+      "url": "https://doi.org/10.1103/72lt-zcwb",
+      "doi": "10.1103/72lt-zcwb",
+      "source": "Crossref",
+      "material_system": "Moire_Superlattice",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
     {
       "id": "doi:10.1103/pvpy-fv2w",
       "title": "Half-integer quantum anomalous Hall effect in MnBi 2 Te 4 via nonmagnetic extension",
@@ -1179,37 +1404,6 @@
       ],
       "ai_summary": "In Oxide Heterostructure, this paper argues that we define a real-space topological index from the geometry of a quadratic landscape associated with the spatial dynamics, which is governed by the zero-energy eigenvalue equation of chiral systems. The resulting bounds guarantee protected radial zero modes in effective Kitaev-type systems of arbitrary transverse codimension and identify parameter and momentum regions supporting chiral edge states in periodically modulated quantum anomalous Hall systems.",
       "abstract_status": "original"
-    },
-    {
-      "id": "doi:10.1103/w4jq-ncsl",
-      "title": "Valley-polarized quantum anomalous hall effect in alkali metal-doped VI 3 monolayers",
-      "authors": [
-        "Wenlu Zhang",
-        "Xiaoxiao Man",
-        "Yajie Zheng",
-        "Yaling Zhang",
-        "Jie Xu",
-        "Liang Gu",
-        "Yongli Xie",
-        "Xiaoqing Gao",
-        "Xiaoyu Cheng",
-        "Junhua Hou",
-        "Meize Li",
-        "Huisheng Zhang",
-        "Xiaohong Xu"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Valley-polarized quantum anomalous hall effect in alkali metal-doped VI 3 monolayers in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review B",
-      "published": "2026-11-17",
-      "url": "https://doi.org/10.1103/w4jq-ncsl",
-      "doi": "10.1103/w4jq-ncsl",
-      "source": "Crossref",
-      "material_system": "Other_New_Materials",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
-      "abstract_status": "ai_assisted"
     },
     {
       "id": "arxiv:2611.23409",
