@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-09T12:52:35.832604+00:00",
+  "updated_at": "2026-12-10T15:26:10.172917+00:00",
   "papers": [
+    {
+      "id": "doi:10.1103/4vsw-pcsm",
+      "title": "Alternative ν + ν picture of bosonic fractional Chern insulators at high filling factors in multiple flat-band systems",
+      "authors": [
+        "Licheng Wang",
+        "Dong-Hao Guan",
+        "Ai-Lei He",
+        "Shun-Li Yu",
+        "Yuan Zhou"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Alternative ν + ν picture of bosonic fractional Chern insulators at high filling factors in multiple flat-band systems in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-10",
+      "url": "https://doi.org/10.1103/4vsw-pcsm",
+      "doi": "10.1103/4vsw-pcsm",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.14172",
+      "title": "Plasma phase diagram of Laughlin states in moiré ideal Chern bands",
+      "authors": [
+        "Tom-Lukas Lübbeke",
+        "Trithep Devakul"
+      ],
+      "abstract": "We study generalized Laughlin states in moiré ideal Chern bands through their mapping to a classical one-component plasma in a periodic background potential. Using Monte Carlo simulations, we determine the phase diagram of this plasma for the ideal Chern band of chiral twisted bilayer graphene and for a strongly pinned lattice Coulomb gas limit. We find transitions from a conducting plasma to ordered dielectric phases. These are first order or BKT transitions depending on filling. For all fillings relevant to the experimentally observed fractional Chern insulators, the physical Laughlin states lie robustly in the plasma phase, and thus represent incompressible fractional quantum Hall fluids.",
+      "journal": "arXiv",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14172",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Moire_Superlattice",
+      "image_url": "/data/figures/arxiv-2612.14172-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.14172-fig01.png",
+        "/data/figures/arxiv-2612.14172-fig02.png",
+        "/data/figures/arxiv-2612.14172-fig03.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Temperature versus filling fraction phase diagram of the OCP in two periodic potentials. The black line shows the effective temperatures of the plasma analogous to the Laugh- lin state at the respective filling Teff = ν/2. The black markers show the determined critical points with different character- istics: circles mark first order transitions and triangles mark BKT transitions. The phase boundaries merely interpolate the determined critical points; we expect the actual phase boundaries to be at lower temperatures and show more fea- tures for incommensurate fillings. The dashed line shows the transition temperature of the OCP in a uniform background T = 1/140 for comparison. (a): Phase diagram of the OCP in the background potential from the plasma analogy of the Laughlin state in chiral TBG. (b): Phase diagram of the OCP in the limit of a strongly pinning background potential....",
+        "FIG. 2. Representation of the AC band and plasma analogy of chiral TBG. (a): real space structure of twisted bilayer graphene (TBG) with two hexagonal lattices twisted rela- tive to each other (here by 5◦for visibility) resulting in a triangular lattice with longer periodicity. The moir´ e lattice translation |a1| = a is shown in yellow. (b): The effective background charge in the plasma analogy of chiral TBG with a total charge of −1/m per moir´ e unit cell, and (c): the ef- fective background potential of the plasma analogy of chiral TBG. (d)-(f): Symmetry broken Wigner crystal-like config- urations of particles in a triangular lattice for commensurate filling fractions. Empty circles represent unoccupied minima of the background potential and black dots represent occu- pied minima. Hamiltonian takes the form ⟨k|HBM|k′⟩= (︃ 0 Dkk′ D† k′k 0 )︃ Dkk′ = (︃ vF (k −K1)δkk′ wABUkk′ wABUk′k...",
+        "FIG. 3. ϵ−1 of charged particles in the background potential from the plasma analogy of chiral TBG depending on tem- perature and system size for different moir´ e cell fillings ν. crystal m2(q∗) = ⟨︄⃓ ⃓ ⃓ ⃓ ⃓ 1 N ∑︂ i e−iq∗·ri ⃓ ⃓ ⃓ ⃓ ⃓ 2⟩︄ . (16) Note that a priori, the transition from the conducting fluid to a dielectric and the transition from a disordered state to a long range ordered crystal do not have to oc- cur simultaneously. If these do not occur at the same temperature this could lead to interesting intermediate phases [53]. B. Results We simulate canonical ensembles of systems of N charged particles with classical Markov chain Monte Carlo techniques. These experience the background po- tential coming from the plasma analogy of the Laughlin state in chiral TBG (13) which is periodic in the tri- angular moir´ e lattice. The systems are placed in peri- odic boundaries with Nuc..."
+      ],
+      "ai_summary": "In Moire Superlattice, this paper argues that we study generalized Laughlin states in moiré ideal Chern bands through their mapping to a classical one-component plasma in a periodic background potential. We find transitions from a conducting plasma to ordered dielectric phases.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/2/020705",
+      "title": "Second Chern Number Protected Gapless Vortex Modes in Superconducting Weyl Semimetals",
+      "authors": [
+        "Zhicheng Zhang",
+        "Jiangping Hu"
+      ],
+      "abstract": "Abstract We have studied the vortex bound states of superconducting linear and quadratic Weyl semimetals with time reversal symmetry. For vortex with vorticity n (vortex line along z direction) and Weyl semimetals with Weyl point monopole charge χ, there are |nχ| gapless vortex modes around the location of each Weyl point in superconducting Weyl semimetals. We show that the appearance of |nχ| gapless vortex modes originates from the imbalanced pumping of flux bound states between Chern insulators obtained at kz and -kz in Weyl semimetals. Such a physical picture is verified by numerical calculations on lattice models. Moreover, the gapless modes around each Weyl point can be characterized by the second Chern number defined in a synthetic four-dimensional space based on the effective BdG Hamiltonian. Finally, these gapless vortex modes are found to be robust against rotational symmetry-breaking terms.",
+      "journal": "Chinese Physics Letters",
+      "published": "2026-12-09",
+      "url": "https://doi.org/10.1088/0256-307x/44/2/020705",
+      "doi": "10.1088/0256-307x/44/2/020705",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that abstract We have studied the vortex bound states of superconducting linear and quadratic Weyl semimetals with time reversal symmetry. We show that the appearance of |nχ| gapless vortex modes originates from the imbalanced pumping of flux bound states between Chern insulators obtained at kz and -kz in Weyl semimetals.",
+      "abstract_status": "original"
+    },
     {
       "id": "doi:10.1103/w4jq-ncsl",
       "title": "Valley-polarized quantum anomalous Hall effect in alkali metal–doped V I 3 monolayers",
@@ -225,6 +296,39 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.13881",
+      "title": "Exchange dictates the phase diagram of twisted bilayer MoTe2",
+      "authors": [
+        "Lennart Klebl",
+        "Salahudin V. Smailagić",
+        "Ammon Fischer",
+        "Julian May-Mann",
+        "Andrew J. Millis",
+        "Ronny Thomale",
+        "Tobias Helbig"
+      ],
+      "abstract": "Transport experiments on twisted bilayer MoTe2 reveal superconductivity near fractional and reentrant integer quantum anomalous Hall states within the first moiré Chern band. Starting from a spin-valley-polarized normal state, we perform functional renormalization group calculations to show that the superconducting and density-wave instabilities in neighboring regions of our phase diagram share a common microscopic origin. The exchange component of the dual-gated Coulomb repulsion enhances particle-hole bond fluctuations that drive a bond order with moiré Kekulé character. Across a range of momentum transfers, these fluctuations also supply the dominant Cooper-channel attraction for topological superconductivity with competing chiral $p$- and $f$-wave pairing. The conventional direct-channel random phase approximation misses the bond fluctuations central to this mechanism. At the representative hole filling $2/3$, self-consistent Hartree-Fock calculations yield a commensurate Kekulé-Y anomalous Hall crystal, providing a candidate explanation for the nearby reentrant Hall response.",
+      "journal": "arXiv",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13881",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Moire_Superlattice",
+      "image_url": "/data/figures/arxiv-2612.13881-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.13881-fig01.png",
+        "/data/figures/arxiv-2612.13881-fig02.png",
+        "/data/figures/arxiv-2612.13881-fig03.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Continuum and Wannier model of tMoTe2 at twist angle 𝜃= 3.55◦in a single spin-valley sector. The two Wannier bands (a, yellow) perfectly reproduce the top two continuum bands (gray). Their Berry curvature along the moiré Brillouin zone’s irreducible path is shown in panel (b), with the top (bottom) band having Chern number = +1 (= −1). conductivity is seeded by particle-hole bond fluctuations. Ex- change is therefore necessary for both the AHC and the super- conducting states. Model and method—Anomalous Hall transport, magnetic circular dichroism, and local magnetometry indicate sponta- neous spin-valley polarization in tMoTe2 over a broad range of twist angles 𝜃and hole fillings 𝜈hole ≤1 [3, 8–13]. In this work we are interested in the correlated phases that arise from this polarized normal state. We restrict the FRG analy- sis to the 𝐾valley throughout the entire range of...",
+        "FIG. 2. FRG phase diagram of spin-valley-polarized tMoTe2 as a function of hole filling 𝜈hole and twist angle 𝜃. The central gray region corresponds to (in general incommensurate) bond order with Kekulé character, flanked by a large 𝑓-wave superconducting (𝑓SC) region on the right (small 𝜈hole, blue) and an 𝑓SC pocket adjacent to a 𝑝- wave superconducting (𝑝SC, orange) pocket on the left (large 𝜈hole). Close to the band edge at 𝜈hole ≲1, the Fermi pocket at 𝛾promotes a layer-polarization, ferroelectric instability (FE, purple). 𝑝SC and 𝑓SC, closely compete. A second 𝑓SC region oc- curs at small hole fillings. A broad region of translation- symmetry-breaking (incommensurate) Kekulé order separates the two superconducting regimes at intermediate hole fillings (gray region in Fig. 2). The proximity of the Kekulé and su- perconducting regions suggests a common microscopic mech- anism. As...",
+        "FIG. 3. Hartree–Fock ground state at 𝜈hole = 2∕3 and 𝜃= 3.45◦ corresponding to Kekulé-Y order. (a) Reconstructed band structure in the √3 × √3 unit cell, with the top two bands’ Berry curvature summing to = 1, rendering the state an anomalous Hall crystal. (b) Real-space pattern of the occupied hole density 𝑛ℎ(𝒓) with clear Y- pattern. The dashed lines indicate the √3×√3 moiré supercell. The inset in (b) displays (the real part of) the Hartree–Fock self-energy in the Wannier basis, clearly revealing its Kekulé-Y bond pattern. perconducting instability. Our results qualitatively reproduce the IQAH–SC–insulator sequence and the appearance of reen- trant integer Hall behavior at partial filling. The experimental FCI states near 𝜈hole = 0.6–0.7 lie beyond the scope of the present FRG truncation. Anomalous Hall crystal—The leading FRG instability in the (incommensurate) Kekulé region has..."
+      ],
+      "ai_summary": "In Moire Superlattice, this paper argues that transport experiments on twisted bilayer MoTe2 reveal superconductivity near fractional and reentrant integer quantum anomalous Hall states within the first moiré Chern band.",
+      "abstract_status": "original"
     },
     {
       "id": "doi:10.1103/pvpy-fv2w",
@@ -971,29 +1075,6 @@
       "published": "2026-11-24",
       "url": "https://doi.org/10.1103/f735-gr9z",
       "doi": "10.1103/f735-gr9z",
-      "source": "Crossref",
-      "material_system": "Other_New_Materials",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
-      "abstract_status": "ai_assisted"
-    },
-    {
-      "id": "doi:10.1103/4vsw-pcsm",
-      "title": "Alternative ν + ν picture of bosonic fractional Chern insulators at high filling factors in multiple flat-band systems",
-      "authors": [
-        "Licheng Wang",
-        "Dong-Hao Guan",
-        "Ai-Lei He",
-        "Shun-Li Yu",
-        "Yuan Zhou"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Alternative ν + ν picture of bosonic fractional Chern insulators at high filling factors in multiple flat-band systems in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review B",
-      "published": "2026-11-24",
-      "url": "https://doi.org/10.1103/4vsw-pcsm",
-      "doi": "10.1103/4vsw-pcsm",
       "source": "Crossref",
       "material_system": "Other_New_Materials",
       "image_url": null,
