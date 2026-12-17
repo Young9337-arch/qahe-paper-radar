@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:30:09.601456+00:00",
+  "updated_at": "2026-12-17T07:21:52.944088+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
@@ -27,6 +27,29 @@
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that abstract The interplay between altermagnetism and crystalline band topology provides a promising avenue for realizing unconventional topological phases. Here, based on first-principles calculations and theoretical analysis, we identify monolayer Tc 2 Cl 2 O and Tc 2 Br 2 O as a new family of two-dimensional altermagnetic mirror Chern insulators.",
       "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/scbn-dmv7",
+      "title": "Cubic edge dispersion in a semi-Dirac Chern insulator",
+      "authors": [
+        "Marta García Olmos",
+        "David Martín Tejedor",
+        "Mario Amado",
+        "Yuriko Baba",
+        "Rafael A. Molina"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Cubic edge dispersion in a semi-Dirac Chern insulator in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review Research",
+      "published": "2026-12-16",
+      "url": "https://doi.org/10.1103/scbn-dmv7",
+      "doi": "10.1103/scbn-dmv7",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
     },
     {
       "id": "doi:10.1103/gkrr-drnn",
@@ -1640,7 +1663,7 @@
         "/data/figures/arxiv-2611.26016-fig01.png"
       ],
       "figure_captions": [
-        "FIG. 1. (Color online) Schematics of 5 QHARS designs. (a) Approximately 100 Ω 𝐶𝐶3-symmetric array featuring highly parallelized active arms. (b) Approximately 1 MΩ 𝐶𝐶3-symmetric network, with two different approaches. The first approach uses series-only arrangements and the second utilizes star-mesh configurations. (c) Approximately 1 GΩ 𝐶𝐶4-symmetric design that balances 44-element series arms with a 40-element parallel central grounded subarray (shunt). (d) Approximately 1 TΩ 𝐶𝐶5-symmetric dual-stage star-mesh network. Each active arm contains a localized parallel shunt isolating two distinct series strings before connecting to the central secondary shunt going to ground. (e) Lithographic layout of a simpler 𝐶𝐶3 ( 2 3 𝑅𝑅H output, with three possible 𝑅𝑅H-valued cyclic measurements) design for validating SPQR criterion framework. The diagram labels the set of three cyclic two-terminal..."
+        "FIG. 1. (Color online) Schematics of five QHARS designs, where H and L denote the high- potential and low-potential outer measurement terminals for a given two-terminal measurement configuration, G denotes the common ground terminal (if applicable), and numerical annotations beside each resistor symbol indicate either the number of Hall elements wired in series (integer) or the reciprocal of the number of elements wired in parallel. (a) 100 Ω 𝐶𝐶3-symmetric array featuring highly parallelized active arms (258 elements in parallel per arm). (b) 1 MΩ 𝐶𝐶3- symmetric networks comparing two approaches: a series-only arrangement (top, 39 elements per arm) and a star-mesh configuration (bottom, three series elements per arm joined to an eight- element parallel grounded central shunt), where the shaded regions labeled 𝛿𝛿1, 𝛿𝛿2, and 𝛿𝛿3 illustrate the three macroscopic subarray defect scalars...."
       ],
       "ai_summary": "In Other New Materials, this paper argues that the scaling of multi-element quantized Hall array resistance standards necessitates rigorous validation that internal quantization has not broken down without relying on the verification of dissipationless edge state transport.",
       "abstract_status": "original"
