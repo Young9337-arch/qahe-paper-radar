@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:21:52.944088+00:00",
+  "updated_at": "2026-12-18T06:41:16.654309+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
@@ -29,6 +29,96 @@
       "abstract_status": "original"
     },
     {
+      "id": "doi:10.1103/s94v-jrg3",
+      "title": "Photonic Antiferromagnetic Quantum Anomalous Hall Effect with Switchable Chirality of Edge States",
+      "authors": [
+        "Yan-Chen Zhou",
+        "Hua-Shan Lai",
+        "Ya Yu",
+        "Yan-Feng Chen",
+        "Cheng He"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Photonic antiferromagnetic quantum anomalous Hall effect with switchable chirality of edge states in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review Letters",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.1103/s94v-jrg3",
+      "doi": "10.1103/s94v-jrg3",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.29097",
+      "title": "Topological magnetization and the energetics of spin skyrmions in moiré Chern bands",
+      "authors": [
+        "Jeyong Park",
+        "Achim Rosch"
+      ],
+      "abstract": "Charge can be added to a ferromagnetic Chern insulator either by doping the Chern bands directly or by forming skyrmionic spin textures. For small doping, the energies $E_\\pm = 4πρ_s \\mp \\mathcal{M}_T$ of large skyrmions and antiskyrmions are governed by the spin stiffness $ρ_s$ and a second contribution, which is odd in the winding number with a coefficient $\\mathcal{M}_T$ we call topological magnetization. It is related to, but distinct from, the orbital magnetization of the Chern bands. We develop efficient methods to compute both quantities within a Hartree-Fock calculation. As a concrete example, we study twisted monolayer-bilayer graphene in a displacement field, where a quantum anomalous Hall state with Chern number $|C|=2$ has recently been reported, and thus skyrmions carry charge $\\pm 2e$. Remarkably, we find that $\\mathcal{M}_T$ is comparable to $4πρ_s$ making skyrmionic excitations cheaper than conventional quasiparticles over wide regions of the phase diagram, but only for one sign of doping.",
+      "journal": "arXiv",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29097",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Moire_Superlattice",
+      "image_url": "/data/figures/arxiv-2612.29097-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.29097-fig01.png",
+        "/data/figures/arxiv-2612.29097-fig02.png",
+        "/data/figures/arxiv-2612.29097-fig03.png"
+      ],
+      "figure_captions": [
+        "FIG. 1: Band structure of TMBG (a) Valley-resolved single-particle band structure of TMBG. QAH state is ob- tained by filling electrons to a single flavor of the blue band with |C| = 2. (b) HF band structure of spin-valley ferro- magnetic Chern insulator at filling ν = 1 from TMBG. The blue (green) bands describe the valley K(K′) sector, having C = 2 (C = −2). The spin sector of each band is shown next to the figure. Note that EHF k,K′,↑= EHF k,K′,↓= EHF −k,K,↓ in our model [see Eq. (S11) for the notation, but replaced with HF dispersion], which neglects small inter-valley correc- tions. (c) Berry curvature distribution ABZ 2π Ω(k) for (↑, K)- HF band in (b). (d) HF band-gap ∆HF for U = 28 meV and (e) U = 40 meV as a function of twist angle θ and relative permittivity ϵr at ν = 1. We discarded the range of (θ, ϵr), where the HF ground state is gapless. The system size is 12 × 12. field...",
+        "Fig. 2. Finally, to second order in A, corrections from the interactions should also be taken into account, which we evaluate below by unre- stricted HF calculations. Doped quasiparticles vs skyrmions.— A texture car- ries the charge Q = WC and therefore energetically competes with the addition of |C| quasiparticles. De- fine EBL (EBU ) as the minimum (maximum) of the lowest unoccupied (highest occupied) HF band, so that ∆HF = EBL −EBU is the indirect band-gap, and let the chemical potential µ lie within it. Adding |C| electrons (holes) to the conduction (valence)-band edge then ener- getically costs |C|(EBL −µ) [|C|(µ −EBU )]. Subtracting these from the texture energies E± from Eq. (3), we get ∆p (∆m) for hole doping Q > 0 (electron doping Q < 0) as ∆p/m = 4πρs −|C| 2 ∆HF −sgn[QC]MT . (8) A negative value of ∆p/m implies that forming a topo- logical texture is energetically cheaper...",
+        "FIG. 2: Energetics of topological textures in TMBG with C = 2 Chern bands. Topological magnetization MT , MOM [see Eq. (6)], 4πρs and 4πρs −∆HF as function of the twist angle θ for different combinations of (U, ϵr) and (n, N) = (10, 12). (∇nh)2 = |GB|2, the energy density relative to the uni- form ferromagnet is δEh = ρs 2 |GB|2. Consequently, for M ≫1, we get ∆E(M) ≡E(M) −E(M = ∞) ≈AMρs|G0|2 2M 2 , (12) with moiré unit cell area AM. We extract ρs from the coefficient of 1/M 2 [43]. Determining topological magnetization.— Next, to es- timate MT , we first set up a system containing N × N moiré unit cells with periodic boundary conditions, and initialize the self-consistent HF iterations by a topologi- cal texture with W = ±1 for an electronic state doped by two electrons or holes per N × N moiré unit cell [43]. We define E[n] ± (N) as the energy of the HF state after n iterations for W..."
+      ],
+      "ai_summary": "In Moire Superlattice, this paper argues that charge can be added to a ferromagnetic Chern insulator either by doping the Chern bands directly or by forming skyrmionic spin textures. Remarkably, we find that $\\mathcal{M}_T$ is comparable to $4πρ_s$ making skyrmionic excitations cheaper than conventional quasiparticles over wide regions of the phase diagram, but only for one sign of doping.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1126/science.adw7532",
+      "title": "Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators",
+      "authors": [
+        "Fan Xu",
+        "Zheng Sun",
+        "Jiayi Li",
+        "Ce Zheng",
+        "Cheng Xu",
+        "Jingjing Gao",
+        "Tongtong Jia",
+        "Yanfei Su",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Bingbing Tong",
+        "Li Lu",
+        "Jinfeng Jia",
+        "Zhiwen Shi",
+        "Shengwei Jiang",
+        "Junhao Lin",
+        "Yuanbo Zhang",
+        "Yang Zhang",
+        "Shiming Lei",
+        "Xiaoxue Liu",
+        "Tingxin Li"
+      ],
+      "abstract": "Two-dimensional moiré Chern bands provide a highly tunable platform for exploring a variety of many-body quantum phases. Flat Chern bands can, in principle, host exotic superconducting phases together with fractional topological phases. Here, we report the observation of integer and fractional quantum anomalous Hall effects, the reentrant quantum anomalous Hall effect, and signatures of superconductivity within the first moiré Chern band of twisted bilayer MoTe 2 . The superconducting phase emerges from a valley-polarized normal state exhibiting anomalous Hall effects and lies adjacent to the fractional and reentrant quantum anomalous Hall states. Our work expands the understanding of emergent quantum phenomena in moiré Chern bands.",
+      "journal": "Science",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.1126/science.adw7532",
+      "doi": "10.1126/science.adw7532",
+      "source": "Crossref",
+      "material_system": "Moire_Superlattice",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Moire Superlattice, this paper argues that two-dimensional moiré Chern bands provide a highly tunable platform for exploring a variety of many-body quantum phases.",
+      "abstract_status": "original"
+    },
+    {
       "id": "doi:10.1103/scbn-dmv7",
       "title": "Cubic edge dispersion in a semi-Dirac Chern insulator",
       "authors": [
@@ -50,6 +140,33 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.27387",
+      "title": "Charge-neutral Collective Modes in Interacting Chern Bands",
+      "authors": [
+        "Timo Zacharias",
+        "Fabian Pichler",
+        "Xinlei Yue",
+        "Ady Stern",
+        "Michael Knap"
+      ],
+      "abstract": "Fractional Chern insulators (FCIs) have been observed in moiré materials in proximity to superconducting and charge-ordered phases. In a parton description, these phases and the transitions between them arise naturally: writing the electron as a product of three partons, a $ν=2/3$ FCI turns into a superconductor or a semion crystal when the Chern number of one of the partons changes. Here, we compute the full polarization tensor of such a parton mean-field theory on the triangular lattice, at all frequencies and momenta. We evaluate the density and bond-current kernels of each parton, integrate out the internal gauge fields on every bond with a lattice Ioffe-Larkin rule, and include residual density interactions in the random-phase approximation. The density response shows a magnetoroton-like mode in the FCI, critical particle-hole continua at topological phase transitions, and a gapless Goldstone mode in the superconductor. Our theory furthermore predicts that fluctuations of the internal gauge fields on the lattice scale, which cannot be captured by a continuum theory, give rise to additional collective intra-cell modes in the spectrum.",
+      "journal": "arXiv",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27387",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Moire_Superlattice",
+      "image_url": "/data/figures/arxiv-2612.27387-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.27387-fig01.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Parton construction and lattice polarization tensor. (a) The electron is split into three partons, c = f1f2f3, bound together by the internal gauge fields a1, a2 (wavy lines); the external electromagnetic probe field A couples to f3. The phase of matter is fixed by the parton Chern numbers (table), and only C3 differs between the three phases of semion crystal (SX), fractional Chern insulator (FCI), and superconductor (SC). (b) Response basis: the density and the currents on the three nearest-neighbor (j1–j3) and three next-nearest-neighbor (j4–j6) bonds of a site. The partons see different background fluxes per triangle, which add up to the flux of the electrons, Φ1 + Φ2 + Φ3 = Φe. (c) Each parton kernel Ki consists of a paramagnetic bubble and a diamagnetic contact term. Integrating out a1, a2 at Gaussian order on every bond adds the inverse parton kernels (lattice..."
+      ],
+      "ai_summary": "In Moire Superlattice, this paper argues that fractional Chern insulators (FCIs) have been observed in moiré materials in proximity to superconducting and charge-ordered phases. The density response shows a magnetoroton-like mode in the FCI, critical particle-hole continua at topological phase transitions, and a gapless Goldstone mode in the superconductor.",
+      "abstract_status": "original"
     },
     {
       "id": "doi:10.1103/gkrr-drnn",
@@ -1422,29 +1539,6 @@
       "published": "2026-11-24",
       "url": "https://doi.org/10.1103/f735-gr9z",
       "doi": "10.1103/f735-gr9z",
-      "source": "Crossref",
-      "material_system": "Other_New_Materials",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
-      "abstract_status": "ai_assisted"
-    },
-    {
-      "id": "doi:10.1103/s94v-jrg3",
-      "title": "Photonic antiferromagnetic quantum anomalous Hall effect with switchable chirality of edge states",
-      "authors": [
-        "Yan-Chen Zhou",
-        "Hua-Shan Lai",
-        "Ya Yu",
-        "Yan-Feng Chen",
-        "Cheng He"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Photonic antiferromagnetic quantum anomalous Hall effect with switchable chirality of edge states in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review Letters",
-      "published": "2026-11-24",
-      "url": "https://doi.org/10.1103/s94v-jrg3",
-      "doi": "10.1103/s94v-jrg3",
       "source": "Crossref",
       "material_system": "Other_New_Materials",
       "image_url": null,
