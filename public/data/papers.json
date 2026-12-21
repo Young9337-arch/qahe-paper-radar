@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:29:08.888036+00:00",
+  "updated_at": "2026-12-21T07:20:34.106590+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
@@ -26,6 +26,26 @@
       ],
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that abstract The interplay between altermagnetism and crystalline band topology provides a promising avenue for realizing unconventional topological phases. Here, based on first-principles calculations and theoretical analysis, we identify monolayer Tc 2 Cl 2 O and Tc 2 Br 2 O as a new family of two-dimensional altermagnetic mirror Chern insulators.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1088/1674-1056/aed117",
+      "title": "Circular phonon dichroism in quantum anomalous Hall insulators",
+      "authors": [
+        "Tian-Hua Yang",
+        "Wen-Yu Shan"
+      ],
+      "abstract": "Abstract We theoretically study the circular phonon dichroism effect in quantum anomalous Hall insulators, realized in magnetically doped thin films of three-dimensional topological insulators. We find that in the phonon wave vector dependence of circular phonon dichroism, the double-peak structures occur in the topologically trivial (quantum anomalous Hall) phase at low (high) Fermi energy of electrons. In the structure inversion asymmetry dependence of the effect, there are peaks in the quantum anomalous Hall (trivial) phase for small (large) wave vector transfer at low Fermi energy, whereas at high Fermi energy there are only peaks in the quantum anomalous Hall phase. Our finding provides a promising avenue to diagnose the topological nature of quantum anomalous Hall insulators via circular phonon dichroism.",
+      "journal": "Chinese Physics B",
+      "published": "2026-12-21",
+      "url": "https://doi.org/10.1088/1674-1056/aed117",
+      "doi": "10.1088/1674-1056/aed117",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that abstract We theoretically study the circular phonon dichroism effect in quantum anomalous Hall insulators, realized in magnetically doped thin films of three-dimensional topological insulators. We find that in the phonon wave vector dependence of circular phonon dichroism, the double-peak structures occur in the topologically trivial (quantum anomalous Hall) phase at low (high) Fermi energy of electrons. Our finding provides a promising avenue to diagnose the topological nature of quantum anomalous Hall insulators via circular phonon dichroism.",
       "abstract_status": "original"
     },
     {
@@ -63,6 +83,71 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.30524",
+      "title": "Structured light writes real-space Chern textures in topological insulator films",
+      "authors": [
+        "Mohammad Shafiei",
+        "Milorad V. Milošević"
+      ],
+      "abstract": "Floquet engineering can induce topological phases, but spatially uniform illumination controls topology globally. Here we show that structured light can instead write and reconfigure real-space Chern textures in ultrathin topological-insulator films. For slowly varying, off-resonant fields that drive band-edge inversion, rotation and time-translation symmetries establish that the local Floquet topology depends only on the local optical intensity and degree of circular polarization, to all orders in the inverse-frequency expansion. This gives a direct, point-by-point mapping from the beam's Stokes texture to the material's Chern texture. Intensity sets the domain boundaries, while helicity selects the Chern sign; spatial mode composition, including orbital angular momentum, shapes the domain geometry through the resulting intensity and polarization fields. For Bi$_2$Se$_3$ films, vortex beams generate quantum anomalous Hall annuli bounded by counter-propagating chiral modes, whereas vector and full-Poincaré beams create adjacent domains of opposite Chern number joined along lines of linear polarization by pairs of co-propagating chiral channels. Relative phases and amplitudes of interfering modes provide additional control over domain positions and connectivity. Real-space topological markers and Floquet calculations beyond the high-frequency and local approximations validate this picture and identify the material and driving conditions required for optically reconfigurable topological interfaces.",
+      "journal": "arXiv",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30524",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Oxide_Heterostructure",
+      "image_url": "/data/figures/arxiv-2612.30524-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.30524-fig01.png",
+        "/data/figures/arxiv-2612.30524-fig02.png",
+        "/data/figures/arxiv-2612.30524-fig03.png",
+        "/data/figures/arxiv-2612.30524-fig04.png",
+        "/data/figures/arxiv-2612.30524-fig05.png",
+        "/data/figures/arxiv-2612.30524-fig06.png",
+        "/data/figures/arxiv-2612.30524-fig07.png",
+        "/data/figures/arxiv-2612.30524-fig08.png",
+        "/data/figures/arxiv-2612.30524-fig09.png",
+        "/data/figures/arxiv-2612.30524-fig10.png",
+        "/data/figures/arxiv-2612.30524-fig11.png",
+        "/data/figures/arxiv-2612.30524-fig12.png"
+      ],
+      "figure_captions": [
+        "Fig. 1d. Above the critical peak amplitude 𝐴𝑐, at which the peak intensity reaches 𝑢𝑐, the annulus 𝑟1 < 𝑟< 𝑟2 in which 𝑢> 𝑢𝑐becomes a QAH insulator embedded in the QSH film (Fig. 2a). Both walls are intensity contours across which the inverted partner changes its Chern number by one. Each wall binds one chiral mode, and the two modes counter-propagate because the walls have opposite orientation. We computed the exact spectra of equation (3) for 4-QL Bi2Se3 driven at ℏ𝜔= 0.80 eV (wavelength 1550 nm, Λ = 1.09) by a 𝜎+LG1 beam with 𝑤= 2 μm and 𝐴= 1.6𝐴𝑐, including the velocity texture, the ponderomotive potential and particle–hole asymmetry; rotational symmetry makes the total angular momentum 𝑗= 𝑚+ 1 2 a good quan- tum number (Methods). Here and in Figs. 3–5 the film is assumed to be symmetrically encapsulated (˜ 𝑉= 0). Two chiral branches cross the gap of the inverted partner at the wall..."
+      ],
+      "ai_summary": "In Oxide Heterostructure, this paper argues that floquet engineering can induce topological phases, but spatially uniform illumination controls topology globally. Here we show that structured light can instead write and reconfigure real-space Chern textures in ultrathin topological-insulator films. Relative phases and amplitudes of interfering modes provide additional control over domain positions and connectivity.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.29973",
+      "title": "Composite Fermion Zero Modes and the Topology of Fractional Chern Insulators",
+      "authors": [
+        "Xiaodong Hu",
+        "Di Xiao"
+      ],
+      "abstract": "We develop a microscopic theory of composite fermions (CFs) in Bloch bands of \\emph{arbitrary} Chern number $C$. At long wavelengths, CFs experience a scalar potential from the electronic dispersion and the difference between the quantum metric trace and Berry curvature. When this potential is constant, which we coin as the \\emph{elliptic limit}, we obtain the Atiyah--Singer index $\\operatorname{Ind}(d_+)=2sp(1-C)+1$ for Jain-filling $ν=p/(2sp+1)$ FCI states, whose positive part counts the CF zero modes under an Aharonov--Casher kernel-vanishing argument. At Laughlin fillings, a unique CF zero mode protects the conventional Hall response for $C=1$, whereas the absence of zero modes for $C\\geq 2$ permits CF band inversions even in perfect ideal flat bands. For $C=0$, the $(2s+1)$-degenerate CF zero modes preclude a CF gap, whereas a localized violation of the trace condition can lift the degeneracy and isolates a CF band topologically pinned to have $\\mathcal C_{\\mathrm{CF}}=+1$. In two moiré graphene models at $ν=1/3$, we explain a Hall conductivity transition from $e^2/(3h)$ to $2e^2/(3h)$ for $C=2$ FCI, and the emergence of a Laughlin-like $C=0$ FCI. The electronic ground-state subspaces constructed via HyperDet contraction achieve overlaps of $92.5\\%$--$98.2\\%$ with those obtained by exact diagonalization. Our theory thus links single-particle band geometry to many-body FCI Hall response through CF zero modes and provides a scalable framework for exploring FCIs beyond the Landau-level paradigm.",
+      "journal": "arXiv",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.29973",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Moire_Superlattice",
+      "image_url": "https://arxiv.org/icons/licenses/by-4.0.png",
+      "figure_urls": [
+        "https://arxiv.org/icons/licenses/by-4.0.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Competing Momentum-Space Magnetic Fields and Elliptic-Limit CF Zero-Mode Classification. (a) The uniform vortex-LLL Berry curvature 𝓁2 𝑣(orange) and fluctuating electronic Berry curvature −Ω𝑒 𝒌(blue) generate the sign-varying effective CF net field 𝒌= 𝓁2 𝑣−Ω𝑒 𝒌over BZ𝑒whose rank-2𝑠𝑝Atiyah–Singer in- dex is Ind(𝑑+) = 2𝑠𝑝(1 −𝐶) + 1 [Eq. (7)]. (b) Schematic CF spectra in the elliptic limit Eq. (6). At Jain fillings 𝜈= 𝑝/(2𝑠𝑝+1), the zero- mode count distinguishes a degenerate manifold for 𝐶= 0, a unique protected band for 𝐶= 1, and an unprotected positive-energy spec- trum for 𝐶≥2. which includes all ideal flat bands with 𝜀𝒌= 𝑒 𝒌= 0 [17, 21, 23], dropping all scalar terms out of Eq. (4) leaves a neat Hamiltonian in elliptic differential operator form ℎ(2) CF = 𝜅𝑑−𝑑+ ≡𝜅𝑑† +𝑑+. (6) Positive semidefinite Eq. (6) reduces the number of CF zero modes at each 𝒌𝑅to simply the number of...",
+        "FIG. 2. CF Band Inversion (in BZ𝑒), ED Spectra, and HyperDet Ground-State Overlaps of the 𝐶= 2 Higher-Chern FCI in cTDBG at 𝜈= 1/3 under the Interlayer Coupling-𝛽Sweep. (a–c) Full CF spectrum solved from Eq. (1) on a 12 × 12 electronic mesh, showing the lowest two CF bands (orange: occupied; blue: empty) plotted over the original honeycomb BZ𝑒to display the projective magnetic crystalline symmetries, while BZCF spanned by 𝒃1/3, 𝒃2 occupies one third of its area (within which CF is computed). Tuning the interlayer coupling 𝛽separates CF = +1 at 𝛽= 0.2 (a) from CF = −2 at 𝛽= 0.8 (c) across the CF critical point 𝛽CF = 0.514 (b), where nine inequivalent Dirac touchings in BZ𝑒corresponding to three translation-fractionalization-related Dirac touchings in BZCF, transfer ΔCF = −3 (CF ∶+1 →−2), explaining the exotic transition 𝑒∶1/3 →2/3 [30, 38]. (d) Evolution of the twenty lowest ED...",
+        "FIG. 3. Geometric Selection of the 𝐶= 0 FCI in icTBG via 1 ⊕2 Topological Splitting. (a) Schematic of the elliptic limit (ℎ(2) CF ∝𝑑−𝑑+): a threefold degenerate zero-mode manifold 3 (𝑛+ = 3, tot CF = 0; three horizontal segments at zero energy) lies below the gapped positive- energy continuum (𝑑−𝑑+ > 0). (b) Repulsive scalar-potential profile shown through the trace defect 𝑒 𝒌/𝓁2 𝑒over BZ𝑒, strongly localized at 𝜿′. (c) Three lowest microscopic icTBG CF bands displayed over BZ𝑒, where BZCF spanned by 𝒃1/3, 𝒃2 occupies one third of the area. The localized barrier splits 3 into 1 ⊕2, isolating a nearly flat occupied band (orange) topologically pinned to CF = +1 below two raised empty bands (blue) carrying total Chern number raised CF = −1. We test this mechanism in the isolated 𝐶= 0 conduction band of icTBG [38, 60] at 𝜈= 1/3 when 𝑠= 𝑝= 1, which exhibits a sharp negative Berry..."
+      ],
+      "ai_summary": "In Moire Superlattice, this paper argues that we develop a microscopic theory of composite fermions (CFs) in Bloch bands of \\emph{arbitrary} Chern number $C$. Our theory thus links single-particle band geometry to many-body FCI Hall response through CF zero modes and provides a scalable framework for exploring FCIs beyond the Landau-level paradigm.",
+      "abstract_status": "original"
     },
     {
       "id": "doi:10.1103/s94v-jrg3",
