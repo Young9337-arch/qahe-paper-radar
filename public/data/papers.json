@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:36:41.753664+00:00",
+  "updated_at": "2026-12-23T07:19:38.993231+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
@@ -27,6 +27,82 @@
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that abstract The interplay between altermagnetism and crystalline band topology provides a promising avenue for realizing unconventional topological phases. Here, based on first-principles calculations and theoretical analysis, we identify monolayer Tc 2 Cl 2 O and Tc 2 Br 2 O as a new family of two-dimensional altermagnetic mirror Chern insulators.",
       "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/9zlr-lx9v",
+      "title": "Transition between one- and two-dimensional topology in a Chern insulator of finite width",
+      "authors": [
+        "Frode Balling-Ansø",
+        "Adipta Pal",
+        "Ashley M. Cook",
+        "Anne E. B. Nielsen"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Transition between one- and two-dimensional topology in a Chern insulator of finite width in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-22",
+      "url": "https://doi.org/10.1103/9zlr-lx9v",
+      "doi": "10.1103/9zlr-lx9v",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.36677",
+      "title": "GPU Infrastructure for Variational Monte Carlo of Tensor Network States",
+      "authors": [
+        "Jia-Lin Chen",
+        "Jiahang Hu",
+        "Jiajun Yu",
+        "Tao Xiang",
+        "Yantao Wu"
+      ],
+      "abstract": "We develop a set of Python-level programming practices that substantially improve the GPU efficiency of variational Monte Carlo (VMC) calculations for tensor network states (TNS). We further show how AI agents can assist in translating and optimizing these implementations in CUDA C++. Compared with previously reported calculations, the resulting implementations reduce the wall time per update by factors of 8.8 and 8.1 for the ground-state optimization of an $8\\times8$ Hofstadter Hubbard model and the real-time dynamics of a $12\\times12$ bosonic fractional Chern insulator, respectively. As a further benchmark, we apply the workflow to the spin-$\\frac{1}{2}$ $J_1$-$J_2$ Heisenberg model with $J_2/J_1=0.5$ and open boundaries on $8\\times8$ and $16\\times16$ lattices. Our work extends the practical applicability of tensor-network VMC to strongly correlated lattice systems.",
+      "journal": "arXiv",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36677",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://arxiv.org/icons/licenses/by-4.0.png",
+      "figure_urls": [
+        "https://arxiv.org/icons/licenses/by-4.0.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. The minSR matrix emulated with the INT8 Ozaki scheme as a function of the number of moduli, on random single-precision data of the shape the calculation uses (Nb = 4096, contracted length 8 × 104), the same array on both cards. Left axis: relative error against the FP64 minSR matrix of the same data on the same card. Right axis: speedup over that same FP64 product on the same card. kernel that can be told at run time how many of the padded samples are real. F. Z2-sparse arrays Tensors in fermion PEPS [39, 69, 70] carry a parity structure on their legs, and have zero entries if the leg charges violate parity conservation: P(p) + P(l) + P(r) + P(d) + P(u) ̸= 0 mod 2. (20) Here P denotes the parity charge, and p, l, r, d, u are the physical, left, right, down, and up PEPS ten- sor legs. One needs a data structure that avoids the explicit storage and computation of these structural...",
+        "Fig. 2. Times are means of 200 repetitions; the time of the specialized kernel includes 0.05 ms for repacking W. The counts per mma, the Tensor-Core ac- tivity, and the data read from HBM are measured with Nsight Compute. Generic Specialized Time 1.6 ms 0.88 ms Instructions per mma 55 17 Global loads per mma 1.9 0.7 Tensor Cores busy 6.8% 13.4% Data read from HBM 425 MB 406 MB the instructions per mma from 55 to 17 and the global loads from 1.9 to 0.7, doubles the fraction of time in which the Tensor Cores are busy, and nearly halves the time of this step, at the same HBM traffic and with bitwise identical results. The specialized kernel is written for exactly these dimensions: the size of the shared-memory tile, the number of warps per thread block, and the fragment order of W are all fixed by the 648 × 72 and 72 × 72 shapes, and a different shape configuration requires its own...",
+        "FIG. 2. Data flow through the GPU memory hierarchy for the contraction of Eq. 29 in the Hubbard calculation of Sec. V A, for one parity sector of one sample. (a) The generic kernel loads every element of both operands from global memory, i.e., the HBM and its caches, into registers, computing its address on the integer units, and leaves the shared memory unused. (b) The specialized kernel loads a tile of I1 once per thread block into shared memory, where it is reused by all warps of the block, and reads W, repacked in fragment order, with loads from consecutive addresses. (c) Instructions issued per Tensor-Core instruction (mma, 2048 multiply-additions), measured with Nsight Compute on an A100 GPU for the generic and the specialized kernel, of which 1.9 and 0.7 are global loads, compared with the ideal of one. operand, this reads 8 bytes per element, whereas the cast followed by the...",
+        "FIG. 3. Real total energy E during the PEPS optimiza- tion of the 8 × 8, D = 12 Hofstadter Hubbard model in this work. The blue curve is a trailing 100-update mean. The dashed line is the central value of the published PEPS energy −232.91(1) from Supplementary Table S1 of Ref. [51]. The wall time per update of this work is that of the final implementation in Table III. additional time-dependent flux is threaded through the central plaquette via Peierls phases on the hop- ping terms and increased linearly from 0 to 2π over a period Tflux = 10. The hyperparameters of the calculation are listed in Table V. At each RK stage, the walkers undergo the listed number of sampling sweeps, discarding the burn-in sweeps, and the re- maining configurations are used to evaluate the local energy H loc and the log-derivatives SL O; the RK update is then obtained by solving the minSR equa- tion. For each..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that we develop a set of Python-level programming practices that substantially improve the GPU efficiency of variational Monte Carlo (VMC) calculations for tensor network states (TNS). We further show how AI agents can assist in translating and optimizing these implementations in CUDA C++.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/6gt7-fmkm",
+      "title": "Anisotropic moiré fractional Chern insulators and their phase transitions",
+      "authors": [
+        "Bo Peng",
+        "Jin-Xin Hu"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Anisotropic moiré fractional Chern insulators and their phase transitions in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-22",
+      "url": "https://doi.org/10.1103/6gt7-fmkm",
+      "doi": "10.1103/6gt7-fmkm",
+      "source": "Crossref",
+      "material_system": "Moire_Superlattice",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
     },
     {
       "id": "doi:10.1088/1674-1056/aed117",
@@ -76,6 +152,61 @@
         "FIG. 3. Lifshitz transitions and Fermi-surface reconstruction in the layer-polarized insulating regime. (a) Phase diagram in the carrier density and displacement field space. The color scale represents the density of states, while the black solid lines denote Lifshitz transition boundaries separating distinct Fermi-surface topologies. The gray shaded regions indicate the experimentally observed superconducting domes [44], labeled as SC1, SC2, and SC3. The colored points I, II, and III mark representative parameter choices used in the following panels. (b–d) Low-energy band dispersion near the K′ valley at V = 128, 142, 137 meV, respectively. The dashed horizontal line indicates the selected Fermi level. (e–g) Fermi-surface geometries associated with the selected points in (a), displaying single-pocket, annular, and three-pocket Fermi surfaces, respectively. TABLE I. Valley-resolved..."
       ],
       "ai_summary": "In Other New Materials, this paper argues that rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled by displacement field and carrier density. Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the $K$ and $K'$ valleys undergo asynchronous band inversions under an increasing displacement field, leading to three quantum anomalous Hall phases with Chern numbers $C=3$, 4 and 1 successively.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.35655",
+      "title": "Local Origins of Many-Body Gap Enhancement in Ideal Fractional Chern Insulators",
+      "authors": [
+        "Vo Tien Phong",
+        "Cyprian Lewandowski"
+      ],
+      "abstract": "In the class of flat ideal Chern bands with $\\mathcal{C} = 1$, the Bloch wavefunction can be written as a product of the lowest-Landau-level wavefunction on the torus and a momentum-independent function that inherits its spatial modulation from the crystal field. For the dual-gate potential with gate-to-gate distance $2d_g$, we show that, at filling factor $ν= 1/3$, the ground-state manifold of the power-series expansion of the interaction Hamiltonian up to order $d_g^5$ is exactly the lattice analog of the three-dimensional Laughlin manifold. The many-body gap is controlled primarily by the $d_g^3$-order two-body contact Hamiltonian in the relative angular momentum $m=1$ channel. In the limit where the $\\mathbf{k}$-dependent normalization of the Bloch wavefunction is flat, this gap, in units of the corresponding Landau-level gap, can be rigorously bounded above and below by properties of the spatial modulation alone. We find that the \\textit{lower} bound can routinely be made larger than the Landau-level gap, which implies stability of the underlying fractionalized state. Our analysis suggests that a modulation profile with localized peaks on a sublattice can promote significant gap enhancement.",
+      "journal": "arXiv",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35655",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.35655-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.35655-fig01.png",
+        "/data/figures/arxiv-2612.35655-fig02.png"
+      ],
+      "figure_captions": [
+        "Figure 1. Gaussian model on a triangular lattice defined by Eq. (15) with Np = 3. Here, κ = 2 √ 3 and r = √ 3 √︂ 4π/ √ 3. The bounds of nk = |Nk|/√AUC (a), the bounds of the Berry curvature Ω(k) (b), and λmin and M2 (c) computed exactly using Eq. (15) and approximately using Eq. (16) and the approximate bounds for Ω derived in [120] as functions of γ. Density plots of w(r) for γ = 10 (d) and γ = 50 (e) showing three peaks per unit cell. Ω0LL = ℓ2 B is the constant Berry curvature of a Landau level. one-electron Landau-level blur factor. Therefore, to keep |Nk| relatively flat, we want to suppress wG for small |G|. 2. Large M2 = ∑︁ G∈Λ∗|wG|2. M2 counts every har- monic of the weight w without any Landau-level blur factor. In order to obtain M2 ≫1, we must include fi- nite Fourier components at nonzero G. In general, we need many such Fourier components. In real space, this implies that...",
+        "Figure 2. Effect of sublattice structure. log10 [max nk −min nk] as a function of γ for various sublattice structures with differ- ent values of Np and r on the triangular lattice (a) and the rectangular lattice (c). Variation of the width of the gap bracket log10 [(M2 −λmin)/M2] as a function of γ for various sublattice structures with different values of Np and r on the triangular lat- tice (b) and the rectangular lattice (d). Here, r(Λ) = ℓB|b1|. These simulations are done using the exact model in Eq. (15) and not the approximate model in Eq. (14). ture never directly enters our calculations, we do not constrain it needlessly. Our numerical calculations also support the con- clusion that homogeneous Berry curvature is not a necessary condition for fractionalization. To illustrate the conclusions above, we now present a class of models that satisfy all three conditions for gap..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that in the class of flat ideal Chern bands with $\\mathcal{C} = 1$, the Bloch wavefunction can be written as a product of the lowest-Landau-level wavefunction on the torus and a momentum-independent function that inherits its spatial modulation from the crystal field. For the dual-gate potential with gate-to-gate distance $2d_g$, we show that, at filling factor $ν= 1/3$, the ground-state manifold of the power-series expansion of the interaction Hamiltonian up to order $d_g^5$ is exactly the lattice analog of the three-dimensional Laughlin manifold. Our analysis suggests that a modulation profile with localized peaks...",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.35605",
+      "title": "Reading fractional statistics from anyon bound-state spectra",
+      "authors": [
+        "Zhaoyu Han",
+        "Zhengyan Darius Shi",
+        "Steven A. Kivelson"
+      ],
+      "abstract": "We propose a method to read anyon exchange statistics from the bound-state spectra of anyonic atoms, formed by oppositely charged anyons in a fractional Chern insulator. Our key observation, showcased in a semiclassical theory and corroborated by exact analytical and numerical solutions, is that the mutual statistical phase splits the levels of counter-rotating orbits in a way that is insensitive to microscopic, short-distance details for large enough orbits. We identify the condition for such orbits and show how to read out the statistical phase with circularly polarized pump--probe spectroscopy. The protocol is powerful enough to probe the separation of charge and statistics in Jain states and to distinguish the elementary anyons of the Pfaffian, anti-Pfaffian, and particle--hole Pfaffian states.",
+      "journal": "arXiv",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35605",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+      "figure_urls": [
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Schematics of the effective potential, radial wave functions, and the corresponding orbits, with the core regime r < dshort shaded gray and red arrows marking apsidal angles. (a) Coulomb: For large |ℓ| the periapsis, r−, lies outside the core, while at small |ℓ| the wave function enters the core. Correspondingly, the small-|ℓ| orbit dives into the core, swings around there, and precesses, whereas the large-|ℓ| ellipses have ∆φ = π. (b) Dipolar: At large |ℓ| (dashed), no level is bound. For sufficiently small |ℓ| (solid), bound states exist, but every orbit bounces off the core. Of these, the shallow bound states, near threshold, have their apoapsis r+ near the barrier and so have ∆φ ≈π, while the deeper comb orbits sweep an orbit- dependent ∆φ small compared to π. where µ is the reduced mass (1/µ = 1/m+ + 1/m−), V (r) the interaction (which is assumed to be smooth), and as the...",
+        "FIG. 2. Readout protocols on schematic level diagrams. (a) Coulomb: from the ground state (0, 0), photons of one helicity climb the ladder of circular orbits (n = 0) up to pro- tected ones (shaded). (b) Dipolar: single-photon σ± transi- tions from (0, 0) change ℓby ±1 and n arbitrarily, and thus reach all levels with ℓ= ±1: the core levels (gray), the comb, and the shallow levels (shaded), which encode information about s. where Xn,ℓ= 1/En,ℓand ℓ≥1. This is exact for the levels of Eq. (6), because X = −˜ n2/Ry is quadratic in ˜ n (SM, Sec. S2.2). In particular, with a protocol that main- tains n = 0, one can directly infer s from a measurement of E0,±ℓand E0,±(ℓ+1). The requisite states can be prepared by exploiting the fact that electric-dipole transitions induced by light with helicity σ+ change ℓ→ℓ+1, while light with the opposite helicity (σ−) lowers ℓby 1. Thus, we can selectively..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that we propose a method to read anyon exchange statistics from the bound-state spectra of anyonic atoms, formed by oppositely charged anyons in a fractional Chern insulator.",
       "abstract_status": "original"
     },
     {
@@ -1458,28 +1589,6 @@
       ],
       "ai_summary": "In Other New Materials, this paper argues that chiral topological superconductors (TSCs) in two dimensions are predicted to host chiral Majorana edge modes, yet their unambiguous experimental identification remains a major challenge. Here, we show that spatially resolved energy dissipation serves as a robust fingerprint to resolve this ambiguity. The half-quantized electrical conductance plateau was long considered a potential signature, but recent findings that trivial phases can mimic this behavior have cast doubt on its validity.",
       "abstract_status": "original"
-    },
-    {
-      "id": "doi:10.1103/9zlr-lx9v",
-      "title": "Transition between one- and two-dimensional topology in a Chern insulator of finite width",
-      "authors": [
-        "Frode Balling-Ansø",
-        "Adipta Pal",
-        "Ashley M. Cook",
-        "Anne E. B. Nielsen"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Transition between one- and two-dimensional topology in a Chern insulator of finite width in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review B",
-      "published": "2026-11-30",
-      "url": "https://doi.org/10.1103/9zlr-lx9v",
-      "doi": "10.1103/9zlr-lx9v",
-      "source": "Crossref",
-      "material_system": "Other_New_Materials",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
-      "abstract_status": "ai_assisted"
     },
     {
       "id": "arxiv:2611.38432",
