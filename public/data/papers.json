@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:19:38.993231+00:00",
+  "updated_at": "2026-12-24T07:29:58.618104+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
@@ -26,6 +26,62 @@
       ],
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that abstract The interplay between altermagnetism and crystalline band topology provides a promising avenue for realizing unconventional topological phases. Here, based on first-principles calculations and theoretical analysis, we identify monolayer Tc 2 Cl 2 O and Tc 2 Br 2 O as a new family of two-dimensional altermagnetic mirror Chern insulators.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/1/010709",
+      "title": "Coexisting Quantum Anomalous, Quantum Spin, and Orbital Hall Effects in a Nested Double-Honeycomb Lattice",
+      "authors": [
+        "Hongguo 洪国 Zhang 张",
+        "Zhijian 智健 Li 李",
+        "Wenting 文婷 Xu 徐",
+        "Zhongqin 中芹 Yang 杨"
+      ],
+      "abstract": "Abstract Integrating spin, valley, and orbital degrees of freedom in a single material platform is desirable for multifunctional topological electronics. Using first-principles and tight-binding calculations, we show that nested double-honeycomb MX 12 ( M = Nb, Ta; X = C, Si) monolayers host a d-derived spin-up valley at Γ and a p z -derived spin-down valley at K , producing intrinsic spin–valley–orbital locking. NbC 12 and TaSi 12 realize Chern-insulating phases with C = −2 and spin–valley-resolved chiral edge states. Competition between p- and d-orbital spin–orbit coupling drives a transition to a spin Chern insulator with C s = −1 and helical edge states, realizing a time-reversal-symmetry-broken quantum spin Hall phase; first-principles calculations predict this transition in strained NbC 12 . Both phases exhibit large in-gap orbital Hall conductivity plateaus. These results establish nested double-honeycomb monolayers as a platform for switching between chiral and helical topological transport while retaining a strong orbital Hall response.",
+      "journal": "Chinese Physics Letters",
+      "published": "2027-01-01",
+      "url": "https://doi.org/10.1088/0256-307x/44/1/010709",
+      "doi": "10.1088/0256-307x/44/1/010709",
+      "source": "Crossref",
+      "material_system": "Other_New_Materials",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "In Other New Materials, this paper argues that abstract Integrating spin, valley, and orbital degrees of freedom in a single material platform is desirable for multifunctional topological electronics. Using first-principles and tight-binding calculations, we show that nested double-honeycomb MX 12 ( M = Nb, Ta; X = C, Si) monolayers host a d-derived spin-up valley at Γ and a p z -derived spin-down valley at K , producing intrinsic spin–valley–orbital locking.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.39436",
+      "title": "Atomic scale visualization of edge photocurrent in topological crystalline insulator Pb$_{1-x}$Sn$_x$Se",
+      "authors": [
+        "Seokjin Bae",
+        "Arjun Raghavan",
+        "Miles Knudtson",
+        "Rajeshkumar Ulaganathan",
+        "Raman Sankar",
+        "Vidya Madhavan"
+      ],
+      "abstract": "The ability to measure light-matter interactions at ultrafast time scales has granted access to Floquet-Bloch states, the Higgs mode in superconductors, and potential light-induced superconductivity. However, very little is known about the effects of light on 1D-boundary modes of topological phases. In this work, we use ultrafast scanning tunneling microscopy (USTM) to study the response of edge modes in the topological crystalline insulator (TCI) Pb$_{1-x}$Sn$_x$Se to near-infrared light. Pb$_{1-x}$Sn$_x$Se undergoes a trivial to topological phase transition at $x_c$ ~ 0.18. Previous work has shown that odd step-edges in topological phase display topological 1D states at energies close to the Dirac point, which are absent in the trivial compounds. Local USTM measurements on step edges of the non-trivial x=0.3 compounds show an edge-enhanced transient current which decays within a picosecond. The edge-enhanced current is most prominent for biases near the Dirac point and is completely absent in the topologically trivial (x=0.1) compound, indicating that that it is related to the presence of the edge states. Based on the band structure, we propose bulk-to-boundary photo-excited carrier diffusion as a possible mechanism of enhancement. Our work demonstrates the capability to measure light-matter interaction in topological materials with spatial, temporal and energy resolution, and paves the way for visualizing light-induced topological phases such as Floquet-Chern insulator at the atomic-scale.",
+      "journal": "arXiv",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39436",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+      "figure_urls": [
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "Fig. 1d. Note that the samples are n-type such that the DP and the bulk CBM is located below the EF9,21,30. As the crystal structure is rock-salt, there can be two types of atomic step edges. One is an odd step where the step height corresponds to a half unit cell (measured to be ~0.35 nm, Fig. 1e, Supplementary Fig. 1c), and the other is an even step corresponding to a full unit cell (~0.7 nm, Supplementary Fig. 1d). The odd step has structural 𝜋-phase shift which switches Pb/Sn and Se orbital site across the edge (Fig. 1e), introducing mass inversion31. For TCI phase, this inversion gives rise to a localized 1D mode on the edge confined at the DP31 (Jackiw-Rebbi soliton32). The resulting edge mode can be seen in the dI/dV conductance spectrum of a TCI sample (x=0.3) at the odd step (Fig. 1f) in comparison to that from the terrace (away from the edge). Note that the even step does not...",
+        "Fig. 2d. Figure 2e shows maps of ∆I(x,y) at representative time slices td taken at this area. The step edges show a larger ΔI continuously distributed along the edge, with the overall signal level going down as time evolves. This enhancement at the step edges can clearly be seen in the horizontal distance plot of the ∆I (averaged along the vertical direction) at different td in",
+        "Fig. 2f. To obtain information on the dynamics of this edge enhancement, we track detailed delay time evolution of ∆I(td). Shown in Fig. 2g is ∆I(td) measured along the rainbow line across the odd step, at Vbias = - 75 mV, near the DP. The time evolution of ΔI exhibits a simple exponential decay with a clear enhancement at the step edge (cyan) compared to the terrace (red, blue) as discussed above. Interestingly, we find that the normalized time evolution ΔI(td)/ΔI(0.4 ps) along the linecut shows good overlap between the edge and terrace (Fig. 2h). The identical decay time constants on the terrace and edge indicates that the relaxation back to equilibrium proceeds by the same mechanisms in both cases. Thus, the main difference between the edge and the surface is in the amount of generated transient current. This begs the question of what is responsible for the transient current and what...",
+        "Fig. 2g. This picture is consistent with the multiple observations. First, regarding the time evolution, considering that the relaxation of the energetic carrier from high to intermediate energy (process of Fig. 5b) is known to be ≈0.6 ps in a sister material Bi2Se344–46 (a 3D TI with Dirac surface state), the observed sub-ps decay time of ΔI in the TCI samples supports the scenario of transient current from high-energy hole diffusion. Second, regarding the edge enhancement, as the edge has extra DOS confined within the bulk gap centered at DP compared to terrace, these extra DOS could provide extra rooms for high-energy holes to diffuse into. This extra diffusion could be the origin of the edge enhancement of ΔI in the TCI samples which is maximized near the DP (Fig. 4c). Third, the edge enhancement does not depend on types of polarization and the direction of polarization with respect..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that the ability to measure light-matter interactions at ultrafast time scales has granted access to Floquet-Bloch states, the Higgs mode in superconductors, and potential light-induced superconductivity. Local USTM measurements on step edges of the non-trivial x=0.3 compounds show an edge-enhanced transient current which decays within a picosecond.",
       "abstract_status": "original"
     },
     {
@@ -103,6 +159,30 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.38013",
+      "title": "Probing chiral Majorana edge modes with a quantum impurity",
+      "authors": [
+        "Syeda Neha Zaidi",
+        "Jukka I. Väyrynen"
+      ],
+      "abstract": "Electrically neutral chiral edge modes, such as Majorana modes, have been predicted in a variety of topological materials, including $p_x + ip_y$ superconductors, fractional quantum Hall systems, and quantum anomalous Hall systems, but unambiguous experimental evidence remains elusive. Since Majorana modes carry no charge, their detection is difficult. No single probe is likely to be sufficient to identify these modes conclusively, and independent probes are needed. Here we propose a scheme that is sensitive to the total number of Majoranas, irrespective of their chirality. The edge, hosting $M^\\prime=M^\\prime_L+M^\\prime_R$ Majorana modes, where $M^\\prime_{L}$ ($M^\\prime_{R}$) is the number of left- (right) movers, is coupled to a topological impurity of $M$ Majoranas through an SO($M$) topological Kondo-like interaction, and we calculate the impurity entropy as a function of the coupling strength. Varying the coupling changes the impurity entropy in characteristic ways that depend on $M$ and $M^\\prime$. At strong coupling, when the edge hosts at least as many Majoranas as the impurity ($M' \\geq M$), the entropy vanishes for even $M$, signalling complete screening, while for odd $M$ a residual entropy of $\\tfrac{1}{2}\\ln 2$ remains. When the impurity hosts more Majoranas than the edge ($M>M'$), a residual entropy always survives at strong coupling. These signatures provide a reference against which experiments can be compared, giving an indirect thermodynamic signature of the edge modes. This is a different probe compared to, for instance, the thermal Hall probe, which relies on the chiral central charge $(M_L^\\prime-M_R^\\prime)/2$.",
+      "journal": "arXiv",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.38013",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.38013-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.38013-fig01.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Setup: The edge of a topological bulk supporting M ′ chiral Majorana modes (γkα) is coupled to a topological impurity hosting M Majorana modes (ηα) at x = 0, via a Kondo-like coupling HK ∝JK [see Eq. (2)], where k labels the momentum and α labels the SO(M) flavor. The impurity island may either be inside or outside the bulk, as long as it is strongly coupled to the edge. The impurity entropy Simp as a function of temperature over JK experiences a crossover, which we use as a diagnostic for the presence of Majorana modes at the edge. charge parity of the island is fixed by the charging energy and the system is confined to its 2M/2−1-dimensional (for M even) ground state manifold [14]. Real charge transfer between the island and the edge is then suppressed. Vir- tual tunneling at the contact x = 0 (Fig. 1) generates a parity-conserving exchange between island and edge Ma- jorana..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that electrically neutral chiral edge modes, such as Majorana modes, have been predicted in a variety of topological materials, including $p_x + ip_y$ superconductors, fractional quantum Hall systems, and quantum anomalous Hall systems, but unambiguous experimental evidence remains elusive. No single probe is likely to be sufficient to identify these modes conclusively, and independent probes are needed. These signatures provide a reference against which experiments can be compared, giving an indirect thermodynamic signature of the edge modes.",
+      "abstract_status": "original"
     },
     {
       "id": "doi:10.1088/1674-1056/aed117",
@@ -722,7 +802,7 @@
       "authors": [
         "Peleg Emanuel"
       ],
-      "abstract": "Wang and Simon [Phys. Rev. Lett. 134, 136502 (2025)] proved that if the commutation algebra of single-band projected density operators closes, then it must be Girvin-MacDonald-Platzman (GMP). We extend the theorem to the multiband case. We further find that the projected density operator is a direct sum of single-band projected density operators, each obeying the same GMP algebra, if and only if the number of bands $n$ divides the total Chern number $C_{\\text{tot}}$. The $n \\nmid C_{\\text{tot}}$ case is realized by folded Landau levels, suggesting a GMP limit of a recently proposed class of inherently multiband fractional Chern insulators. In addition, we consider alternative algebras that close element-wise and show that they closely resemble the GMP algebra and, for nonzero Berry curvature, arise only for Landau-level multiplets.",
+      "abstract": "Wang and Simon [Phys. Rev. Lett. 134, 136502 (2025)] proved that if the commutation algebra of single-band projected density operators closes, then it must be Girvin-MacDonald-Platzman (GMP). We extend the theorem to the multiband case. Moreover, we show that a projected density operator representation respecting lattice-translation symmetry is irreducible if and only if the number of bands $n$ and the total Chern number $C_{\\text{tot}}$ are coprime, and that every GMP algebra has a unique such irreducible representation. If $n \\mid C_{\\text{tot}}$, the density operators decompose into single-band operators, providing a trivial implementation of a multiband GMP algebra. The $n \\nmid C_{\\text{tot}}$ case can be realized by folded Landau levels, suggesting a GMP limit of a recently proposed class of inherently multiband fractional Chern insulators. In addition, we consider alternative algebras that close element-wise and show that they closely resemble the GMP algebra and, for nonzero Berry curvature, arise only for Landau-level multiplets.",
       "journal": "arXiv",
       "published": "2026-12-11",
       "url": "https://arxiv.org/abs/2612.19247",
@@ -738,7 +818,7 @@
         "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
       ],
       "figure_captions": [],
-      "ai_summary": "In Other New Materials, this paper argues that 134, 136502 (2025)] proved that if the commutation algebra of single-band projected density operators closes, then it must be Girvin-MacDonald-Platzman (GMP). We further find that the projected density operator is a direct sum of single-band projected density operators, each obeying the same GMP algebra, if and only if the number of bands $n$ divides the total Chern number $C_{\\text{tot}}$.",
+      "ai_summary": "In Other New Materials, this paper argues that 134, 136502 (2025)] proved that if the commutation algebra of single-band projected density operators closes, then it must be Girvin-MacDonald-Platzman (GMP). Moreover, we show that a projected density operator representation respecting lattice-translation symmetry is irreducible if and only if the number of bands $n$ and the total Chern number $C_{\\text{tot}}$ are coprime, and that every GMP algebra has a unique such irreducible representation.",
       "abstract_status": "original"
     },
     {
@@ -1227,28 +1307,6 @@
       "figure_captions": [],
       "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
       "abstract_status": "ai_assisted"
-    },
-    {
-      "id": "doi:10.1088/0256-307x/44/1/010709",
-      "title": "Coexisting Quantum Anomalous, Quantum Spin, and Orbital Hall Effects in a Nested Double-Honeycomb Lattice",
-      "authors": [
-        "Hongguo Zhang",
-        "Zhijian Li",
-        "Wenting Xu",
-        "Zhongqin Yang"
-      ],
-      "abstract": "Abstract Integrating spin, valley, and orbital degrees of freedom in a single material platform is desirable for multi-functional topological electronics. Using first-principles and tight-binding calculations, we show that nested double-honeycomb MX 12 ( M = Nb, Ta; X = C, Si) monolayers host a d -derived spin-up valley at Γ and a p z -derived spin-down valley at K, producing intrinsic spin-valley-orbital locking. NbC 12 and TaSi 12 realize Chern-insulating phases with C = -2 and spin-valley-resolved chiral edge states. Competition between p -and d -orbital spin-orbit coupling drives a transition to a spin Chern insulator with C s = -1 and helical edge states, realizing a time-reversal-symmetry-broken quantum spin Hall phase; first-principles calculations predict this transition in strained NbC 12 . Both phases exhibit large in-gap orbital Hall conductivity plateaus. These results establish nested double-honeycomb monolayers as a platform for switching between chiral and helical topological transport while retaining a strong orbital Hall response.",
-      "journal": "Chinese Physics Letters",
-      "published": "2026-12-04",
-      "url": "https://doi.org/10.1088/0256-307x/44/1/010709",
-      "doi": "10.1088/0256-307x/44/1/010709",
-      "source": "Crossref",
-      "material_system": "Other_New_Materials",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "In Other New Materials, this paper argues that abstract Integrating spin, valley, and orbital degrees of freedom in a single material platform is desirable for multi-functional topological electronics. Using first-principles and tight-binding calculations, we show that nested double-honeycomb MX 12 ( M = Nb, Ta; X = C, Si) monolayers host a d -derived spin-up valley at Γ and a p z -derived spin-down valley at K, producing intrinsic spin-valley-orbital locking.",
-      "abstract_status": "original"
     },
     {
       "id": "doi:10.1103/n961-7qx3",
