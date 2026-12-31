@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:59:22.070454+00:00",
+  "updated_at": "2026-12-31T07:59:53.245790+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
@@ -48,6 +48,111 @@
       "figure_urls": [],
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that abstract Integrating spin, valley, and orbital degrees of freedom in a single material platform is desirable for multifunctional topological electronics. Using first-principles and tight-binding calculations, we show that nested double-honeycomb MX 12 ( M = Nb, Ta; X = C, Si) monolayers host a d-derived spin-up valley at Γ and a p z -derived spin-down valley at K , producing intrinsic spin–valley–orbital locking.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "doi:10.1103/72lt-zcwb",
+      "title": "Moiré-driven edge equilibration in fractional quantum anomalous Hall states",
+      "authors": [
+        "Feng Liu",
+        "Hoi Chun Po",
+        "Xue-Yang Song"
+      ],
+      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Moiré-driven edge equilibration in fractional quantum anomalous Hall states in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
+      "journal": "Physical Review B",
+      "published": "2026-12-30",
+      "url": "https://doi.org/10.1103/72lt-zcwb",
+      "doi": "10.1103/72lt-zcwb",
+      "source": "Crossref",
+      "material_system": "Moire_Superlattice",
+      "image_url": null,
+      "figure_urls": [],
+      "figure_captions": [],
+      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
+      "abstract_status": "ai_assisted"
+    },
+    {
+      "id": "arxiv:2612.48781",
+      "title": "What machine learning learns about topological phases: gauge structure and principles of explainability",
+      "authors": [
+        "Nicolaus Linneu Holanda",
+        "Ivan Eugenio Cunha"
+      ],
+      "abstract": "Explanations of machine-learned classifiers are increasingly used to say what a model has learned about a physical system, but there is rarely a ground truth to check them against. We study a case where there is one. Decision trees trained on single real-space eigenvectors of Su-Schrieffer-Heeger (SSH) chains classify the winding number, and their feature importances concentrate on a few lattice sites [Phys. Rev. B 102, 054107 (2020)]. Here the input manifold is known in closed form: a bundle whose base is the physics (hopping ratio and wavenumber) and whose fibre is a gauge, the basis inside each degenerate +/-k subspace. The label is constant on fibres, and exact rules classify both single eigenvectors and the gauge-invariant ground-state projector. Against this ground truth we show that the site signatures are gauge-covariant, not physical: they move with the rule that fixes the basis and vanish when the gauge is randomized, while accuracy survives. Axis-aligned learners read whichever coordinates a gauge section aligns with, and most of their errors near the phase boundary are limits of the learner, not of the input; the three ways of fixing a gauge (by rule, by changing the physics, by removing it) give explanations with different meanings; and attributions on and off the data manifold give opposite position profiles. Permutation importance, TreeSHAP, on-manifold Shapley values and neural-network gradients behave alike, but a single trained model can be sparse in any gauge, so covariance must be tested over training draws. A Chern insulator shows that one eigenvector cannot determine the label, and Laplacian positional encodings on graphs reproduce the covariance and its remedies outside physics. Predictions were registered before each experiment. We condense the results into principles and a checklist for explainability in physics.",
+      "journal": "arXiv",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48781",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.48781-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.48781-fig01.png",
+        "/data/figures/arxiv-2612.48781-fig02.png",
+        "/data/figures/arxiv-2612.48781-fig03.png",
+        "/data/figures/arxiv-2612.48781-fig04.png",
+        "/data/figures/arxiv-2612.48781-fig05.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. Phase diagrams on the 81 × 81 grid (L = 50, periodic), coloured by the exact winding number W (the same W in the same colour in both panels). White lines: phase boundaries, where the gap closes; grey: gapless grid points, excluded. Black dots: the near-boundary test set. (a) SSH-1, h(k) = t1 + t2eik; the test set is the rays of smallest relative gap. (b) SSH-2 (Appendix A), boundaries t1 = t2, t1 + t2 = 1 and t1 + t2 = −2; the test set is the points of smallest gap. Plotted by a script written with AI assistance (see the AI Use Disclosure). ears do not depend on β, the sign or a translation, and so are the same in every gauge: c = N −1 A ∑︁ n ψA(n)ψA(n + 1) = cos k, p = N −1 A ∑︁ n ψA(n)ψB(n) = ϵ cos φ, q = N −1 A ∑︁ n ψA(n)ψB(n + 1) = ϵ cos(k −φ), (4) with NA = ∑︁ n ψA(n)2, and t2/t1 = (q −cp)/(p −cq). The comparison |q| > |p| gives W exactly on every eigen- vector with k ̸= 0,...",
+        "FIG. 2. The bundle at one wavenumber (L = 50, q = 7), from SSH-1 eigenvectors of 720 rays (t1, t2) = (cos θ, sin θ), both bands, in the coordinates ∆= αA −αB (base) and σ = αA + αB (fibre) of the two sublattice standing waves. Shaded: the stripes where | sin ∆| > | sin(k −∆)|, which coincide with W = 1 on every eigenvector; colours give the exact W of each ray. NumPy’s default eigenvectors lie on the anti-diagonal section αB ∈{0, π}; the inversion gauge about cell 0 is the horizontal section σ ∈{0, π}; random rotations fill the fibre. The label depends on ∆only. Plotted by a script written with AI assistance (see the AI Use Disclosure). TABLE I. SSH-1 signatures and accuracies across gauges (all sites, 100 rounds, ray split). The per-Hamiltonian validation accuracy is 0.984 in every case (0.995 for random rotation); the misses are the flat-band rays t1t2 = 0, single rays whose...",
+        "FIG. 3. Entropy signatures of SSH-1 (50 cells, all sites, mean normalized importance over 100 rounds, ray split) in six gauges of the same Hamiltonians. Sites j = 2n (An) and j = 2n + 1 (Bn). (a) NumPy, the pattern of Ref. [2]: peaks at cells 0 and 25. (b) LAPACK evr: a different basis, same anchor cells. (c) Every eigenvector of (a) translated by 7 cells: every peak moves by 14 sites. (d), (e) Bases fixed by inversion about cells 0 and 10: the top peak sits at the inversion centre and the pattern moves rigidly with it. (f) Haar-random rotation inside every degenerate pair: the signature is flat, while the ensemble still classifies almost every Hamiltonian correctly (Table I). The two largest peaks are labeled. Other attribution methods in the same gauges:",
+        "Fig. 4. Plotted by a script written with AI assistance (see the AI Use Disclosure). variant coordinates (A2): the learner reads the Wannier- centre bond. The vote is not a winding integral. If the vote over eigenvectors computed the discretized winding, its tran- sition across the boundary would sharpen with L (the dis- cretized winding’s mean deviation from the label over the test rays falls from 0.066 at L = 50 to 0.007 at L = 110). The votes do not sharpen: logistic fits in ln |t2/t1| give widths 0.090 and 0.084 at L = 50 and 110 in the NumPy gauge (0.095 and 0.088 in the inversion gauge; predic- tion registered before the runs). The vote averages many individually sufficient estimates of W. Other attribution methods. The covariance is not a property of impurity importance. We repeated the anal- ysis with permutation importance, path-dependent and interventional TreeSHAP and...",
+        "FIG. 4. Attribution methods (columns) in six gauges (rows): per-cell shares (A and B sites summed, normalized, mean over 5 rounds) for a 25-tree forest on SSH-1 eigenvectors (50 cells, 10% training), and on-manifold Shapley values of the exact label (last column; note its scale). Grey: the uniform share 1/50. The four off-manifold methods peak at the same cells in every gauge (permutation importance most concentrated), move with the gauge rule (shift, inversion centre) and are flat under random rotation. On-manifold values vary far less (0.008–0.025 per cell) and are flattest under random rotation: they describe the data and the label, not the learner (Sec. VI). Plotted by a script written with AI assistance (see the AI Use Disclosure). training draws, and A1 has to be tested on replicates, not on one trained model. Redundancy. On P, all methods agree on the bond ranges (cosine ≥0.999;..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that explanations of machine-learned classifiers are increasingly used to say what a model has learned about a physical system, but there is rarely a ground truth to check them against. Against this ground truth we show that the site signatures are gauge-covariant, not physical: they move with the rule that fixes the basis and vanish when the gauge is randomized, while accuracy survives.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.48409",
+      "title": "Floquet-Controlled Topological Magnetothermodynamics in Haldane Model Materials: Role of Zeroth Landau Levels and Spectral Asymmetry",
+      "authors": [
+        "Muzamil Shah"
+      ],
+      "abstract": "We investigate the electronic magnetothermodynamics of Haldane-type materials subjected to a perpendicular magnetic field and off-resonant circularly polarized radiation. Within an effective-equilibrium formulation, we show that the field-antisymmetric entropy and heat capacity at fixed chemical potential originate exclusively from the spectral asymmetry of the zeroth Landau levels. Trivial and Chern insulators with identical zero-field Dirac dispersions and higher Landau spectra exhibit identical thermal responses at fixed chemical potential at the gap center, whereas finite doping reveals an antisymmetric entropy profile in the Chern phase. In the resolved-level limit, its extremal magnitude approaches $\\kb\\ln 2$ per flux quantum. We derive an entropy first-moment sum rule proportional to the light-renormalized Haldane mass and recover the Chern-number density response in the low-temperature insulating limit. At fixed excess density, the chemical potential readjusts upon field reversal, restoring equality of the entropy at neutrality. In silicene, the interplay of the staggered potential, intrinsic spin--orbit coupling, and Floquet mass produces distinct spin--valley thermal contributions across the parent topological phases. For MoS$_2$ and WS$_2$, the valence-only spin--orbit model yields a twofold conduction-to-upper-valence entropy peak ratio in the resolved-level limit without a Chern transition. Independent zero-field lattice Floquet calculations corroborate optical Chern switching. These results establish field-antisymmetric thermodynamics as a diagnostic of Dirac spectral asymmetry, distinct from a quantized topological response, in the weak-field and effectively thermalized off-resonant regime.",
+      "journal": "arXiv",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48409",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+      "figure_urls": [
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. (a) Parent zero-field phase diagram as a function of the staggered mass M and effective Haldane mass h; m is a positive reference energy. (b) Zeroth Landau levels versus h for M = 0.6m, B > 0, and λ = 0. Dashed vertical lines mark mass inversion. 0 1 2 3 4 b = ε2 B/m2 −4 −2 0 2 4 E/m (a) K n = 0 K0 n = 0 0 1 2 3 4 b = ε2 B/m2 (b) K n = 0 K0 n = 0 0 1 2 3 4 b = ε2 B/m2 (c) K n = 0 K0 n = 0",
+        "FIG. 2. Landau spectra for the equal-gap reference states: (a) trivial (M, h) = (m, 0); (b) Chern (0, m), C = −1; (c) Chern (0, −m), C = +1. Teal, magenta, gold, and light-blue dispersive curves denote n = 1, 2, 3, 4, respectively (solid conduction, dashed valence), each degenerate between valleys; bold red and dashed blue denote the zeroth levels. Here B > 0 and b = ε2 B/m2. continuum Dirac cones, not to the complete zero-field lattice dispersions. A. Field-antisymmetric thermodynamic response We define the component of a thermodynamic observ- able X that is odd under field reversal as Xodd(B) = [X(B)−X(−B)]/2, taking B > 0. At fixed T and µ, the contributions from every paired Landau level cancel be- cause Eq. (9) is invariant under B →−B and the degen- eracy depends only on |B|. The remaining entropy is de- termined entirely by the zeroth levels. Defining ¯ µ = µ+λ and zτ = −τdτ, we...",
+        "FIG. 3. Full Landau-level thermodynamics for matched trivial (M = m, h = 0) and Chern (M = 0, h = m) insulators at b = 2 and kBT = 0.2m. (a) Entropy and (b) fixed-µ heat capacity at B > 0. (c),(d) Field-odd components; higher-level contributions cancel exactly. Curves are continuum sums with 200 positive-index levels per valley, with both branches retained. For the matched Chern state, Eq. (17) simplifies to Sodd DBkB = S (︃m −µ kBT )︃ −S (︃m + µ kBT )︃ . (18) The trivial reference has an identically vanishing odd re- sponse. Figure 3(a) compares the total entropy of the matched states at positive magnetic field. A Landau level contributes most strongly when the chemical po- tential approaches its energy, where the Fermi occupa- tion is one half. The trivial state distributes the entropy of its two zeroth levels between the two gap edges, while in the Chern state both levels contribute...",
+        "FIG. 4. (a) Temperature evolution of the matched Chern odd entropy. (b) Gaussian broadening of the levels with kBT = 0.15m; legend gives the standard deviation γ/m. The Gaussian convolution represents phenomenological energy broadening. −1 0 1 nex/D −1.5 −1.0 −0.5 0.0 0.5 1.0 1.5 μ/m (a) Trivial +B Trivial −B Chern +B Chern −B −1 0 1 nex/D −0.75 −0.50 −0.25 0.00 0.25 0.50 0.75 Sodd, N/(DkB) (b) Trivial Chern"
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that we investigate the electronic magnetothermodynamics of Haldane-type materials subjected to a perpendicular magnetic field and off-resonant circularly polarized radiation. Within an effective-equilibrium formulation, we show that the field-antisymmetric entropy and heat capacity at fixed chemical potential originate exclusively from the spectral asymmetry of the zeroth Landau levels.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.48317",
+      "title": "Chern Numbers from Classical Snapshots",
+      "authors": [
+        "Yu-Hao Wan"
+      ],
+      "abstract": "The Chern number $C$ of a two-dimensional insulator determines its quantized Hall conductance. Here we predict that its magnitude also governs a universal power law hidden in a purely classical probability distribution. Although ordinary density correlations are short-ranged in a gapped Chern insulator, the probability overlap between occupation snapshots differing by a single particle displacement decays algebraically with exponent $1/(|C|+1)$. We obtain this result for free fermions measured in a local basis where only the total particle number is fixed. In our non-Abelian replica field theory, band geometry determines the bare stiffness, while $|C|$ fixes the level of the proposed Wess--Zumino--Witten fixed point and hence the decay exponent. Numerical simulations of Hofstadter bands support this prediction, and bilayers with identical integrated quantum metric but different Chern numbers show sharply different decay. This scaling could be tested using snapshots from quantum gas microscopes.",
+      "journal": "arXiv",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48317",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.48317-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.48317-fig01.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. From occupation snapshots to a decay exponent. (a) Measuring the local occupation operators {ˆ nx} yields a snap- shot n = {nx} with probability p(n). Filled and open circles denote nx = 1 and 0, respectively. (b) Moving a particle from j to i over a distance r maps n to n′. The primed sum runs over snapshots n with nj = 1 and ni = 0. (c) R´ enyi- 1 correlations R1(r) in the Hofstadter model at system size L = 192. Lines show r−1/(|C|+1) with amplitudes fitted over 4 ≤r ≤48. (d) Exponents from finite-size scaling compared with Eq. (1). Error bars show one standard error and are smaller than the symbols. decays as R1(r) ∼r−η1, η1 = 1 |C| + 1, (1) giving 1/2 for |C| = 1 and 1/3 for |C| = 2. This form reflects distinct roles of geometry and topology. In our replica field theory, band geometry sets only the bare stiffness, whereas the Chern number fixes the quantized coefficient of..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that the Chern number $C$ of a two-dimensional insulator determines its quantized Hall conductance. Numerical simulations of Hofstadter bands support this prediction, and bilayers with identical integrated quantum metric but different Chern numbers show sharply different decay.",
       "abstract_status": "original"
     },
     {
@@ -235,8 +340,8 @@
         "FIG. 1. (a) Chern number C of the occupied bands in the (exchange field, strain) plane at λSO = 0.1, λH = 0.08, λR = 0.02 (Fukui–Hatsugai–Suzuki, 18 × 18 mesh). The dashed line is the analytic boundary Mc(η) = ±3 √ 3λSOg(η) derived for λR →0. QSH: the C = 0 phase (spin-Chern insulator at λR = 0); QAH: higher-Chern quantum anomalous Hall phases with C = ∓2. In the gapless column around η = 1/2 (and in the narrow stripe hugging the transition line, where the direct gap falls below the mesh resolution) the Chern number is undefined; the scattered values visible there are mesh artifacts of the gapless system. (b) Corresponding bulk gap ∆(minimum direct gap at half filling, evaluated on a grid that includes the strained valleys); gapless regions surround the QBT column η = 1/2 and the transition line. (a) numeric analytic (b) numeric analytic (c) spin Chern Cs |C|/2 0.6 0.8 1.0 1.2 1.4 1.6 η...",
         "FIG. 2. (a) Numerically determined Dirac-point positions versus the analytic formula; the valleys merge at η = 1/2. (b) Strain mass factor g(η): numerics (circles) versus the analytic expression Eq. (4) (line). (c) Spin Chern number Cs at λR = 0 (filled circles) and |C|/2 (open squares) at M = 0 versus λH/λSO: QSH phase (Cs = −1, C = 0) for λH < λSO—a genuine Z2 QSH insulator with ν = 1 at λH = 0—and two- copy Haldane QAH (Cs = 0, |C| = 2) for λH > λSO. 0.001 t1 for λR ≤0.02 (Appendix C). At λR = 0.02 the strained boundary follows the same g(η) scaling: M num c (η = 0.7) = 0.471 = 0.922 M num c (η = 1), in agree- ment with g(0.7) = 0.923. Each valley closing is a Dirac-type touching of the two bands adjacent to the Fermi level and transfers exactly one unit of Chern number. Because C2z preserves the orientation of momentum space, the two closings of an inversion-related pair transfer...",
         "FIG. 3. Spin-Chern cuts at λR = 0 for η = 0.7, 1.0, and 1.3: (a) Cs(η) versus M; the QSH regions |Cs| = 1 end at ±Mc(η) = ±3 √ 3λSOg(η) (dashed), beyond which the λR = 0 system is a gapless semimetal. (b) The corresponding bulk gaps. D. Dirac-point merging: QSH survives, QAH collapses At η →1/2 the two valleys merge into a QBT and g(η) →0: the Dirac masses vanish and the exchange- shifted cones overlap, rendering the half-filled system gapless for all M ̸= 0 [Fig. 1(b)]. For M = 0, however, the QSH phase survives the merging: at λR = 0 the spin Chern changes sign, Cs = −1 →+1, because the two val- leys’ mass structures pass through zero together for both spins, changing each spin’s Chern number by ±2 while C↑+ C↓= 0 is preserved and the parity |Cs| mod 2—the quantity that reduces to the Z2 index at λH = 0—is un- touched. The anisotropic side η < 1/2 is therefore again the same...",
-        "FIG. 4. Band structures along Γ →Kη →K′ η →Γ (spin- resolved: circles up, squares down) for (a) the QSH phase, (b) the QAH phase C = −2 at η = 1, (c) the strained QAH phase at η = 0.7, and (d) the critical point M = Mc. The strain shifts the Dirac points and scales their masses by g(η). Figure 4 shows the spin-resolved band structures along the valley path. In the QSH phase [Fig. 4(a)] the gap hosts helical edge modes; in the QAH phase [Fig. 4(b)] the exchange field inverts one spin sector and the gap con- tains two co-propagating chiral edge branches per edge. Under strain [Fig. 4(c)] the valleys move and the masses shrink by g(η), so the transition line Mc moves accord- ingly. -2 0 2 ky -0.6 -0.4 -0.2 0.0 0.2 0.4 0.6 E/t1 (a) QSH ribbon -2 0 2 ky -0.6 -0.4 -0.2 0.0 0.2 0.4 0.6 (b) QAH ribbon C = −2 -2 0 2 ky -0.6 -0.4 -0.2 0.0 0.2 0.4 0.6 (c) QAH ribbon η = 0.7",
-        "FIG. 5. Zigzag-ribbon spectra (Nw = 30 cells) with edge spec- tral weight highlighted (red): (a) QSH phase with helical edge pairs, (b) QAH phase C = −2 with edge-localized branches crossing the gap, (c) strained QAH phase at η = 0.7. Ribbon spectra (Fig. 5) confirm the bulk-boundary correspondence: edge-localized branches cross the Fermi level inside the bulk gap—two co-propagating branches per edge in the C = ±2 phases, as required by the Chern number, and one helical pair per edge in the QSH phase. The chiral edge velocity extracted from the in-gap branches is strain dependent: |vedge| decreases monoton- ically as the valleys merge (Appendix B), providing an elastic handle on edge-state transport without gates or magnetic fields. VI. BERRY-CURVATURE REDISTRIBUTION Figure 6 maps the occupied-band Berry curvature, computed from the Kubo formula and plotted in the con- vention C =..."
+        "FIG. 4. Band structures along Γ →Kη →K′ η →Γ (spin- resolved: circles up, squares down) for (a) the QSH phase, (b) the QAH phase C = −2 at η = 1, (c) the strained QAH phase at η = 0.7, and (d) the critical point M = Mc. The strain shifts the Dirac points and scales their masses by g(η). tains two co-propagating chiral edge branches per edge. Under strain [Fig. 4(c)] the valleys move and the masses shrink by g(η), so the transition line Mc moves accord- ingly. -2 0 2 ky -0.5 0.0 0.5 E/t1 (a) QSH ribbon -2 0 2 ky -0.5 0.0 0.5 (b) QAH C = −2 -2 0 2 ky -0.5 0.0 0.5 (c) QAH η = 0.7",
+        "FIG. 5. Zigzag-ribbon spectra (Nw = 30 cells) with edge spec- tral weight highlighted (red): (a) QSH phase with helical edge pairs, (b) QAH phase C = −2 with edge-localized branches crossing the gap, (c) strained QAH phase at η = 0.7. Ribbon spectra (Fig. 5) confirm the bulk-boundary correspondence: edge-localized branches cross the Fermi level inside the bulk gap—two co-propagating branches per edge in the C = ±2 phases, as required by the Chern number, and one helical pair per edge in the QSH phase. The chiral edge velocity extracted from the in-gap branches is strain dependent: |vedge| decreases monoton- ically as the valleys merge (Appendix B), providing an elastic handle on edge-state transport without gates or 6 magnetic fields. VI. BERRY-CURVATURE REDISTRIBUTION 0.0 0.5 1.0 k1/kB 0.0 0.5 1.0 k2/kB (a) QSH 0.0 0.5 1.0 k1/kB 0.0 0.5 1.0 k2/kB (b) QAH C = −2 0.0 0.5 1.0 k1/kB 0.0..."
       ],
       "ai_summary": "In Other New Materials, this paper argues that elastic strain is a contact-free control knob for quantum materials, but its use in magnetically driven topological phases remains largely unexplored. We show that uniaxial strain acting on a magnetic Kane-Mele-Haldane-Rashba ferromagnet on the honeycomb lattice drives a complete sequence of topological phase transitions at fixed magnetization.",
       "abstract_status": "original"
@@ -1447,27 +1552,6 @@
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that the thermal Hall conductivity—a thermal current analog of the Hall conductivity for electric current—is a useful detector for exotic quasiparticles emerging from quantum many-body effects, such as Majorana fermions. We find that the thermal Hall conductivity divided by temperature, κ x y / T , significantly overshoots the value of the half-integer quantization and exhibits a pronounced hump while decreasing temperature. Without assuming a specific quasiparticle picture, our approach enables a unified description of the thermal Hall response under nonperturbative magnetic fields and in the presence of additional...",
       "abstract_status": "original"
-    },
-    {
-      "id": "doi:10.1103/72lt-zcwb",
-      "title": "Moiré-driven edge equilibration in fractional quantum anomalous Hall states",
-      "authors": [
-        "Feng Liu",
-        "Hoi Chun Po",
-        "Xue-Yang Song"
-      ],
-      "abstract": "AI-assisted abstract based on the title and available metadata: This paper studies Moiré-driven edge equilibration in fractional quantum anomalous Hall states in the context of quantum anomalous Hall or Chern-insulator research. The current metadata source does not provide an original abstract, so this text is provided only as a reading aid.",
-      "journal": "Physical Review B",
-      "published": "2026-12-08",
-      "url": "https://doi.org/10.1103/72lt-zcwb",
-      "doi": "10.1103/72lt-zcwb",
-      "source": "Crossref",
-      "material_system": "Moire_Superlattice",
-      "image_url": null,
-      "figure_urls": [],
-      "figure_captions": [],
-      "ai_summary": "No abstract is available, so the summary is limited to the title and metadata.",
-      "abstract_status": "ai_assisted"
     },
     {
       "id": "arxiv:2612.13881",
