@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:59:53.245790+00:00",
+  "updated_at": "2027-01-01T08:29:20.541881+00:00",
   "papers": [
     {
       "id": "doi:10.1088/0256-307x/44/1/010703",
@@ -48,6 +48,69 @@
       "figure_urls": [],
       "figure_captions": [],
       "ai_summary": "In Other New Materials, this paper argues that abstract Integrating spin, valley, and orbital degrees of freedom in a single material platform is desirable for multifunctional topological electronics. Using first-principles and tight-binding calculations, we show that nested double-honeycomb MX 12 ( M = Nb, Ta; X = C, Si) monolayers host a d-derived spin-up valley at Γ and a p z -derived spin-down valley at K , producing intrinsic spin–valley–orbital locking.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.50628",
+      "title": "EDHamPy: a parallel computing package of exact diagonalization with applications to fractional topological order",
+      "authors": [
+        "Xin Lu",
+        "Yifei Guan",
+        "Lichen Yu",
+        "Min Li",
+        "Yanran Shi",
+        "Jianpeng Liu"
+      ],
+      "abstract": "Fractional Chern insulators exhibiting the fractional quantum anomalous Hall effect can emerge in a partially filled Chern band on a lattice even at zero magnetic field. We present EDHamPy, a parallel Python package for exact diagonalization on CPUs and GPUs. Starting from a continuum model, one can project the interaction onto a Chern band and calculate the low-energy spectrum on different momentum meshes. From the resulting many-body wavefunctions, EDHamPy calculates the static structure factor, orbital occupations and the particle or hole entanglement spectrum. One can also supply the matrix elements directly for multiband or multicomponent calculations. Most saliently, EDHamPy can perform large-scale calculations efficiently even on consumer hardware with limited memory, making exact diagonalization accessible to a wider community interested in fractional topological order.",
+      "journal": "arXiv",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50628",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "https://arxiv.org/icons/licenses/by-nc-nd-4.0.png",
+      "figure_urls": [
+        "https://arxiv.org/icons/licenses/by-nc-nd-4.0.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://ar5iv.labs.arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "http://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "figure_captions": [
+        "Figure 1: EDHamPy workflow. The loop indicates that we repeat the projection and diagonalization for each boundary twist. The GPU solver uses single-vector thick-restart Lanczos. For multicomponent models, the available diagnostics are orbital occupations and the particle entanglement spectrum. A common shift κ of the mesh gives boundary phases exp(iκ · Li). At fixed Ne the total momentum shifts by Neκ. One can therefore keep the same integer addition tables and evaluate the Bloch states at the shifted momenta, as required for flux insertion in Sec. 2.8. For a diagonal S, |S11| and |S22| must be integer factors of Ns. If |R1| = |R2| and Ns = 27, the closest one can come to equal side lengths is then a 9 × 3 supercell. On a triangular lattice with R1 and R2 at 60◦, we can instead choose the tilted supercell S27 = (︄ 3 3 −3 6 )︄ , (2) which has the same area and two sides of length √ 27...",
+        "Figure 2: Allowed momenta in the first moiré Brillouin zone for (a) the tilted supercell of Eq. (2), (b) the 27-cell sample of Sec. 4.2, and (c) a 6 × 6 supercell. The circled dot marks Γ. Only one representative of each set of equivalent boundary points is shown. The corresponding EDHamPy meshes are tilted27A, tilted27B, and non_tilted(6,6). lattice vector, by kmn ≡m 2b1 + b2 9 + n b1 3 , m = 0, . . . , 8, n = 0, 1, 2. (3) There are nine distinct values of x2 and, for each x2, three distinct values of x1 modulo one. Thus 9 and 3 specify the periods of the two momentum labels even though the supercell has equal side lengths. EDHamPy assigns the index 3m + n to kmn on this mesh. In the momentum addition table, the first and second labels are added modulo 9 and 3, respectively. This determines the final orbital within a given band, but the interaction also depends on the momentum..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that fractional Chern insulators exhibiting the fractional quantum anomalous Hall effect can emerge in a partially filled Chern band on a lattice even at zero magnetic field.",
+      "abstract_status": "original"
+    },
+    {
+      "id": "arxiv:2612.49924",
+      "title": "Quantized Thermoelectric Transport from Landau-Level-Like Andreev Spectra",
+      "authors": [
+        "Cheng Chen",
+        "Qing Yan",
+        "Hua Jiang",
+        "X. C. Xie"
+      ],
+      "abstract": "Landau levels in a two-dimensional electron gas combine a flat bulk spectrum with quantized Hall transport. Here we show that Landau-level-like Andreev spectra can emerge in a Kitaev Josephson junction array and give rise to a quantized thermoelectric response. Under a transverse temperature difference $ΔT_y$, the work extracted per cycle of the superconducting phase difference $\\varphi$ approaches $k_B\\ln 2 ΔT_y$. The quantization originates from the pumping of a quantized entropy of $k_B\\ln 2$, as $\\varphi$ shifts the spatial position of the Andreev states from the hot edge to the cold edge during each phase cycle. The same process realizes a phase-driven quantum Carnot engine that simultaneously attains maximal efficiency and the maximal extractable work per fermionic mode.",
+      "journal": "arXiv",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.49924",
+      "doi": null,
+      "source": "arXiv",
+      "material_system": "Other_New_Materials",
+      "image_url": "/data/figures/arxiv-2612.49924-fig01.png",
+      "figure_urls": [
+        "/data/figures/arxiv-2612.49924-fig01.png",
+        "/data/figures/arxiv-2612.49924-fig02.png",
+        "/data/figures/arxiv-2612.49924-fig03.png"
+      ],
+      "figure_captions": [
+        "FIG. 1. (a) A 2D Kitaev JJ array with a transverse pairing-momentum gradient. (b),(c) ABS spectra in the normal region for ty = 0 and 2.1, respectively. Colors encode transverse position from left (red) to right (blue). (d)–(f) Zero-temperature Josephson currents from (d) the n = 0 mode, (e) the n = 1 mode, and (f) all remaining ABS modes combined, for ty = 2.1. Parameters: e = ℏ= m = ∆p = 1, µ = 5, kF = √2mµ, Ny = 10, and q0 = 0.5. region of the jth 1D Kitaev JJ has the Hamiltonian [36] hLS 1D(qj) = X kx ψ† kx \u0012ℏ2k2 x 2m −µ \u0013 ψkx + 1 2 X kx h ψ† kx+qj(kx∆p)ψ† −kx+qj + H.c. i ,(1) where kx is the momentum along the chain, m the effec- tive mass, ℏthe reduced Planck constant, µ the chem- ical potential, and ∆p the constant part of the Kitaev pairing potential. For qj, we choose the linear profile qj = 2q0 [j −(Ny + 1)/2] /(Ny −1), with j = 1, . . . , Ny, so that qj varies uniformly from...",
+        "FIG. 2. (a) Current–phase relations of the n = 0 ABS mode with and without a transverse temperature bias ∆Ty. Inset: device schematic. (b),(c) −Wx/∆Ty versus T0 and ∆Ty, respectively. (d) Extracted work −Wx versus ∆Ty for different Ny (top axis). The green line indicates the quantized relation −Wx = kB ln 2 ∆Ty. Parameters: T0 = 0.11Emin 1 /kB and ∆Ty = 0.2Emin 1 /kB in (a), ∆Ty = 0.01Emin 1 /kB in (b), (d) and T0 = 0.115Emin 1 /kB in (c), (d), where Emin 1 = 1/(Ny −1). Other parameters as in Fig. 1(c). φ yields the work [45, 46] Wx = −ℏ 2e X n I In(φ)dφ, (3) which serves as the counterpart of the quantum Hall cur- rent IQH x . This motivates the exploration of whether Wx can exhibit a quantized response to an exter- nal bias, analogous to the quantum Hall conductance. A key distinction, however, lies in how the occupa- tions of the contributing states are controlled. In the quantum...",
+        "FIG. 3. (a) Schematic evolution of the two branches of the n = 0 ABS mode under a transverse temperature bias. Marker size and color encode occupation and position, re- spectively. φA and φD mark |E| = Emin 1 , while φB and φC delimit the zero-energy region. (b) Entropy S(φ) for differ- ent Ny. (d) Spatial distribution of the positive-energy branch (Ny = 40), with close-ups of the (c) hot and (e) cold edges. T0 = ∆Ty = 0.1Emin 1 /kB. Other parameters as in Fig. 2(d). heat absorbed by the ABSs is given by [19, 47] dQ = 1 2 X n,α=± Eα ndf α n = X n TndSn. (5) Here, Tn(φ) denotes the effective local temperature of the nth ABS mode, extracted from its occupation probabil- ity (see Sec. V of the SM). The first equality follows from the definition of heat in quantum thermodynamics, while the second follows from Eq. (4). The intervals [φA, φB] and [φC, φD] correspond to isothermal processes:..."
+      ],
+      "ai_summary": "In Other New Materials, this paper argues that landau levels in a two-dimensional electron gas combine a flat bulk spectrum with quantized Hall transport. Here we show that Landau-level-like Andreev spectra can emerge in a Kitaev Josephson junction array and give rise to a quantized thermoelectric response.",
       "abstract_status": "original"
     },
     {
